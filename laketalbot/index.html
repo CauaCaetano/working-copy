@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><meta name="robots" content="noindex,nofollow">
+
+<meta charset="UTF-8">
+<title>Lake Talbot Tourist Park Narrandera</title>
+<meta name="description" content="Lake Talbot Tourist Park at Narrandera. A hidden gem located in a quiet part of town, only 1.5kms from the town centre and overlooking Lake Talbot and the natural bush reserve beyond. A spacious caravan park with ample powered caravan and camping sites. Park cabins and modern brick units suitable for singles to large groups.">
+<meta name="keywords" content="All bookings require a deposit equal to the first night's fees due at time of booking.  We accept Visa, Mastercard &amp; Eftpos.">  
+
+		<link href="/working-copy/laketalbot/styles.css" rel="stylesheet" type="text/css">
+		<script type="text/javascript" src="/working-copy/laketalbot/linked/cms/js/jquery.js"></script>  	
+<link rel="stylesheet" href="/working-copy/laketalbot/leftMenuStyle.css" type="text/css">
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+<link rel="stylesheet" type="text/css" href="/working-copy/laketalbot/styles.css">
+<link rel="stylesheet" type="text/css" href="/working-copy/laketalbot/css/media.css">
+<link href="/working-copy/laketalbot/font-awesome.css" rel="stylesheet" type="text/css">
+      <!-----------------------all size-------------->
+        <!--[if IE]> <link rel="stylesheet" type="text/css" href="internetExplorer.css" /> <![endif]-->
+        <!-- SCRIPTS -->
+        <!--[if lt IE 9]><script defer="defer" src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+        <!-- html5.js for IE less than 9 -->
+        <!--[if lt IE 9]>
+        <script defer="defer" src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+        <![endif]-->
+        <!-- css3-mediaqueries.js for IE less than 9 -->
+        <!--[if lt IE 9]>
+        <script defer="defer" src="http://css3-mediaqueries-js.googlecode.com/svn/trunk/css3-mediaqueries.js"></script>
+        <![endif]-->
+        
+        <script type="text/javascript">
+        if (navigator.userAgent.match(/iPhone/i) || navigator.userAgent.match(/iPad/i)) {
+        var viewportmeta = document.querySelectorAll('meta[name="viewport"]')[0];
+        if (viewportmeta) {
+        viewportmeta.content = 'width=device-width, minimum-scale=1.0, maximum-scale=1.0';
+        document.body.addEventListener('gesturestart', function() {
+        viewportmeta.content = 'width=device-width, minimum-scale=0.25, maximum-scale=1.6';
+        }, false);
+        }
+        }
+        </script>
+   	   <!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7/html5shiv.min.js"></script><![endif]-->
+
+<script type="text/javascript" src="/working-copy/laketalbot/js/jquery-1.10.2.min.js"></script>
+<script type="text/javascript" src="/working-copy/laketalbot/js/script.js"></script>
+  <script type="text/javascript">
+$s = jQuery.noConflict();
+$s(document).ready(function(){
+$s('#nav').prepend('<a class="toggleMenu" href="javascript:void(0)">Menu</a>');
+});
+</script>
+
+<link rel="stylesheet" href="/working-copy/laketalbot/linked/cms/css/lightbox_new.css" type="text/css">
+
+<script>
+		$=jQuery.noConflict();
+  			$(document).ready(function($){
+			$(".lightbox").click(function(e){
+			e.preventDefault();
+			var lightboxImagePath = $(this).attr('href');
+			
+			//alert(lightboxImagePath.substring(lightboxImagePath.lastIndexOf('.')+1));
+			var fileExtension = lightboxImagePath.substring(lightboxImagePath.lastIndexOf('.')+1);
+			
+			var imageNumber = $('.lightbox').index($(this))+1;
+			var NumberOfImage = $(".lightbox").length;
+			var lightboxCloseImage = "/linked/cms/images/close.png";
+			if(!$(".black_overlay").length)
+			{
+				//Create Overlay background for lightbox.
+				var objBody = document.getElementsByTagName("body").item(0);	
+				var objOverlay = document.createElement("div");
+				objOverlay.setAttribute('id','fade');
+				objOverlay.setAttribute('class','black_overlay');
+				//objOverlay.setAttribute('onclick','removeLightBox()');
+				objBody.appendChild(objOverlay);
+			}
+			$("#fade").css("display","block");
+			if (fileExtension=="png" || fileExtension =="jpg" || fileExtension =="jpeg" || fileExtension =="gif")
+			{
+				var imageNumber = $('.lightbox').index($(this))+1;
+				var NumberOfImage = $(".lightbox").length;
+				var lightboxCloseImage = "/linked/cms/images/close.png";
+				if(!$(".white_content").length)
+				{
+					var objBody = document.getElementsByTagName("body").item(0);
+					//  Create Lightbox canvas to display image.
+					var objCanvas = document.createElement("div");
+					objCanvas.setAttribute('id','canvas');
+					objCanvas.setAttribute('class','white_content');
+					objBody.appendChild(objCanvas);
+					
+					//  Create lightbox_canvas image tag to contain lightbox image.
+					var objLightboxImg = document.createElement("img");
+					objLightboxImg.setAttribute('id','lightbox_canvas');
+					objLightboxImg.setAttribute('src','#');
+					objLightboxImg.setAttribute('alt',"");
+					objCanvas.appendChild(objLightboxImg);
+					
+					//  Create close image container div.
+					var objCloseDiv = document.createElement("div");
+					objCloseDiv.setAttribute('id','closeImg');
+					objCanvas.appendChild(objCloseDiv);
+					
+					//  Create close image anchor tag.
+					var objCloseAnchor = document.createElement("a");
+					objCloseAnchor.setAttribute("href","javascript:void(0)");
+					objCloseDiv.appendChild(objCloseAnchor);
+					//  Create close image image tag to contain close image.
+					var objCloseImg = document.createElement("img");
+					objCloseImg.setAttribute('src',lightboxCloseImage);
+					objCloseImg.setAttribute('alt','');
+					objCloseImg.setAttribute('onclick','removeLightBoxByImg()');
+					objCloseAnchor.appendChild(objCloseImg);
+					
+					//  Create Image Count Div. 
+					var objImageCountDiv = document.createElement("div");
+					objImageCountDiv.setAttribute('id','imageCount');
+					objCloseDiv.appendChild(objImageCountDiv);
+					
+				}
+					document.getElementById("lightbox_canvas").src = lightboxImagePath;
+					
+					$("#canvas").fadeIn("slow",function(){
+					$("#closeImg").slideDown("slow");
+					});
+					$("#imageCount").text(imageNumber+" Image of "+NumberOfImage);
+			}
+			else if(fileExtension =="html" || fileExtension =="htm" || fileExtension =="pdf" || fileExtension =="com" || fileExtension =="au" || fileExtension =="asp" || fileExtension =="aspx" || fileExtension =="net" || fileExtension =="org" || fileExtension =="asn" || fileExtension =="map" || fileExtension =="jsp" || fileExtension =="nz")
+			{
+				var lightboxCloseImage = "/linked/cms/images/closeIframeLightbox.png";
+				if(!$("#IframeLightboxcontainer").length)
+				{
+				
+					var objBody = document.getElementsByTagName("body").item(0);
+					// Create Iframe container DIV
+					var objContainerDiv = document.createElement("div");
+					objContainerDiv.setAttribute("id","IframeLightboxcontainer");
+					
+						objContainerDiv.style.height = 500+"px";
+					
+						objContainerDiv.style.width = 350+"px";
+						
+					objContainerDiv.setAttribute("class","lightbox_iframe")
+					objBody.appendChild(objContainerDiv);
+
+					
+					// Create Close Div 
+					var ObjCloseIframeDiv = document.createElement("div");
+					ObjCloseIframeDiv.setAttribute('id','closeIframe');
+					objContainerDiv.appendChild(ObjCloseIframeDiv);
+					
+					// Create Close Image
+					var objCloseIframeImg = document.createElement("img");
+					objCloseIframeImg.setAttribute('src',lightboxCloseImage);
+					objCloseIframeImg.setAttribute('alt','');
+					objCloseIframeImg.setAttribute('onclick','removeIframe()');
+					ObjCloseIframeDiv.appendChild(objCloseIframeImg);
+					
+					
+								
+					// Create Iframe 
+					
+					var objIframe = document.createElement("iframe");
+					objIframe.setAttribute('id','iframeLight');
+					
+						objIframe.setAttribute('width',350+'px');
+					
+						objIframe.setAttribute('height',500+'px');
+					
+					
+					objIframe.setAttribute('scrolling','no');
+					objContainerDiv.appendChild(objIframe);
+					
+				}
+				
+				document.getElementById("iframeLight").src = lightboxImagePath;
+				$("#IframeLightboxcontainer").fadeIn(1000,function(){
+					$("#closeIframe").fadeIn("slow");
+				});
+				
+			}
+			});
+		});
+		
+		function removeLightBoxByImg()
+		{	
+			document.getElementById("fade").style.display = "none";
+			document.getElementById("canvas").style.display = "none";
+			document.getElementById("closeImg").style.display = "none";
+			document.getElementById("lightbox_canvas").src = "";
+		}
+		function removeIframe()
+		{
+			document.getElementById("fade").style.display = "none";
+			document.getElementById("IframeLightboxcontainer").style.display = "none";
+			document.getElementById("closeIframe").style.display = "none";
+			document.getElementById("iframeLight").src = "";
+			
+		}
+		
+	</script>
+<link rel="stylesheet" href="/working-copy/laketalbot/linked/cms/css/ContactSlider.css" type="text/css">
+<script type="text/javascript" src="/working-copy/laketalbot/linked/cms/js/ContactSlider.js"></script>
+
+		<script type="text/javascript">
+			ControlEnable("False");
+			animateSlider(Number("10000"));
+			setImgHHWW(Number("800"),Number("300"));
+		</script>
+		<link rel="stylesheet" href="/working-copy/laketalbot/linked/cms/css/ContactAdBanner.css" type="text/css">
+<script type="text/javascript" src="/working-copy/laketalbot/linked/cms/js/ContactAdBanner.js"></script>
+
+		<script type="text/javascript">
+			AnimateTime("4000");
+			setBannerHHWW(Number("500"),Number("200"));
+		</script>
+		
+
+</head>
+            
+		<body><div id="aviso-copia" style="position:relative;z-index:99999;background:#111;color:#fff;font:15px/1.45 Arial,sans-serif;padding:10px 16px;text-align:center">Working copy prepared for Lake Talbot Tourist Park. This is not the official website. Forms are switched off.</div>
+    <div class="container">
+    <!-- Start Header-->
+<header>	
+<div class="wrapper">
+             <div class="top-header">
+                <h1>02 6959 1302</h1>
+            </div> <div class="clear"></div>
+            <div class="logo-panel">
+            	<div class="l-left">
+                	<a href="laketalbot.contact.com.au"><img src="/working-copy/laketalbot/images/logo.gif" alt="logo-lake-talbot-tourist-park"></a>
+                </div>
+                <div class="l-right">
+                	&nbsp;
+                    <a href="http://www.toptouristparks.com.au/"><img src="/working-copy/laketalbot/images/gday.png" alt="logo top tourist parks"></a>
+                </div>
+                <div class="clear"></div>
+            </div>
+<div id="nav">
+
+<ul>
+<li><a href="/working-copy/laketalbot/" title="Home">Home</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/" title="Accommodation">Accommodation</a>
+<ul>
+<li><a href="/working-copy/laketalbot/accommodation/hilltop-2-bedroom-unit/" title="HILLTOP 2 BEDROOM UNIT">HILLTOP 2 BEDROOM UNIT</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin/" title="LAKEVIEW 2 BEDROOM CABIN">LAKEVIEW 2 BEDROOM CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin---disabled-friendly/" title="LAKEVIEW 2 BEDROOM CABIN - DISABLED FRIENDLY">LAKEVIEW 2 BEDROOM CABIN - DISABLED FRIENDLY</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-homestead-villa/" title="LAKEVIEW 2 BEDROOM HOMESTEAD VILLA">LAKEVIEW 2 BEDROOM HOMESTEAD VILLA</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-spa-cabin/" title="LAKEVIEW SPA CABIN">LAKEVIEW SPA CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/family-ensuite-cabin/" title="FAMILY ENSUITE CABIN">FAMILY ENSUITE CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-1-bedroom-ensuite-cabin/" title="LAKEVIEW 1 BEDROOM ENSUITE CABIN">LAKEVIEW 1 BEDROOM ENSUITE CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/motel-family-ensuite-cabin/" title="MOTEL FAMILY ENSUITE CABIN">MOTEL FAMILY ENSUITE CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/park-ensuite-cabin-dog-friendly/" title="PARK ENSUITE CABIN (Dog Friendly)">PARK ENSUITE CABIN (Dog Friendly)</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/park-cabin-no-ensuite-dog-friendly/" title="PARK CABIN NO ENSUITE (Dog friendly)">PARK CABIN NO ENSUITE (Dog friendly)</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/powered-sites/" title="POWERED SITES">POWERED SITES</a></li></ul>
+</li>
+<li><a href="/working-copy/laketalbot/facilities/" title="Facilities">Facilities</a>
+<ul>
+<li><a href="/working-copy/laketalbot/facilities/view-park-map/" title="VIEW PARK MAP">VIEW PARK MAP</a></li></ul>
+</li>
+<li><a href="/working-copy/laketalbot/bookings/" title="BOOKINGS">BOOKINGS</a></li>
+<li><a href="/working-copy/laketalbot/contact-us/" title="CONTACT US">CONTACT US</a></li></ul>
+</div>
+  </div>
+       <div class="clear"></div>
+</header></div>
+    
+    <!-- End Header-->
+  <!-- Start Section -->
+    <section>
+     <div class="wrapper">
+
+<div>
+	
+		<div class="description"><div class="banner">
+	<div class="wrapper">
+		<div class="ContactSlider">
+			<div class="ContactSlider-list">
+				<a href=""><img src="/working-copy/laketalbot/images/Happy-Campers.jpg"></a>
+				<div class="slider-features-content">
+					<div class="content-list">
+						<h2>
+							<a href="/working-copy/laketalbot/accommodation">Range of Level Powered &amp; Unpowered Sites</a></h2>
+						<p>
+							A great range of level, powered and unpowered sites. Choose from sealed drive through sites, grassed powered sites or shady unpowered sites.</p>
+						<a class="readon" href="/working-copy/laketalbot/accommodation"><span>Read More</span></a></div>
+				</div>
+			</div>
+		</div>
+		<div class="clear">
+			&nbsp;</div>
+	</div>
+</div>
+<div class="clear">
+	&nbsp;</div>
+<div class="left-panel">
+	<h1>
+		Welcome to Lake Talbot Tourist Park</h1>
+	<p>
+		<img alt="koala" src="/working-copy/laketalbot/images/koala.jpg">For a delightful get-away with all the comforts of home, Lake Talbot Tourist Park in beautiful Narrandera is the perfect spot. In the heart of Riverina, Lake Talbot Tourist Park offers a wide variety of on-site facilities as well as easy access to countless local attractions. Whether you want to simply relax and enjoy the fresh air and scenery or keep active exploring the surrounding area, there is something for everyone at the best value caravan, camping and tourist park in Narrandera, overlooking scenic Lake Talbot.</p>
+	<h2>
+		Narrandera's best value accommodation</h2>
+	<p>
+		Here at Lake Talbot Tourist Park, we have accommodation available to fit any need. With 23 cabins/units that sleep between 2 and 8 guests and over 100 powered, shady grass or bitumen camping and caravan sites.&nbsp; Unpowered sites available also.&nbsp; Pets allowed on all sites &amp; we have designated dog friendly cabins.</p>
+	<h2>
+		Convenient facilities</h2>
+	<p>
+		With 1 new large amenities block and plenty of additional features, Lake Talbot Tourist Park provides terrific facilities for guests.</p>
+	<ul class="convenient-facilities">
+		<li>
+			<u>&nbsp; Large Drive-Thru Sites</u></li>
+		<li>
+			<u>&nbsp; Free WiFi</u></li>
+		<li>
+			<u>&nbsp; New Camp Kitchen&nbsp;</u></li>
+		<li>
+			<u>&nbsp; New Amenities Block (including separate Disabled &amp; seperate Family Room)</u></li>
+		<li>
+			<u>&nbsp; New Covered Childrens Playground</u></li>
+		<li>
+			<u>&nbsp; New Laundry with washing machines, dryers, iron &amp; ironing board</u></li>
+		<li>
+			<u>&nbsp; Recreation Room</u></li>
+		<li>
+			<u>&nbsp; Dump Point</u></li>
+		<li>
+			<u>&nbsp; Town water &amp; sullage</u></li>
+		<li>
+			<u>&nbsp; Easy walking access from park to boat ramp</u></li>
+		<li>
+			<u>&nbsp; Seasonal Water Park with new slides, splash park &amp; olympic size pool</u> (within walking distance from park)</li>
+		<li>
+			<u>&nbsp; Easy access to the many bushwalking tracks nearby</u></li>
+	</ul>
+	<div class="clear">
+		&nbsp;</div>
+	<h2>
+		Countless local attractions</h2>
+	<p>
+		Conveniently located near the heart of Narrandera and right on the shores of Lake Talbot, staying with us at Lake Talbot Tourist Park gives you easy access to many interesting local attractions. The historic town itself offers plenty to see on a walking tour that showcases the attractive period architecture, wonderful gardens and other sights. A short drive away, you can visit the John Lake Centre fisheries or the Koala Regeneration Reserve, not to mention antique shops, heritage museums, art shoppes and galleries and quaint local wineries.</p>
+	<h2>
+		Come join the fun!</h2>
+	<p>
+		Throughout the year, the Lake Talbot area hosts a variety of events such as the Narrandera Rodeo, the NSW Water Skiing Championships, an Agricultural Show, the RASKC Championship Dog Show, Murrumbidgee Sheep Dog Trials, the Folk Festival and much more.</p>
+	<p>
+		Make plans to enjoy a relaxing vacation or to attend these events while staying at Lake Talbot Tourist Park, a member of the Caravan and Camping Industry Association of New South Wales.</p>
+	<h2>
+		Your pet is welcome too</h2>
+	<p>
+		<img alt="Narrandera pet friendly accommodation and camping" src="/working-copy/laketalbot/images/narrandera-pet-friendly-accommodation.jpg" style="width:98%;"></p>
+</div>
+<div class="right-panel">
+	<!--<div class="rms_book_search_container">
+		<h3>
+			CHECK RATES &amp; AVAILABILITY</h3>
+		<ul class="rms_book_time">
+			<li>
+				<p>
+					Arriving</p>
+				<input id="" type="text" /><img alt="DatePicker" src="/working-copy/laketalbot/images/ui-lightness-calendar.jpg" /></li>
+			<li>
+				<p>
+					Departing</p>
+				<input id="" type="text" /><img alt="DatePicker" src="/working-copy/laketalbot/images/ui-lightness-calendar.jpg" /></li>
+		</ul>
+		<div class="clear">
+			&nbsp;</div>
+		<ul class="rms_book_age">
+			<li>
+				<p>
+					Adults (14+)</p>
+				<select><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></li>
+			<li>
+				<p>
+					Children (13-)</p>
+				<select><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></li>
+			<li>
+				<p>
+					Infant (2-)</p>
+				<select><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></li>
+		</ul>
+		<div class="clear">
+			&nbsp;</div>
+		<ul class="accomo">
+			<li>
+				<p>
+					Accommodation</p>
+				<select><option value="">- Select Accommodation -</option><option value="4">Ensuite Cabin</option><option value="5">Family ensuite cabins</option><option value="13">Lake Front 2 Bedroom Villa</option><option value="15">Lakeview 2 Bedroom Cabin &ndash; Disabled Friendly</option><option value="1">Lakeview 2 bedroom cabin</option><option value="3">Lakeview Ensuite Cabin</option><option value="2">Lakeview Spa Cabin</option><option value="9">Powered sites</option><option value="10">Unpowered sites</option></select> <a href="https://bookings.rms.com.au/obookings3/Search/Index/?ClientId=7042&amp;AgentId=1&amp;Arrive=2016-01-15&amp;Depart=2016-01-16&amp;Adults=8&amp;Children=6&amp;Infants=0" target="_blank">Check rates and availability</a></li>
+		</ul>
+		<div class="clear">
+			&nbsp;</div>
+	</div>-->
+	<p>
+		We Accept: <img alt="logo-credit-cards" src="/working-copy/laketalbot/images/logo-credit-cards.png"></p>
+	<p>
+		<img alt="logo national ccia" src="/working-copy/laketalbot/images/logo-national-ccia.png"><img alt="logo-ccia" src="/working-copy/laketalbot/images/logo-ccia.png"><img alt="logo-tqual" src="/working-copy/laketalbot/images/logo-tqual.jpg"></p>
+	<div class="contact-panel">
+		<h1>
+			CONTACT US - OFFICE HOURS 9AM - 6PM (CLOSED XMAS DAY)</h1>
+		<h2>
+			02 6959 1302</h2>
+		<h3>
+			35 Ngurang Road<br>
+			Narrandera NSW 2700</h3>
+		<h4>
+			<a href="mailto:info@laketalbot.com.au" title="Click to email us">CLICK TO EMAIL US</a></h4>
+		<br>
+		<hr>
+		<h4>
+			WE ARE RATED 4 STARS AND ARE PET FRIENDLY</h4>
+		<br>
+		<p>
+			<img alt="icon-4-stars" src="/working-copy/laketalbot/images/icon-4-stars.png"></p>
+	</div>
+	<p>
+		<img alt="Map" src="/working-copy/laketalbot/images/map.png"></p>
+</div>
+<p>
+	&nbsp;</p>
+</div>
+	 
+</div>
+       <div class="clear"></div>
+     </div>
+    </section>
+    <!-- End Section -->
+
+ <footer>
+    	<div class="wrapper">
+        	<div class="footer-separator-r"> </div>
+                <ul class="f-menu">
+                    <li>
+                    <a href="/working-copy/laketalbot/accommodation/">Accommodation </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/privacy-policy/">Privacy Policy
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/cancellation-pet-policies/">Cancellation &amp; Pet Policies
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/terms-of-use/">Terms of Use
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/site-map/">Site Map
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/contact-us/">Contact Us
+                    </a>
+                    </li>
+                </ul>
+                
+                <div class="clear"></div>
+          <span class="copyright">Copyright © 2021-2022 Lake Talbot Tourist Park.</span>
+           </div>
+    </footer>
+    
+ 
+   
+   <!--<div id="facebook-plugin">
+   	<div  id="fb-btn" class="facebook-white"></div>
+   	<img src="/working-copy/laketalbot/images/fbpage.jpg" alt="Facebook Page">
+   </div>-->
+     <div class="clear"></div>    
+     
+
+
+	<a href="/working-copy/laketalbot/sitemap.xml"><img src="/working-copy/laketalbot/linked/images/sitemap.gif" alt="Google Sitemap" width="1" height="1" style="border:0px;"></a><a href="/working-copy/laketalbot/linked/index.asp"><img src="/working-copy/laketalbot/linked/images/links.gif" alt="Sites we would recommend" width="1" height="1" style="border:0px;"></a>
+
+	
+
+
+</body></html>

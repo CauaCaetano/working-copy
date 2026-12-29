@@ -1,0 +1,229 @@
+@charset "utf-8";
+
+#outerbox {
+	width: 980px;
+	margin:0 auto;
+	text-align:left;
+	position: relative;
+	background-image: url(images/background.jpg);
+}.background {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 18px;
+	color: #000000;
+	margin: 0px;
+	background-color: #151a21;
+	background-image: url(images/back.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+	padding-top: 20px;
+	padding-right: 0px;
+	padding-bottom: 0px;
+	padding-left: 0px;
+}
+.boldblue {
+	font-weight: bold;
+	color: #2453AB;
+}
+
+#bullets {
+	width: 252px;
+	font-size: 13px;
+	line-height: 23px;
+	float: left;
+	background-color: #132d5d;
+	background-image: url(images/navback.jpg);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	padding-left: 24px;
+	height: 513px;
+	top: auto;
+}
+
+.map1 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 12px;
+	color: #000066;
+	margin-left: 20px;
+}
+#navunderline {
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #5cb0e7;
+}
+.nav-text {
+	font-size: 15px;
+	line-height: 25px;
+	color: #FFFFFF;
+	text-decoration: none;
+}
+#telephone {
+	font-size: 36px;
+	color: #000000;
+	line-height: 36px;
+	top: 24px;
+}
+#contentbox {
+	float: right;
+	width: 704px;
+	background-color: #ece7d4;
+	background-image: url(images/mainback.jpg);
+	background-repeat: no-repeat;
+	background-position: left top;
+	padding-top: 320px;
+}
+#boxedge {
+	background-color: #FFFFFF;
+	border-right-width: 1px;
+	border-left-width: 1px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-right-color: #b2b2b2;
+	border-left-color: #b2b2b2;
+	padding-right: 24px;
+	padding-left: 24px;
+	padding-top: 10px;
+}
+.titletext {
+	font-size: 18px;
+}
+#leftcolumn {
+	width: 232px;
+	font-size: 13px;
+	line-height: 23px;
+	float: left;
+	background-color: #d4cfbc;
+	padding-left: 24px;
+	top: auto;
+	padding-right: 20px;
+	padding-bottom: 20px;
+}
+#bottomnav {
+	float: right;
+	width: 400px;
+	text-align: right;
+	padding-right: 20px;
+}
+
+#bottompanel {
+	width: 956px;
+	padding-left: 24px;
+	background-image: url(images/bottomcorners.jpg);
+	background-repeat: no-repeat;
+	background-position: left bottom;
+	height: 41px;
+	clear: both;
+}
+#apDiv1 {
+	position:absolute;
+	width:618px;
+	height:131px;
+	z-index:1;
+}
+.normaltext {
+	color: #000000;
+	text-decoration: none;
+	font-size: 12px;
+	line-height: 18px;
+}
+.smalltext {
+	font-size: 10px;
+	line-height: 16px;
+}
+.bluetext {
+	color: #21318C;
+}
+a.nav-text:hover {
+  color: #000000;
+  cursor:url("trowel.cur"), pointer
+}
+
+#contentbox2 {
+	float: right;
+	width: 704px;
+	background-color: #ece7d4;
+	background-image: url(images/rixon1a.jpg);
+	background-repeat: no-repeat;
+	background-position: left top;
+	padding-top: 320px;
+}
+#contentbox3 {
+	float: right;
+	width: 704px;
+	background-color: #ece7d4;
+	background-image: url(images/rixon1b.jpg);
+	background-repeat: no-repeat;
+	background-position: left top;
+	padding-top: 320px;
+}
+#contentbox4 {
+	float: right;
+	width: 704px;
+	background-color: #ece7d4;
+	background-image: url(images/rixon1c.jpg);
+	background-repeat: no-repeat;
+	background-position: left top;
+	padding-top: 320px;
+}
+#bullets2 {
+	width: 252px;
+	font-size: 13px;
+	line-height: 23px;
+	float: left;
+	background-color: #132d5d;
+	background-image: url(images/navback2.jpg);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	padding-left: 24px;
+	height: 513px;
+	top: auto;
+}
+#bullets3 {
+	width: 252px;
+	font-size: 13px;
+	line-height: 23px;
+	float: left;
+	background-color: #132d5d;
+	background-image: url(images/navback3.jpg);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	padding-left: 24px;
+	height: 513px;
+	top: auto;
+}
+#bullets4 {
+	width: 252px;
+	font-size: 13px;
+	line-height: 23px;
+	float: left;
+	background-color: #132d5d;
+	background-image: url(images/navback4.jpg);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	padding-left: 24px;
+	height: 513px;
+	top: auto;
+}
+.boldburgundy {
+	font-weight: normal;
+	color: #990000;
+	font-size: 18px;
+	text-decoration: none;
+	line-height: 18px;
+}
+.bar {
+	background-image: url(images/barback.jpg);
+	background-repeat: repeat-x;
+	background-position: bottom;
+}
+.titletext2 {
+	font-size: 16px;
+}
+.map2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 12px;
+	color: #990000;
+	margin-left: 40px;
+}

@@ -1,0 +1,39 @@
+* html img.png{
+	position:relative;
+	behavior: expression((this.runtimeStyle.behavior="none")&&(this.pngSet?this.pngSet=true:(this.nodeName == "IMG" && this.src.toLowerCase().indexOf('.png')>-1?(this.runtimeStyle.backgroundImage = "none",
+	this.runtimeStyle.filter = "progid:DXImageTransform.Microsoft.AlphaImageLoader(src='" + this.src + "', sizingMethod='image')",
+	this.src = "images/none.gif"):(this.origBg = this.origBg? this.origBg :this.currentStyle.backgroundImage.toString().replace('url("','').replace('")',''),
+	this.runtimeStyle.filter = "progid:DXImageTransform.Microsoft.AlphaImageLoader(src='" + this.origBg + "', sizingMethod='crop')",
+	this.runtimeStyle.backgroundImage = "none")),this.pngSet=true)
+	);
+}
+* html #footer .b{
+	background:url(../images/none.gif) fixed;
+	filter:progid:dximagetransform.microsoft.alphaimageloader(src='images/bg-footer-round.png', sizingmethod='crop');
+}
+* html .promo-block .more{
+	background:url(../images/none.gif) fixed;
+	filter:progid:dximagetransform.microsoft.alphaimageloader(src='images/btn-read-more.png', sizingmethod='crop');
+}
+* html .navbar{
+	background:url(../images/none.gif) fixed;
+	filter:progid:dximagetransform.microsoft.alphaimageloader(src='images/bg-navbar.png', sizingmethod='crop');
+}
+* html #header .logo{
+	background:url(../images/none.gif) fixed;
+	filter:progid:dximagetransform.microsoft.alphaimageloader(src='images/logo.png', sizingmethod='crop');
+}
+* html .search-form .bg-shadow{
+	background:url(../images/none.gif) fixed;
+	filter:progid:dximagetransform.microsoft.alphaimageloader(src='images/bg-shadow-search.png', sizingmethod='crop');
+}
+* html .slide-box .bg-slide-b{
+	background:url(../images/none.gif) fixed;
+	filter:progid:dximagetransform.microsoft.alphaimageloader(src='images/bg-slide-b.png', sizingmethod='crop');
+}
+.blog-post .post-meta {
+	margin: 0;	
+}
+.newsletter .nl-subscribe {
+	padding: 4px 0 4px 0;
+}

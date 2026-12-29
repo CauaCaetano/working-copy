@@ -1,0 +1,178 @@
+/* Style Sheet for rosedalemanorbc.com created by imTheWebGuy.com May 2007*/
+body {
+	background-color: #FFE4B5;
+}
+p {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11pt;
+	margin-top: 0px;
+	margin-right: 100px;
+	margin-bottom: 0px;
+	margin-left: 100px;
+}
+.nomargin {
+	margin: 0px;
+}
+
+.lgScriptTitle {
+	font-family: Script;
+	font-size: 24pt;
+	font-weight: normal;
+	text-align: center;
+	margin: 0px 0px 10px;
+	padding: 0px;
+
+}
+.smScriptTitle {
+
+	font-family: Script;
+	font-size: 18pt;
+	font-weight: normal;
+	text-align: center;
+}
+table.navmenuReg{
+	background-color: none;
+	/*margin-top:5px;
+		float : left;*/
+}
+table.navmenuReg TD{
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	text-decoration: none;
+}
+table.navmenuReg TD A {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	WIDTH: 180px;	
+	margin: 0px;
+	display: block;
+	padding: 4px;
+	text-align:center;
+	background-position: center;
+}
+
+.navmenuReg a:link{
+	text-decoration: none;
+	color: #F0F0C0;
+	background-color: #5B3900;
+	border: 1px solid #5B3900;
+
+	/*border: 1px solid #FFFFCC;*/
+}
+.navmenuReg a:visited{
+	text-decoration: none;
+	color: #F0F0C0;
+	background-color: #5B3900;
+	/*border: 1px solid #FFFFCC;*/
+}
+.navmenuReg a:active{
+	text-decoration: none;
+	color: #5B3900;
+	background-color: #FEFDCB;
+	/*border: 1px solid #FFFFCC;*/
+}
+.navmenuReg a:hover{
+	text-decoration: none;
+	color: #5B3900;
+	background-color: #FEFDCB;
+	/*border: 1px solid #FFFFCC;*/
+}
+h1 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12pt;
+	color: #533302;
+	text-align: center;
+	margin: 10px 0px;
+
+}
+hr {
+	color: #3C2402;
+	width: 60%;
+	height: 1px;
+
+}
+.address {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	color: #402702;
+	text-align: center;
+}
+a:link {
+	color: #5B3900;
+	text-decoration: none;
+}
+a:visited {
+	color: #5B3900;
+	text-decoration: none;
+}
+a:active {
+	color: #713800;
+	text-decoration: underline;
+}
+a:hover {
+	color: #713800;
+	text-decoration: underline;
+}
+.seotext {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 8px;
+	color: #5B3900;
+	text-align: center;
+}
+.maintable {
+	background-color: #FDF0E2;
+	border: 1px solid #5B3900;
+}
+h2 {
+
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11pt;
+	color: #533302;
+	text-align: center;
+	margin: 10px 0px;
+}
+h3 {
+
+
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	color: #533302;
+	margin-top: 5px;
+	margin-right: 100px;
+	margin-bottom: 5px;
+	margin-left: 100px;
+}
+li {
+
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11pt;
+	margin-top: 0px;
+	margin-right: 100px;
+	margin-bottom: 0px;
+	margin-left: 100px;
+}
+.rtnButton {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #5B3900;
+	background-color: #FEFDCB;
+	border: 1px inset #5B3900;
+}
+.caption {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #5B3900;
+	text-align: center;
+	padding: 2px;
+	margin: 1px;
+
+}
+#LayerHolder {
+	position: absolute;
+	border: none;
+	height: 1px;
+}#videoholder {
+	margin: 0px auto;
+	width: 810px;
+}

@@ -1,0 +1,617 @@
+/*******************************
+
+Colours:
+    Company Green: #22B14C
+    Company Purple: #A349A4
+
+    Off-White: #e8e8e8
+*******************************/
+
+.slider-pane {
+    transition: all 500ms ease-in-out;
+}
+
+* {
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+/* Title styles */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-weight: 900;
+}
+
+.float-right {
+  float: right;
+}
+
+.float-left {
+  float: left;
+}
+
+.clear-after:after {
+  content: '';
+  display: table;
+  clear: both;  
+}
+
+.text-center {
+  text-align: center;
+}
+
+/**
+* Simple container for content to go into.
+*/
+.container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/**
+* Makes the font bold.
+*/
+.bold {
+    font-weight: bold;
+}
+
+.content .main-content .g-map {
+  width: 100%;
+  height: 500px;
+}
+
+/**
+* For the overlay below.
+*/
+.g-map-wrap {
+  position:relative;
+}
+
+.g-map-wrap iframe {
+    width: 100%;
+    display: block;
+    pointer-events: none;
+    position:relative;
+}
+
+.g-map-wrap iframe.clicked {
+    pointer-events: auto;
+}
+
+/**
+* This implementation allows screen readers to still read the text.
+* Using 'display: none' hides it for screen readers aswell.
+*/
+.hide {
+  position: absolute;
+  top: -9999px;
+  left: -9999px;
+}
+
+.hide-mobile {
+  display: none;
+}
+
+.btn-cta {
+  display: inline-block;
+  padding: 10px 30px;
+  text-decoration: none;
+  border: 2px solid #209f45;
+  background-color: #209f45;
+  color: #e8e8e8;
+  width: 100%;
+  box-sizing: border-box;
+  font-weight: normal;
+}
+
+.btn-cta:hover {
+  background-color: #209f45;
+  color: #e8e8e8;
+}
+
+
+.clearfloat {
+    clear: both;
+}
+
+
+/**
+* It makes something hide as if it wasnt there on mobile. If you want screen readers
+* to still see the content, use .hide instead.
+*/
+.hide-on-mobile, .main-content img{
+    display: none;
+}
+
+/* HEADER */
+
+/**
+* Hamburger menu
+*/
+#nav-mobile-toggle img {
+    height: 20px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.main-header 
+{
+  background-color: #04114e;
+  position: relative;
+  text-align: center;
+}
+
+/**
+* The logo in the header.
+*/
+.logo-img {
+  display: inline-block;
+  position: relative;
+  text-align: center;
+}
+
+.logo-img a {
+  height: 116px;
+}
+
+/**
+* The part below the header with keywords in such as HMI, PLC, SCADA.
+*/
+.keywords {
+    background-color: #2e2e2e;
+    color: #e8e8e8;
+    text-align: center;
+    border-top: 4px solid #22B14C; 
+    border-bottom: 4px solid #A349A4; 
+    min-height: 30px;
+    box-sizing: border-box;
+}
+
+
+.keywords ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+}
+
+.keywords ul li {
+    display: inline-block;
+    padding: 4px 10px 3px 10px;
+}
+
+.main-navigation {
+  color: #e8e8e8;
+}
+
+/**
+* Main navbar list
+*/
+.main-navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+/**
+* Navbar links
+*/
+.main-navigation a {
+    color: #e8e8e8;
+    text-decoration: none;
+    display: inline-block;
+    width: 100%;
+    box-sizing: border-box;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+    transition: 200ms all;
+}
+
+.main-navigation ul li a:hover{
+    background-color: #404040;
+}
+
+/**
+* For the ones that have more links as a dropdown.
+*/
+.main-navigation ul li a:not(:only-child):after{
+    padding-left: 4px;
+    content: ' ▾';
+}
+
+.nav-dropdown li a.dropdown-item, 
+.main-navigation .selected{
+    background-color: #404040;
+}
+
+.nav-dropdown a.dropdown-item:hover{
+    background-color: #505050;
+}
+
+
+/* END HEADER */
+
+
+/* SLIDER */
+
+.img-slider {
+    height: 250px;
+    background-color: black;
+}
+
+.img-slider.default {
+    border-top: 4px solid #A349A4;
+    border-bottom: 4px solid #22B14C;
+}
+
+
+/* END SLIDER */
+
+
+.content {
+    min-height: 200px;
+}
+
+
+.content article {
+	line-height: 1.6;
+}
+
+
+
+/* LOGO SECTION */
+
+.logos {
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background: #dedede;
+}
+
+.logos img {
+    height: 60px;
+    filter: grayscale(0);
+    transition: all 200ms ease-in-out;
+    padding: 10px 20px;
+}
+
+.logos img:hover {
+    filter: grayscale(0)
+}
+
+.client-logos img 
+{
+    height: 28px;
+    padding: 20px;
+}
+/*
+
+.client-logos img{
+    height: 36px;
+    padding: 38px;
+}
+*/
+
+
+
+/* END LOGO SECTION */
+
+
+.call-to-action {
+    text-align: center;
+}
+
+
+/* FOOTER */
+
+.main-footer {
+    background-color: #2e2e2e;
+    color: #e8e8e8;
+    border-top: 4px solid #A349A4;
+}
+
+    /*  SECTIONS  */
+    .section {
+        clear: both;
+        padding: 0px;
+        margin: 0px;
+    }
+
+    /*  COLUMN SETUP  */
+    .col {
+        display: block;
+        float:left;
+        margin: 1% 0 1% 1.6%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+    .col:first-child { margin-left: 0; }
+
+    /*  GROUPING  */
+    .group:before,
+    .group:after { content:""; display:table; }
+    .group:after { clear:both; }
+    .group { zoom:1; /* For IE 6/7 */ }
+
+    /*  GRID OF THREE  */
+    .span_3_of_3 { width: 100%; }
+    .span_2_of_3 { width: 66.13%; }
+    .span_1_of_3 { width: 32.26%; }
+    
+    .col.span_1_of_3.last {
+        margin-top: 0;
+    }
+
+    /*  GO FULL WIDTH BELOW 640 PIXELS */
+    @media only screen and (max-width: 640px) {
+        .col {  margin: 1% 0 1% 0%; }
+        .span_3_of_3, .span_2_of_3, .span_1_of_3 { width: 100%; }
+        .hide-on-collapse { display: none; }
+        .col.span_1_of_3.last { margin-top: -15px;padding: 0; padding-left: 10px; }
+    }
+
+
+address p {
+    margin: 0;
+    padding: 0;
+    font-style: normal;
+}
+
+/**
+* Copyright notice at the bottom of the footer.
+*/
+footer .copy {
+    font-size: 12px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.footer-navigation ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-navigation>ul>li>a
+{ 
+    font-weight: bolder;
+}
+
+.footer-navigation ul li a
+{
+    text-decoration: none;
+    color: #e8e8e8;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.footer-navigation ul li a:hover
+{
+    text-decoration: underline;
+}
+
+.footer-navigation ul li ul
+{
+    margin-left: 10px;
+}
+
+.footer-contact a{
+    color: #e8e8e8;
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    text-decoration: underline;
+}
+
+/* END FOOTER */
+
+.main-content {
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+.main-content:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.case-study-client-logo {
+  height: 40px;
+  margin-top: 20px;
+  padding: 3px
+}
+
+.list-item {
+  display: inline-block;
+  background: #ccc;
+  width: 100%;
+  color: #2e2e2e;
+  text-decoration: none;
+  margin: 10px 0;
+  box-sizing: border-box;
+}
+
+.list-item:hover {
+  text-decoration: underline;
+}
+
+
+.group.experience .span_1_of_3 img{
+  width: 100%;
+}
+
+.partner-img {
+  width: 200px;
+  margin-top: 20px;
+}
+
+.product-diagram {
+  width: 70%;
+}
+
+.panel {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 4px;
+  margin: 20px 0;
+  box-shadow: 0px 0px 4px #ccc;
+}
+
+.panel:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.external-site-link {
+  float: right;
+  padding: 6px 20px;
+  border: 2px solid #209f45;
+  text-decoration: none;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #209f45;
+  color: #e8e8e8;
+}
+
+.external-site-link:hover {
+  background-color: #209f45;
+  color: #e8e8e8;
+}
+
+
+@media only screen and (min-width: 902px) {
+    /* For desktops: */
+    
+    .container {
+        max-width: 1000px;
+        position: relative;
+    }
+    
+    .hide-on-mobile, .main-content img{
+        display: block !important;
+    }
+    
+    /* HEADER */
+    
+    .main-header 
+    {
+      background-color: #04114e;
+      position: relative;
+      text-align: left;
+    }
+
+    /**
+    * The logo in the header.
+    */
+    .logo-img {
+      display: inline-block;
+      position: relative;
+      height: 116px;
+    }
+
+    .logo-img a {
+      height: 116px;
+    }
+
+    
+    #nav-mobile-toggle {
+        display: none;
+    }
+    
+    .main-navigation {
+      float: right;
+      margin-top: 46px;
+      display: inline-block;
+    }
+
+    .main-navigation ul{
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .main-navigation ul li{
+        float: left;
+        position: relative;
+    }
+
+    .main-navigation ul li a{
+        display: block;
+        padding: 0 12px;
+        line-height: 40px;
+        background: #04114e;
+        color: #e8e8e8;
+        text-decoration: none;
+    }
+
+    .nav-dropdown {
+        position: absolute;
+        z-index: 100;
+        display:none;
+    }
+
+    .nav-dropdown a{
+        width: 252px;
+    }
+  
+  
+  .keywords ul li {
+    
+    padding: 4px 35px 3px 35px;
+  }
+    /* END HEADER */
+    
+    /* SLIDER */
+    
+    .img-slider {
+        height: 400px;
+    }
+    
+    /* END SLIDER */
+    
+    .logos img {
+        height: 120px;
+        filter: grayscale(1);
+        transition: all 200ms ease-in-out;
+        padding: 10px 50px;
+    }
+    
+    .client-logos img{
+        height: 36px;
+        padding: 38px;
+    }
+    
+  .external-site-link, .btn-cta {
+    color: #209f45;
+    transition: all 80ms linear;
+    width: auto;
+    background-color: transparent;
+  }  
+  
+  
+  
+  
+    /* FOOTER */
+    
+    .col.span_1_of_3.last {
+        margin-top: 0;
+        padding-left: 10px;
+    }
+    
+    /* END FOOTER */
+  
+  
+  .list-item {
+    width: 300px;
+  }
+}

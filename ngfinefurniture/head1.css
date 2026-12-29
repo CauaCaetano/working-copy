@@ -1,0 +1,29 @@
+.head1 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	color: #D1904F;
+	vertical-align: top;
+}
+.Titletext {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 28px;
+	color: #D1904F;
+	text-align: left;
+}
+.copyright {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	color: #000;
+}
+.bodytextjust {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #000;
+	text-align: justify;
+}
+.clientquotetext {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: italic;
+	color: #930;
+}

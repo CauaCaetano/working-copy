@@ -1,0 +1,333 @@
+/*=.=.=.=.=---STYLE FOR---=.=.=.=.=*/
+
+/* Getting the new tags to behave */
+article, aside, audio, 
+canvas, command, 
+datalist, details, 
+embed, 
+figcaption, figure, footer, 
+header, hgroup, 
+keygen, 
+meter, 
+nav, 
+output, 
+progress, 
+section, source, 
+video {
+	display:block;
+}
+mark, 
+rp, rt, ruby, 
+summary, 
+time {
+	display:inline;
+}
+
+
+*,
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+     -moz-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'CronosProRegular';
+    src: url('../fonts/CronosProRegular.eot');
+    src: url('../fonts/CronosProRegular.eot') format('embedded-opentype'),
+         url('../fonts/CronosProRegular.woff2') format('woff2'),
+         url('../fonts/CronosProRegular.woff') format('woff'),
+         url('../fonts/CronosProRegular.ttf') format('truetype'),
+         url('../fonts/CronosProRegular.svg#CronosProRegular') format('svg');
+}
+
+@font-face {
+    font-family: 'CronosProSemiboldCapt';
+    src: url('../fonts/CronosProSemiboldCapt.eot');
+    src: url('../fonts/CronosProSemiboldCapt.eot') format('embedded-opentype'),
+         url('../fonts/CronosProSemiboldCapt.woff2') format('woff2'),
+         url('../fonts/CronosProSemiboldCapt.woff') format('woff'),
+         url('../fonts/CronosProSemiboldCapt.ttf') format('truetype'),
+         url('../fonts/CronosProSemiboldCapt.svg#CronosProSemiboldCapt') format('svg');
+}
+
+
+
+/* Global properties */
+*{ padding:0px; margin:0px; outline:none; border:none; list-style:none; text-decoration:none; }
+.noBdr{ border:none !important; }
+.clr{ line-height:0px; font-size:0px; clear:both; }
+
+body{ font:normal 14px/18px Arial, Helvetica, sans-serif; color:#fff; background: #360b01;}
+.wraper{width: 100%; float: left;}
+.top_prt{width: 100%; position: relative;}
+.admin-bar .top_prt_inr { top: 30px; }
+.top_prt_inr{width: 100%; position: fixed; padding: 6px 0; left: 0; top: 0; border-top: 1px solid #ff2e05; background: #360b01; z-index: 999;}
+.container{width: 1000px; margin: 0 auto;}
+.logo{width: auto; float: left;}
+.nav_prt{width: auto; float: right;}
+.nav_prt ul{padding: 0; margin: 0; float: left;}
+.nav_prt ul li{float: left; margin: 0 0 0 52px;}
+.nav_prt ul li a{font: 500 15px/70px 'Raleway', sans-serif; color: #f4ecee; text-transform: uppercase;}
+
+.banner{width: 100%; float: left; position: relative; margin: 80px 0 0 0; border-bottom: 1px solid #ff2e05;}
+.banner_inr{width: 100%; float: left;}
+.banner_inr img{width: 100%; float: left;}
+.ban_mid{width: 100%; height: 100%; position: absolute; left: 0; top: 0;}
+.ban_txt{width: 730px; margin: 0 auto;}
+.ban_txt_pic{width: 100%; float: left;}
+.ban_txt_pic img{float: right; margin: 45px 0 0 0; width: auto;}
+.ban_txt_main{width: 100%; float: left; background: #360b01; padding: 30px; margin: 68px 0 0 0;}
+.ban_txt_main p{font: normal 28px/35px 'CronosProRegular'; color: #f4ecee; text-align: center;}
+.ban_txt_main p span{color: #ff2e05;}
+.inr_caro{width: 100%; position: absolute; left: 0; top: 63%; z-index:99999; background: #360B01;}
+.caro_prt{width: 100%; float: left;}
+.caro_inr{width: 100%; float: left;}
+.caro_bit li{ margin: 0 2px 0 0; padding: 0 0px 0 0; background: url(../images/dot.png) no-repeat right center;}
+.caro_bit li{font: normal 15px/57px 'Raleway', sans-serif; color: #f4ecee; text-transform: uppercase; padding: 0 23px 0 21px; width: auto !important;}
+
+.bot_ban{width: 100%; float: left; display: none;}
+.bot_ban img{width: 100%; float: left; border-bottom: 1px solid #ff2e05;}
+.main_body{width: 100%; float: left; background: #fff; padding: 0 0 70px 0;}
+.abt_top{width: 100%; float: left; text-align: center; padding: 55px 0 0 0;}
+.abt_top h4{font: 500 16px/30px 'Raleway', sans-serif; color: #64524b; text-transform: uppercase;}
+.abt_top img{margin: 0 0 22px 0 0;}
+.abt_top h3{font: normal 30px/35px 'CronosProRegular'; color: #ff2e05; padding: 20px 0 0 0;}
+.abt_top h3 p{  color: #ff2e05; font:normal 30px/35px "CronosProRegular"; padding: 15px 0 0 0;}
+.abt_top p{  color: #64524b; font:normal 22px/26px "CronosProRegular"; padding: 15px 0 0 0;}
+.abt_top p strong{font: bold 22px/28px 'CronosProRegular', sans-serif; color:#ff2e05; }
+.abt_top p span{font-size: 25px; color: #ff2e05;}
+.abt_body{width: 100%; margin: 50px 0 0 0; float: left;}
+.abLft{width: 475px; float: left;}
+.abLft p{font: normal 22px/30px 'CronosProRegular'; color: #64524b; padding: 0 0 15px 0;}
+.abLft p span{color: #ff2e05;}
+.abLft p strong{color: #ff2e05;}
+.abLft img{width: 100%; float: left;}
+
+.abRit{width: 475px; float: right;}
+.abRit p{font: normal 22px/30px 'CronosProRegular'; color: #64524b; padding: 0 0 15px 0;}
+.abRit p span{color: #ff2e05;}
+.abRit p strong{color: #ff2e05;}
+.abRit img{width: 100%; float: left;}
+
+
+
+.add_ban{width: 100%; background: url(../images/backBg.jpg) no-repeat 0 0; background-size: 100% 100%; padding: 52px 0 68px 0; float: left;}
+.mid_txt{width: 100%; float: left; text-align: center;}
+.mid_txt h3{font: normal 28px/40px 'Raleway', sans-serif; color:#ff2e05; padding: 0 0 15px 0;}
+.mid_txt h3 span{color: #ff2e05;}
+.mid_txt ul{margin: 10px 0 0 0; padding: 0; float: left; text-align: center; width: 100%;}
+.mid_txt ul li{display: inline-block; margin: 0 50px 0 0; font: normal 28px/30px 'CronosProRegular'; color: #d5b9b7;}
+.mid_txt ul li img{float: left; margin: 0 12px 0 0;}
+.mid_txt ul li a{font: normal 28px/30px 'CronosProRegular'; color: #d5b9b7;}
+.mid_txt ul li:last-child{margin: 0;}
+.bot_gap{padding-bottom: 75px !important;}
+.main_footer{width: 100%; float: left; background: #4a231a; padding: 18px 0 35px 0; border-top: 6px solid #fff;}
+.foot_logo{width: 100%; float: left;}
+.foot_bot{width: 100%; float: left; margin: 25px 0 0 0;}
+.foot_list{width: 525px; float: left; }
+.foot_list ul{width: 100%; float: left; padding: 0; margin: 0;}
+.foot_list ul li{width: 50%; float: left; margin: 15px 0 0 0;}
+.foot_list ul li label{width: 80px; float: left; font: normal 18px/22px 'CronosProRegular'; color: #ff2e05;}
+.foot_list ul li span{width: auto; float: left; font: normal 18px/22px 'CronosProRegular'; color: #f4ecee;}
+.foot_list ul li span a{font: normal 18px/22px 'CronosProRegular'; color: #f4ecee;}
+
+.foot_list2{width: 360px; float: left; margin: 0 0 0 115px;}
+.foot_list2 ul{width: 100%; float: left; padding: 0; margin: 0;}
+.foot_list2 ul li{width: 50%; float: left; margin: 15px 0 0 0;}
+.foot_list2 ul li a{font: normal 18px/22px 'CronosProRegular'; color: #f4ecee;}
+
+
+/*===============mob_menu==============*/
+
+.mob_menu{width: 50%; float: right; display: none;}
+.mob_menu img{float: right; margin: 10px 0 0 0;}
+.mob_menu_list{width: 100%; float: left; display: none;}
+.mob_menu_list ul{width: 100%; float: left; margin: 0; padding: 0;}
+.mob_menu_list ul li{width: 100%; float: left;}
+.mob_menu_list ul li a{display: block; font: 500 12px/30px 'Raleway', sans-serif; color: #f4ecee; text-transform: uppercase;}
+
+
+#home { 
+	
+	background: url(../images/backBg.jpg) no-repeat 0 0 ;
+	background-size: 100% 100%;
+	background-attachment: fixed;
+	background-origin: initial;
+	background-clip: initial;
+	background-size: cover;
+	background-repeat:no-repeat;
+	background-position:100% 0; 
+	position:relative;
+	min-height:228px;
+}
+
+
+/*===============contact==============*/
+.otr_menu{width: 100%; float: left; position: fixed; z-index: 11; margin: 80px 0 0 0; background: #f5f1f1; border-bottom: 1px solid #b2a6a2;}
+.otr_inr_mnu{width: 100%; float: left; text-align: center;}
+.otr_inr_mnu ul{width: 100%; float: left; padding: 0; margin: 0; text-align: center;}
+.otr_inr_mnu ul li{display: inline-block; margin: 0 30px;}
+.otr_inr_mnu ul li a{font: 500 16px/45px 'Raleway', sans-serif; color: #64524c;}
+.cont_body{width: 100%; margin: 40px 0 0 0;}
+.cont_body_top{width: 100%; float: left; margin-top: -6px; }
+.cont_body_top h2{font: 28px/32px 'CronosProRegular'; color: #ff0000; text-align: center;}
+.cont_body_top p{font: normal 30px/32px 'CronosProRegular'; color: #ff0000; padding: 14px 0 0 0; text-align: center;}
+.map_box{width: 100%; float: left; margin: 25px 0 0 0; color: #000;}
+.cont_body_bot{width: 100%; float: left; margin: 60px 0 0 0;}
+.in_bot_lft{width: 48%; float: left;}
+.redBer{width: 100%; float: left; background: #ff0000; text-align: center; font: 400 18px/35px 'Raleway', sans-serif; color: #fff; text-transform: uppercase;}
+.in_dit{width: 100%; float: left; margin: 10px 0 0 0;}
+.in_dit p{font: 400 18px/28px 'Raleway', sans-serif; color: #000;}
+.in_dit p a{color: #ff2222;}
+.in_dit p span{color: #ff2222;}
+.in_bot_rit{width: 48%; float: right;}
+
+.mob_clk{width: 100%; float: left; display: none;}
+.mob_clk img{float: right;}
+.otr_menuMob{width: 100%; float: left; margin: 0 0 0 0; background: #f5f1f1; border-bottom: 1px solid #b2a6a2; display: none;}
+.otr_menuMob{width: 100%; float: left;}
+.otr_menuMob ul{width: 100%; float: left; padding: 0; margin: 0;}
+.otr_menuMob ul li{float: left; width: 100%; padding: 0 5%;}
+.otr_menuMob ul li a{font: 500 16px/45px 'Raleway', sans-serif; color: #64524c;}
+
+.no_bg{background: none !important;}
+
+/*==============products================*/
+.product_sec{ width: 100%; float: left; text-align: center;}
+.product_sec h4{ padding: 160px 0 0; margin: 0px; text-align: center; font: 500 16px/20px 'Raleway', sans-serif; color:#64524b; text-transform: uppercase; }
+.product_sec p{ padding: 26px 0 0; margin: 0px; text-align: center; font: normal 22px/24px 'CronosProRegular'; color:#64524b; }
+.product_sec p span{ color:#ff2e05; font-family: 'CronosProSemiboldCapt';}
+.product_text{ width: 100%; float: left;}
+.product_text h3{ padding: 24px 0 0; margin: 0px; text-align: center; font: normal 27px/28px 'CronosProRegular'; color:#ff2e05; }
+.product_text_left{ width: 490px; float: left; margin-top: 22px;}
+.product_text_left p{ padding: 0px; margin: 0px; font: normal 22px/24px 'CronosProRegular'; color:#64524b; text-align: left;}
+.right_sec{ float: right;}
+.product_details{ width: 100%; float: left;}
+.product_details ul{ padding: 0px; margin: 0px; list-style: none;}
+.product_details ul li{ padding: 0px; margin: 25px 30px 0 0; float: left; width: 227px;}
+.product_details ul li:last-child{ margin-right: 0px;}
+.product_box{ width: 100%; float: left;}
+.product_pic{ width: 100%; float: left;}
+.product_pic img{ width: 100%; float: left;}
+.product_text{ width: 100%; float: left;}
+.product_text p{ padding: 0px; margin: 10px 0 0; font: normal 20px/24px 'CronosProRegular'; color:#64524b; text-align: left;}
+.product_text p a{ color:#64524b; }
+.product_pdng{ padding-top: 72px;}
+
+/*==============our_work================*/
+.our_work_sec{ width: 100%; float: left; margin-top: 114px;}
+.our_work_sec h4{ text-align: center; padding: 0 0 6px 0; margin: 0px; font: 500 16px/18px 'Raleway', sans-serif; color:#64524b; text-transform: uppercase; }
+
+.our_work_box{ width: 320px; float: left; margin-right: 20px;}
+.our_work_box img{ width: 100%; margin-top: 20px; float: left;}
+.our_work_box:last-child{ margin-right: 0px;}
+a.anchor {    display: block;    position: relative;    top: -135px;}
+
+.tp-caption.largebrownbg{  color: #f4ecee !important; font:normal 25px/36px "Raleway",sans-serif !important; text-align: center !important; padding:20px !important;}
+
+
+
+/*.our_work_sec a{ display: none;}*/
+.our_work_sec a.gg-link{ display: block !important;}
+.con_t{ margin:120px 0 0 0;}
+
+/*Customization By Mirza*/
+.nav_prt ul li a:hover { color: #ff2e05; }
+div#huge_it_gallery_container_2 { margin: 35px 75px; }
+/*li.menu-item.current-menu-item a { color: #ff2e05; }*/
+
+.ftg-items { margin-left: 56px; margin-top: 15px; }
+
+/* =Print Style
+-------------------------------------------------------------- */
+
+@media print {
+	body {
+		background: none !important;
+	}
+	#wrapper {
+		clear: both !important;
+		display: block !important;
+		float: none !important;
+		position: relative !important;
+	}
+	#header {
+		border-bottom: 2pt solid #000;
+		padding-bottom: 18pt;
+	}
+	#colophon {
+		border-top: 2pt solid #000;
+	}
+	#site-title,
+	#site-description {
+		float: none;
+		line-height: 1.4em;
+		margin: 0;
+		padding: 0;
+	}
+	#site-title {
+		font-size: 13pt;
+	}
+	.entry-content {
+		font-size: 14pt;
+		line-height: 1.6em;
+	}
+	.entry-title {
+		font-size: 21pt;
+	}
+	#access,
+	#branding img,
+	#respond,
+	.comment-edit-link,
+	.edit-link,
+	.navigation,
+	.page-link,
+	.widget-area {
+		display: none !important;
+	}
+	#container,
+	#header,
+	#footer {
+		margin: 0;
+		width: 100%;
+	}
+	#content,
+	.one-column #content {
+		margin: 24pt 0 0;
+		width: 100%;
+	}
+	.wp-caption p {
+		font-size: 11pt;
+	}
+	#site-info,
+	#site-generator {
+		float: none;
+		width: auto;
+	}
+	#colophon {
+		width: auto;
+	}
+	img#wpstats {
+		display: none;
+	}
+	#site-generator a {
+		margin: 0;
+		padding: 0;
+	}
+	#entry-author-info {
+		border: 1px solid #e7e7e7;
+	}
+	#main {
+		display: inline;
+	}
+	.home .sticky {
+		border: none;
+	}
+}
+@media screen and (max-width: 500px) { 
+	.nbs-flexisel-container {
+		/*display: none !important;*/
+	}
+}

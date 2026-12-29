@@ -1,0 +1,140 @@
+/*
+Theme Name: Unicon Child Theme
+Description: Unicon Child Theme for your Customizations
+Author: minti
+Template: unicon
+Version: 1.0
+*/
+
+@import url("../unicon/style.css");
+
+#header { box-shadow: 0 0 0 #fff; }
+#footer { max-width: 1280px;  margin: 4px auto;}
+#footer .widget h3 { font: 1.4rem Montserrat, Arial, Helvetica, sans-serif !important;}
+#footer a { font-size: 1.1rem;}
+#footer a:hover { text-decoration: none;}
+#footer .textwidget {font-size: 1rem;}
+#footer .container {max-width: none !important;}
+#footer .container .columns { margin-left: 0px; margin-right: 0px;}
+#footer .container .one-third.columns {
+    width: 33%;
+}
+.container .four.columns { width: 250px;}
+.container .column, .container .columns { margin-left: 10px; margin-right: 10px; text-align: center;}
+.container-fluid { width: 96%; max-width: 1280px;}
+.row {margin-bottom: 0;}
+
+/* .box {opacity: 0; overflow:hidden; position: relative;} */
+.box {opacity: 1; overflow:hidden; position: relative;}
+
+.box a, .box p {font-size: 1.5rem; color: #777;}
+.box a:hover {text-decoration: none; color: white;}
+.box-text { display: flex; justify-content: center; align-items: center;  flex-direction: column; padding: 0 20px;}
+.box-image:hover { transform: scale(0.98);}
+#lg-img:hover {transform: scale(1) !important;}
+.box-map {padding: 0 !important;}
+.box-text h2, .box-overlay h2, .box-text h3, .box-text h4, .box-post a {
+	font-family: Montserrat, Arial, Helvetica, sans-serif; line-height: 150%; color: white; 			text-transform: uppercase; text-shadow: 0 0 10px #6f6f6f; font-weight: 100;}
+.box-text h2, .box-overlay h2 {font-size: 1.7em; max-width: 85%; }
+.box-text span {font-weight: 700;}
+.box-text h3 {font-size: 2em; opacity: 0.7;}
+.box-post {padding: 0px !important;}
+.box-post a {font-size: 1.6em;}
+.box-post h3 {font-size: 1.2em !important; color: #666 !important;}
+.box-post p {font-size: 1.4em !important; color: white;}
+.box-text h4 {font-size: 2em;}
+.box-image {padding: 0 !important;}
+.box-image, .box-text, .box-post { border: 2px solid white; transition: transform 0.5s;}
+.box-other { padding: 10px; text-align: center;	}
+.box-overlay {
+	width: 360px;
+	background: #b1c2e6;;
+	text-align: center;
+	position: absolute;
+	z-index: 1000;
+	top: 42%;
+	left: calc(50% - 180px);
+	padding: 20px;
+}
+.box-text h2.strip {
+    font-size: 2.2em !important;
+    z-index: 1000;
+    position: absolute;
+    margin: 20px;
+    padding: 10px;
+    left: -20px;
+    background:  #99a49e;
+    width: 100% !important;
+    bottom: -20px;
+}
+.box-post { opacity: 1;}
+
+.header-v4 .navigation-wrap {border-top: 0px solid white !important;}
+.header-v4 .logo {  margin-bottom: 10px !important;}
+
+#insta_loader #sbi_images .sbi_item {visibility: hidden;}
+
+
+@media (min-width: 1200px) {
+/* 	.box-text {padding: 6% 50px  0 !important; } */
+	.box-text h2,.box-overlay h2 { font-size: 1.9em !important;}
+}
+
+@media (max-width: 768px) {
+.box-text h2, .box-overlay h2 {
+    font-size: 1.5em !important;
+    max-width: 90% !important;
+}
+	a i.fa {
+        font-size: 30px !important;
+	}
+	#mobile-navigation-btn{
+       margin-right: 20px;
+	}    
+	.loader img {
+		width: 60% !important;
+		left: calc(50% - 100px) !important;
+	}
+	#footer .container .one-third.columns {
+     width: 100% !important; 
+	}
+}
+
+/* HOME */
+		.page-id-17601 .box-text, .page-id-17601 .box-post  { text-align: center; background: #99a49e !important;}
+		.page-id-17601 #navigation > ul > #menu-item-2775 > a {font-weight: 700; color:  #99a49e;}
+		.page-id-17601 .home-link {font-weight: 700; color: white !important;}
+/* ANTIQUES */
+		.page-id-17612 .box-text { text-align: center; background: #c8beb3;}
+		.page-id-17612 #navigation > ul > #menu-item-2774 > a {font-weight: 700; color:  #c8beb3;}
+		.page-id-17612 .antiques-link {font-weight: 700; color: white !important;}
+/* VINTAGE */
+		.page-id-17616 .box-text { text-align: center; background: #8a735c;}
+		.page-id-17616 #navigation > ul > #menu-item-2773 > a {font-weight: 700; color:  #8a735c;}
+		.page-id-17616 .vintage-link {font-weight: 700; color: white !important;}
+/* INTERIORS */
+		.page-id-17636 .box-text { text-align: center; background: #fbe1e1;}
+		.page-id-17636 #navigation > ul > #menu-item-2772 > a {font-weight: 700; color:  #fbe1e1;}
+		.page-id-17636 .interiors-link {font-weight: 700; color: white !important;}
+/* CAFE */
+		.page-id-17621 .box-text { text-align: center; background: #b5babd;}
+		.page-id-17621 #navigation > ul > #menu-item-2776 > a {font-weight: 700; color:  #b5babd;}
+		.page-id-17621 .cafe-link {font-weight: 700; color: white !important;}
+/* CONTACT */
+		.page-id-17618 .box-text { text-align: center; background: #9fb9c6;}
+		.page-id-17618 #navigation > ul > #menu-item-795 > a {font-weight: 700; color:  #9fb9c6;}
+		.page-id-17618 .visit-link {font-weight: 700; color: white !important;}
+
+#navigation > ul > li > a { text-transform: uppercase; font-size: 18px !important;
+	padding: 10px !important; margin-bottom: 5px !important; margin-top: 5px !important;
+}
+#navigation > ul > li > a:hover {text-decoration: none !important;}
+
+#navigation > ul > #menu-item-17663 > a:hover { background:  #99a49e; color: white;}
+#navigation > ul > #menu-item-17662 > a:hover { background:  #c8beb3; color: white;}
+#navigation > ul > #menu-item-17661 > a:hover { background:  #8a735c; color: white;}
+#navigation > ul > #menu-item-17658 > a:hover { background:  #fbe1e1; color: white;}
+#navigation > ul > #menu-item-17659 > a:hover { background:  #b5babd; color: white;}
+#navigation > ul > #menu-item-17660 > a:hover { background:  #9fb9c6; color: white;}
+
+.member-login {position: absolute !important; right: 10% !important;  bottom: 0px !important; font-weight: 700; font-size: 1.1em;}

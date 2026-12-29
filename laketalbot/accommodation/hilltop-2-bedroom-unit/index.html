@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><meta name="robots" content="noindex,nofollow">
+
+<meta charset="UTF-8">
+<title>Lake Tallbot Tourist Park - HILLTOP 2 BEDROOM UNIT</title>
+<meta name="description" content="New 2 bedroom units fully self-contained with ensuite.
+1 Queen bed in main room &amp; 2 single beds in 2nd room.
+All linen provided with all beds made up.
+A short walk to Lake Talbot Lookout and walking tracks nearby.">
+<meta name="keywords" content="Lake Talbot, Narrandera accommodation">  
+
+		<link href="/working-copy/laketalbot/styles.css" rel="stylesheet" type="text/css">
+		<script type="text/javascript" src="/working-copy/laketalbot/linked/cms/js/jquery.js"></script>  	
+<link rel="stylesheet" href="/working-copy/laketalbot/leftMenuStyle.css" type="text/css">
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+<link rel="stylesheet" type="text/css" href="/working-copy/laketalbot/styles.css">
+<link rel="stylesheet" type="text/css" href="/working-copy/laketalbot/css/media.css">
+<link href="/working-copy/laketalbot/font-awesome.css" rel="stylesheet" type="text/css">
+      <!-----------------------all size-------------->
+        <!--[if IE]> <link rel="stylesheet" type="text/css" href="internetExplorer.css" /> <![endif]-->
+        <!-- SCRIPTS -->
+        <!--[if lt IE 9]><script defer="defer" src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+        <!-- html5.js for IE less than 9 -->
+        <!--[if lt IE 9]>
+        <script defer="defer" src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+        <![endif]-->
+        <!-- css3-mediaqueries.js for IE less than 9 -->
+        <!--[if lt IE 9]>
+        <script defer="defer" src="http://css3-mediaqueries-js.googlecode.com/svn/trunk/css3-mediaqueries.js"></script>
+        <![endif]-->
+        
+        <script type="text/javascript">
+        if (navigator.userAgent.match(/iPhone/i) || navigator.userAgent.match(/iPad/i)) {
+        var viewportmeta = document.querySelectorAll('meta[name="viewport"]')[0];
+        if (viewportmeta) {
+        viewportmeta.content = 'width=device-width, minimum-scale=1.0, maximum-scale=1.0';
+        document.body.addEventListener('gesturestart', function() {
+        viewportmeta.content = 'width=device-width, minimum-scale=0.25, maximum-scale=1.6';
+        }, false);
+        }
+        }
+        </script>
+   	   <!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7/html5shiv.min.js"></script><![endif]-->
+
+<script type="text/javascript" src="/working-copy/laketalbot/js/jquery-1.10.2.min.js"></script>
+<script type="text/javascript" src="/working-copy/laketalbot/js/script.js"></script>
+  <script type="text/javascript">
+$s = jQuery.noConflict();
+$s(document).ready(function(){
+$s('#nav').prepend('<a class="toggleMenu" href="javascript:void(0)">Menu</a>');
+});
+</script>
+
+<link rel="stylesheet" href="/working-copy/laketalbot/linked/cms/css/lightbox_new.css" type="text/css">
+
+<script>
+		$=jQuery.noConflict();
+  			$(document).ready(function($){
+			$(".lightbox").click(function(e){
+			e.preventDefault();
+			var lightboxImagePath = $(this).attr('href');
+			
+			//alert(lightboxImagePath.substring(lightboxImagePath.lastIndexOf('.')+1));
+			var fileExtension = lightboxImagePath.substring(lightboxImagePath.lastIndexOf('.')+1);
+			
+			var imageNumber = $('.lightbox').index($(this))+1;
+			var NumberOfImage = $(".lightbox").length;
+			var lightboxCloseImage = "/linked/cms/images/close.png";
+			if(!$(".black_overlay").length)
+			{
+				//Create Overlay background for lightbox.
+				var objBody = document.getElementsByTagName("body").item(0);	
+				var objOverlay = document.createElement("div");
+				objOverlay.setAttribute('id','fade');
+				objOverlay.setAttribute('class','black_overlay');
+				//objOverlay.setAttribute('onclick','removeLightBox()');
+				objBody.appendChild(objOverlay);
+			}
+			$("#fade").css("display","block");
+			if (fileExtension=="png" || fileExtension =="jpg" || fileExtension =="jpeg" || fileExtension =="gif")
+			{
+				var imageNumber = $('.lightbox').index($(this))+1;
+				var NumberOfImage = $(".lightbox").length;
+				var lightboxCloseImage = "/linked/cms/images/close.png";
+				if(!$(".white_content").length)
+				{
+					var objBody = document.getElementsByTagName("body").item(0);
+					//  Create Lightbox canvas to display image.
+					var objCanvas = document.createElement("div");
+					objCanvas.setAttribute('id','canvas');
+					objCanvas.setAttribute('class','white_content');
+					objBody.appendChild(objCanvas);
+					
+					//  Create lightbox_canvas image tag to contain lightbox image.
+					var objLightboxImg = document.createElement("img");
+					objLightboxImg.setAttribute('id','lightbox_canvas');
+					objLightboxImg.setAttribute('src','#');
+					objLightboxImg.setAttribute('alt',"");
+					objCanvas.appendChild(objLightboxImg);
+					
+					//  Create close image container div.
+					var objCloseDiv = document.createElement("div");
+					objCloseDiv.setAttribute('id','closeImg');
+					objCanvas.appendChild(objCloseDiv);
+					
+					//  Create close image anchor tag.
+					var objCloseAnchor = document.createElement("a");
+					objCloseAnchor.setAttribute("href","javascript:void(0)");
+					objCloseDiv.appendChild(objCloseAnchor);
+					//  Create close image image tag to contain close image.
+					var objCloseImg = document.createElement("img");
+					objCloseImg.setAttribute('src',lightboxCloseImage);
+					objCloseImg.setAttribute('alt','');
+					objCloseImg.setAttribute('onclick','removeLightBoxByImg()');
+					objCloseAnchor.appendChild(objCloseImg);
+					
+					//  Create Image Count Div. 
+					var objImageCountDiv = document.createElement("div");
+					objImageCountDiv.setAttribute('id','imageCount');
+					objCloseDiv.appendChild(objImageCountDiv);
+					
+				}
+					document.getElementById("lightbox_canvas").src = lightboxImagePath;
+					
+					$("#canvas").fadeIn("slow",function(){
+					$("#closeImg").slideDown("slow");
+					});
+					$("#imageCount").text(imageNumber+" Image of "+NumberOfImage);
+			}
+			else if(fileExtension =="html" || fileExtension =="htm" || fileExtension =="pdf" || fileExtension =="com" || fileExtension =="au" || fileExtension =="asp" || fileExtension =="aspx" || fileExtension =="net" || fileExtension =="org" || fileExtension =="asn" || fileExtension =="map" || fileExtension =="jsp" || fileExtension =="nz")
+			{
+				var lightboxCloseImage = "/linked/cms/images/closeIframeLightbox.png";
+				if(!$("#IframeLightboxcontainer").length)
+				{
+				
+					var objBody = document.getElementsByTagName("body").item(0);
+					// Create Iframe container DIV
+					var objContainerDiv = document.createElement("div");
+					objContainerDiv.setAttribute("id","IframeLightboxcontainer");
+					
+						objContainerDiv.style.height = 500+"px";
+					
+						objContainerDiv.style.width = 350+"px";
+						
+					objContainerDiv.setAttribute("class","lightbox_iframe")
+					objBody.appendChild(objContainerDiv);
+
+					
+					// Create Close Div 
+					var ObjCloseIframeDiv = document.createElement("div");
+					ObjCloseIframeDiv.setAttribute('id','closeIframe');
+					objContainerDiv.appendChild(ObjCloseIframeDiv);
+					
+					// Create Close Image
+					var objCloseIframeImg = document.createElement("img");
+					objCloseIframeImg.setAttribute('src',lightboxCloseImage);
+					objCloseIframeImg.setAttribute('alt','');
+					objCloseIframeImg.setAttribute('onclick','removeIframe()');
+					ObjCloseIframeDiv.appendChild(objCloseIframeImg);
+					
+					
+								
+					// Create Iframe 
+					
+					var objIframe = document.createElement("iframe");
+					objIframe.setAttribute('id','iframeLight');
+					
+						objIframe.setAttribute('width',350+'px');
+					
+						objIframe.setAttribute('height',500+'px');
+					
+					
+					objIframe.setAttribute('scrolling','no');
+					objContainerDiv.appendChild(objIframe);
+					
+				}
+				
+				document.getElementById("iframeLight").src = lightboxImagePath;
+				$("#IframeLightboxcontainer").fadeIn(1000,function(){
+					$("#closeIframe").fadeIn("slow");
+				});
+				
+			}
+			});
+		});
+		
+		function removeLightBoxByImg()
+		{	
+			document.getElementById("fade").style.display = "none";
+			document.getElementById("canvas").style.display = "none";
+			document.getElementById("closeImg").style.display = "none";
+			document.getElementById("lightbox_canvas").src = "";
+		}
+		function removeIframe()
+		{
+			document.getElementById("fade").style.display = "none";
+			document.getElementById("IframeLightboxcontainer").style.display = "none";
+			document.getElementById("closeIframe").style.display = "none";
+			document.getElementById("iframeLight").src = "";
+			
+		}
+		
+	</script>
+<link rel="stylesheet" href="/working-copy/laketalbot/linked/cms/css/ContactSlider.css" type="text/css">
+<script type="text/javascript" src="/working-copy/laketalbot/linked/cms/js/ContactSlider.js"></script>
+
+		<script type="text/javascript">
+			ControlEnable("False");
+			animateSlider(Number("10000"));
+			setImgHHWW(Number("800"),Number("300"));
+		</script>
+		<link rel="stylesheet" href="/working-copy/laketalbot/linked/cms/css/ContactAdBanner.css" type="text/css">
+<script type="text/javascript" src="/working-copy/laketalbot/linked/cms/js/ContactAdBanner.js"></script>
+
+		<script type="text/javascript">
+			AnimateTime("4000");
+			setBannerHHWW(Number("500"),Number("200"));
+		</script>
+		
+
+</head>
+            
+		<body><div id="aviso-copia" style="position:relative;z-index:99999;background:#111;color:#fff;font:15px/1.45 Arial,sans-serif;padding:10px 16px;text-align:center">Working copy prepared for Lake Talbot Tourist Park. This is not the official website. Forms are switched off.</div>
+    <div class="container">
+    <!-- Start Header-->
+<header>	
+<div class="wrapper">
+             <div class="top-header">
+                <h1>02 6959 1302</h1>
+            </div> <div class="clear"></div>
+            <div class="logo-panel">
+            	<div class="l-left">
+                	<a href="laketalbot.contact.com.au"><img src="/working-copy/laketalbot/images/logo.gif" alt="logo-lake-talbot-tourist-park"></a>
+                </div>
+                <div class="l-right">
+                	&nbsp;
+                    <a href="http://www.toptouristparks.com.au/"><img src="/working-copy/laketalbot/images/gday.png" alt="logo top tourist parks"></a>
+                </div>
+                <div class="clear"></div>
+            </div>
+<div id="nav">
+
+<ul>
+<li><a href="/working-copy/laketalbot/" title="Home">Home</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/" title="Accommodation">Accommodation</a>
+<ul>
+<li><a href="/working-copy/laketalbot/accommodation/hilltop-2-bedroom-unit/" title="HILLTOP 2 BEDROOM UNIT">HILLTOP 2 BEDROOM UNIT</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin/" title="LAKEVIEW 2 BEDROOM CABIN">LAKEVIEW 2 BEDROOM CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin---disabled-friendly/" title="LAKEVIEW 2 BEDROOM CABIN - DISABLED FRIENDLY">LAKEVIEW 2 BEDROOM CABIN - DISABLED FRIENDLY</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-homestead-villa/" title="LAKEVIEW 2 BEDROOM HOMESTEAD VILLA">LAKEVIEW 2 BEDROOM HOMESTEAD VILLA</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-spa-cabin/" title="LAKEVIEW SPA CABIN">LAKEVIEW SPA CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/family-ensuite-cabin/" title="FAMILY ENSUITE CABIN">FAMILY ENSUITE CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-1-bedroom-ensuite-cabin/" title="LAKEVIEW 1 BEDROOM ENSUITE CABIN">LAKEVIEW 1 BEDROOM ENSUITE CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/motel-family-ensuite-cabin/" title="MOTEL FAMILY ENSUITE CABIN">MOTEL FAMILY ENSUITE CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/park-ensuite-cabin-dog-friendly/" title="PARK ENSUITE CABIN (Dog Friendly)">PARK ENSUITE CABIN (Dog Friendly)</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/park-cabin-no-ensuite-dog-friendly/" title="PARK CABIN NO ENSUITE (Dog friendly)">PARK CABIN NO ENSUITE (Dog friendly)</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/powered-sites/" title="POWERED SITES">POWERED SITES</a></li></ul>
+</li>
+<li><a href="/working-copy/laketalbot/facilities/" title="Facilities">Facilities</a>
+<ul>
+<li><a href="/working-copy/laketalbot/facilities/view-park-map/" title="VIEW PARK MAP">VIEW PARK MAP</a></li></ul>
+</li>
+<li><a href="/working-copy/laketalbot/bookings/" title="BOOKINGS">BOOKINGS</a></li>
+<li><a href="/working-copy/laketalbot/contact-us/" title="CONTACT US">CONTACT US</a></li></ul>
+</div>
+  </div>
+       <div class="clear"></div>
+</header></div>
+    
+    <!-- End Header-->
+  <!-- Start Section -->
+    <section>
+     <div class="wrapper">
+
+<div>
+	
+	
+			<div class="page_title">Hilltop 2 Bedroom Unit</div>
+
+		
+		<div class="description"><p>
+	New 2 bedroom units sleeps up to 4 people.&nbsp; 1 Queen bed &amp; 2 single beds.&nbsp; (All linen provided) Fully self-contained with ensuite.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+</div>
+	 
+</div>
+       <div class="clear"></div>
+     </div>
+    </section>
+    <!-- End Section -->
+
+ <footer>
+    	<div class="wrapper">
+        	<div class="footer-separator-r"> </div>
+                <ul class="f-menu">
+                    <li>
+                    <a href="/working-copy/laketalbot/accommodation/">Accommodation </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/privacy-policy/">Privacy Policy
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/cancellation-pet-policies/">Cancellation &amp; Pet Policies
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/terms-of-use/">Terms of Use
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/site-map/">Site Map
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/contact-us/">Contact Us
+                    </a>
+                    </li>
+                </ul>
+                
+                <div class="clear"></div>
+          <span class="copyright">Copyright © 2021-2022 Lake Talbot Tourist Park.</span>
+           </div>
+    </footer>
+    
+ 
+   
+   <!--<div id="facebook-plugin">
+   	<div  id="fb-btn" class="facebook-white"></div>
+   	<img src="/working-copy/laketalbot/images/fbpage.jpg" alt="Facebook Page">
+   </div>-->
+     <div class="clear"></div>    
+     
+
+
+	<a href="/working-copy/laketalbot/sitemap.xml"><img src="/working-copy/laketalbot/linked/images/sitemap.gif" alt="Google Sitemap" width="1" height="1" style="border:0px;"></a><a href="/working-copy/laketalbot/linked/index.asp"><img src="/working-copy/laketalbot/linked/images/links.gif" alt="Sites we would recommend" width="1" height="1" style="border:0px;"></a>
+
+	
+
+
+</body></html>

@@ -1,0 +1,229 @@
+* { padding: 0; margin: 0; }
+
+body {
+    font: 13px/normal Arial, Helvetica, sans-serif;
+}
+#wrapper {
+    margin: 0 auto;
+    width: 900px;
+    background: #FFFFFF url(images/wrapper_back.jpg) no-repeat center bottom;
+    border-top: none;
+    border-right: none;
+    border-bottom: none;
+    border-left: none;
+}
+#header {
+    color: #2E3F53;
+    width: 900px;
+    float: left;
+    border: 1px none #ccc;
+    height: 368px;
+    margin: 0px;
+    background:url(images/Weather-Telematics_web_header.jpg) no-repeat center top;
+    font: 14px/12px Arial, Helvetica, sans-serif;
+    vertical-align: bottom;
+    text-align: right;
+}
+#navigation {
+    float: left;
+    width: 870px;
+    border: 1px none #ccc;
+    background: url(images/line.jpg) no-repeat center center;
+    font: 13px Arial, Helvetica, sans-serif;
+    color: #FFFFFF;
+    letter-spacing: 5px;
+    padding: 15px;
+}
+#leftcolumn {
+    color: #193C6C;
+    margin: 30px 0px 0px 25px;
+    float: left;
+    border: 1px none #7796C4;
+    padding: 0px;
+    line-height: 27px;
+}
+#leftmiddle {
+    color: #697792;
+    float: left;
+    font: 12px/20px Arial, Helvetica, sans-serif;
+    text-align: justify;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    width: 450px;
+}
+#rightmiddle {
+    color: #333;
+    margin: 0px 4px 0px 0px;
+    padding: 10px;
+    height: 200px;
+    width: 200px;
+    float: left;
+    border-right: thin groove #999999;
+}
+#rightcolumn {
+    color: #697792;
+    margin: 30px 33px;
+    float: left;
+    font: 12px/28px Arial, Helvetica, sans-serif;
+    text-align: justify;
+    width: 484px;
+    border-top: none;
+    border-right: none;
+    border-bottom: none;
+    border-left: none;
+    padding-top: 0px;
+    vertical-align: sub;
+}
+#footer {
+    width: 900px;
+    border: 1px none #ccc;
+    background: url(images/line2.jpg) no-repeat center center;
+    font: 10px Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-left: 0px;
+    padding-right: 0px;
+    padding-bottom: 0px;
+    padding-left: 0px;
+    height: 10px;
+    clear: both;
+    float: none;
+}
+#flash {
+    float: left;
+    width: 900px;
+    color: #999999;
+    border: 1px none #ccc;
+    margin: 0px;
+    background: #26599C url(images/top_strip.jpg) no-repeat center center;
+    height: 15px;
+}
+#messages {
+    float: left;
+    width: 900px;
+    color: #999999;
+    border: 1px none #ccc;
+    margin: 0px;
+    background: #CCCCCC url(images/header_bg.gif);
+    height: 100px;
+    text-align: center;
+}
+#body_back {
+    background: #FFFFFF url(images/body_back.jpg) no-repeat center top;
+    height: 100%;
+    width: 100%;
+    visibility: inherit;
+    overflow: visible;
+    text-align: center;
+}
+.style1 {
+    color: #00447E
+}
+.style2 {
+    color: #00447E;
+    line-height: 18px;
+    font-weight: bold;
+    font-size: 12px;
+}
+.style3 {
+    color: #000000;
+    font-weight: bold;
+    font-style: italic;
+}
+.style4 {
+    color: #000000;
+    line-height: 17px;
+    text-align: left;
+}
+.style2Copy {
+    color: #00447E;
+    line-height: 17px;
+    font-weight: bold;
+}
+.style44 {
+    color: #000000;
+    text-align: left;
+    line-height: 12px;
+}
+#footer2 {
+    width: 900px;
+    border: 1px none #ccc;
+    margin: 0px auto 30px;
+    background: url(images/footer_bg.gif);
+    padding: 10px 0px 0px;
+    font: 10px/8px Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #4A6079;
+}
+#wrapper2 {
+    margin: 0 auto;
+    width: 900px;
+    background: #FFFFFF url(images/wrapper_back.jpg) no-repeat center bottom;
+    border: 2px solid #FFC525;
+}
+#leftcolumn2 {
+    color: #697792;
+    margin: 30px 0px 20px 25px;
+    float: left;
+    padding: 0px 7px 5px 5px;
+    width: 250px;
+    font: 12px/23px Arial, Helvetica, sans-serif;
+    text-align: left;
+    height: 800px;
+    border-top: 1px none #D7E2ED;
+    border-right: 1px solid #D7E2ED;
+    border-bottom: 1px none #D7E2ED;
+    border-left: 1px none #D7E2ED;
+}
+
+.fee-section {
+    clear: both;
+    margin: 20px 25px 30px;
+    padding: 15px 20px 20px;
+    border-top: 1px solid #D7E2ED;
+    color: #193C6C;
+    text-align: left;
+}
+
+.fee-section h3 {
+    color: #00447E;
+    font: bold 18px Arial, Helvetica, sans-serif;
+    margin: 0 0 10px 0;
+}
+
+.fee-section p {
+    font: 12px/20px Arial, Helvetica, sans-serif;
+    color: #697792;
+    margin: 0 0 12px 0;
+}
+
+.fee-table {
+    width: 100%;
+    border-collapse: collapse;
+    font: 12px/20px Arial, Helvetica, sans-serif;
+    color: #193C6C;
+}
+
+.fee-table th,
+.fee-table td {
+    border-bottom: 1px solid #D7E2ED;
+    padding: 8px 6px;
+    text-align: left;
+}
+
+.fee-table th {
+    background: #F3F7FB;
+    font-weight: bold;
+    color: #00447E;
+}
+
+.fee-table td.price {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.fee-table tr.last td {
+    border-bottom: none;
+}

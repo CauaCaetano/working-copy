@@ -1,0 +1,683 @@
+#cssmenu{
+
+	border:none;
+
+	border:0px;
+
+	margin:0px;
+
+	padding:0px;
+
+	font: 90% 'Verdana', 'Lucida Sans Unicode', 'Bitstream Vera Sans', 'Trebuchet Unicode MS', 'Lucida Grande', Helvetica, sans-serif;
+
+	font-size:14px;
+
+	font-weight:bold;
+
+	color: #FFFFFF;
+
+	}
+
+#cssmenu ul{
+
+	background:#4167B6;
+
+	height:32px;
+
+	list-style:none;
+
+	margin:0;
+
+	padding:0;
+
+	}
+
+#cssmenu li{
+
+	float:left;
+
+	padding:0px;
+
+	}
+
+#cssmenu li a{
+
+	background:#4167B6 url('seperator.gif') bottom right no-repeat;
+
+	color:#F4F4F4;
+
+	display:block;
+
+	font-weight:normal;
+
+	line-height:32px;
+
+	margin:0px;
+
+	padding:0px 12px;
+
+	text-align:center;
+
+	text-decoration:none;
+
+	}
+
+#cssmenu li a:hover, #cssmenu ul li:hover a{
+
+	background: #6384C7 url('hover.gif') bottom center no-repeat;
+
+	color:#FFFFFF;
+
+	text-decoration:none;
+
+	}
+
+#cssmenu li ul{
+
+	background:#4167B6;
+
+	display:none;
+
+	height:auto;
+
+	padding:0px;
+
+	margin:0px;
+
+	border:0px;
+
+	position:absolute;
+
+	width:225px;
+
+	z-index:200;
+
+	/*top:1em;
+
+	/*left:0;*/
+
+	}
+
+#cssmenu li:hover ul{
+
+	display:block;
+
+	
+
+	}
+
+#cssmenu li li {
+
+	background:url('sub_sep.gif') bottom left no-repeat;
+
+	display:block;
+
+	float:none;
+
+	margin:0px;
+
+	padding:0px;
+
+	width:225px;
+
+	}
+
+#cssmenu li:hover li a{
+
+	background:none;
+
+	
+
+	}
+
+#cssmenu li ul a{
+
+	display:block;
+
+	height:32px;
+
+	font-size:12px;
+
+	font-style:normal;
+
+	margin:0px;
+
+	padding:0px 10px 0px 15px;
+
+	text-align:left;
+
+	}
+
+#cssmenu li ul a:hover, #cssmenu li ul li:hover a{
+
+	background:#6384C7 url('hover_sub.gif') center left no-repeat;
+
+	border:0px;
+
+	color:#ffffff;
+
+	text-decoration:none;
+
+	}
+
+#cssmenu p{
+
+	clear:left;
+
+	}
+
+	
+
+.body  { 
+
+	background:url(images/daintree_secrets_background.jpg) no-repeat fixed center top; 	
+
+}
+
+
+
+.bullet {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 12px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 22px;
+
+	color: #FFFF00;
+
+}
+
+
+
+.bullet2 {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 11px;
+
+	font-style: normal;
+
+	font-weight: bold;
+
+	line-height: 22px;
+
+	color: #FFFFFF;
+
+}
+
+
+
+.price {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 14px;
+
+	font-style: normal;
+
+	font-weight: bold;
+
+	line-height: 22px;
+
+	color: #182745;
+
+}
+
+
+
+h1.subheadbeige {
+
+	font-family: Arial, Verdana, Helvetica, sans-serif;
+
+	font-size: 15px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 22px;
+
+	margin-bottom: 0px;
+
+	color: #FFFFFF;
+
+}
+
+
+
+.text {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 13px;
+
+	line-height: 20px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	color: #FFFFFF;
+
+	list-style-type: square;
+
+}
+
+a.text:link, a.text:active, a:link, a:active	{ 
+
+	color: #FFFFFF;
+
+	font-weight: bold; 
+
+	text-decoration: none;
+
+}
+
+a.text:visited, a:visited	{ color: #FFFFFF; font-weight:bold; text-decoration: none; }
+
+a.text:hover, a:hover	{ color: #FFFFFF; text-decoration: underline; }
+
+
+
+
+
+.telephone {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 22px;
+
+	font-style: normal;
+
+	font-weight: bold;
+
+	line-height: 22px;
+
+	color: #FFFF00;
+
+}
+
+
+
+
+
+.footer {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 12px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 22px;
+
+	color: #FFFFFF;
+
+}
+
+
+
+.footer2 {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 14px;
+
+	font-style: normal;
+
+	font-weight: bold;
+
+	line-height: 22px;
+
+	color: #FFFFFF;
+
+}
+
+
+
+
+
+.quicklinks {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 10px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 22px;
+
+	color: #FFFFFF;
+
+}
+
+
+
+.title {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 24px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 22px;
+
+	color: #2296C9;
+
+}
+
+
+
+.subtitle {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 16px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 22px;
+
+	color: #29422F;
+
+}
+
+
+
+.titlemed {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 16px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 22px;
+
+	color: #2296C9;
+
+}
+
+
+
+.titleblue {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 14px;
+
+	font-style: normal;
+
+	font-weight: bold;
+
+	line-height: 22px;
+
+	color: #0074C5;
+
+}
+
+
+
+.member {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 12px;
+
+	font-style: normal;
+
+	font-weight: bold;
+
+	line-height: 22px;
+
+	color: #757575;
+
+}
+
+
+
+.logo {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 11px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 18px;
+
+	color: #045A92;
+
+}
+
+
+
+.credit {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 9px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 18px;
+
+	color: #FFFFFF;
+
+}
+
+
+
+.location {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 22px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 18px;
+
+	color: #FFFFFF;
+
+}
+
+
+
+.small, label {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 12px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 20px;
+
+	color: #FFFFFF;
+
+	list-style-type: square;
+
+}
+
+
+
+#quote_form {
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-size: 12px;
+
+	font-style: normal;
+
+	font-weight: normal;
+
+	line-height: 22px;
+
+	color: #515151;
+
+    padding-bottom: 22px;
+
+}
+
+
+
+#quote label {
+
+    width: 300px;
+
+    float: left;
+
+    clear: left;
+
+
+
+}
+
+
+
+.quote_input {
+
+    width: 300px;
+
+    float: left;
+
+}
+
+
+
+.quote_textarea {
+
+    width: 300px;
+
+    float: left;
+
+}
+
+
+
+.quote_input2 {
+
+    width: 300px;
+
+    float: left;
+
+}
+
+
+
+.quote_checkbox {
+
+    width: 15px;
+
+    height: 15px;
+
+    float: left;
+
+}
+
+
+
+
+
+.field_error { color: #ff6666;}
+
+
+
+.info {
+
+    clear: both;
+
+    padding: 3px; margin: 3px;
+
+    width: 92%;
+
+    text-align: center;
+
+}
+
+
+
+.info a:link {
+
+    color: inherit;
+
+}
+
+
+
+.flashclass { 
+
+    width: 290px; 
+
+    height:  225px;
+
+    text-align: center;
+
+    color: white; 
+
+    margin: 0px 0px 0px 0px; 
+
+
+
+    }
+
+    
+
+ .mycustomscroll  
+
+    {
+
+    scrollbar-face-color: #0F0F11;
+
+    scrollbar-shadow-color: #191816;
+
+    scrollbar-highlight-color: black;
+
+    scrollbar-3dlight-color: #191816;
+
+    scrollbar-darkshadow-color: black;
+
+    scrollbar-track-color: #191816;
+
+    scrollbar-arrow-color: white;
+
+
+
+    /*Read more: http://www.webdesign.org/html-and-css/tutorials/define-page-scrollbar-styles.1410.html#ixzz0ffPvKJZQ*/
+
+     }
+
+
+
+    
+
+.flashclass img  {
+
+    border-width: 0;
+
+    }

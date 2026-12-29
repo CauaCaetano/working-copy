@@ -1,0 +1,22 @@
+
+
+@media screen and (max-width: 1000px) {
+    header .header_bottom_right_widget_holder .qode_icon_shortcode.fa-stack a span {
+        color: #303030 !important;   /* header icon initial color */  
+    }
+    header .header_bottom_right_widget_holder .qode_icon_shortcode.fa-stack a:hover span {
+        color: #fff !important;     /* header icon hover color */   
+    }
+    header .header_bottom_right_widget_holder .qode_icon_shortcode {
+        border-color: #303030 !important;    /* header icon border color */
+    }
+    header .header_bottom_right_widget_holder .qode_icon_shortcode a:hover {
+        background-color: #303030 !important;    /* header icon hover background color */
+    }
+    .header_bottom_right_widget_holder {
+        display: table-cell;
+        vertical-align: middle;
+        height: 100%;
+        padding: 0px;
+    }
+}

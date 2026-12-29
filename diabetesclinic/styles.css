@@ -1,0 +1,135 @@
+.title_brochure {
+	font: bold 9px Verdana, Arial, Helvetica, sans-serif;
+	color: e46600;
+}
+.text_small {
+	font: 9px/11px Verdana, Arial, Helvetica, sans-serif;
+	font-weight:normal;
+	color: #666666;
+}
+.indent {
+	color: white;
+	font: 1px Verdana, Arial, Helvetica, sans-serif;
+	padding: 0px 0px 0px 24px;
+}
+.ul_ital {
+	background-color: #FFFFFF;
+	margin: 0px;
+	font: italic 11px Verdana, Arial, Helvetica, sans-serif;
+	font-style:italic
+	color: #666666;
+}
+
+.print-margin {
+margin: 10px;
+
+
+}
+
+p {
+	text-align: left;
+	font-weight: normal;
+        }
+A:link {
+	color: #666666;
+	text-decoration: none;
+	font: 11px Verdana, Arial, Helvetica, sans-serif;
+	list-style: disc outside;
+}
+
+A:visited {
+	color: #9999FF;
+	text-decoration: none;
+	font: 11px Verdana, Arial, Helvetica, sans-serif;
+}
+A:hover {color: #3399CC; text-decoration: none}
+.subtitle1orange {
+	font: bold normal 12px Arial, Helvetica, sans-serif;
+	color: #FF6633;
+}
+A:active {color: #68D068; text-decoration: none}
+.ul {
+	color: #666666;
+	font: 11px Verdana, Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	list-style: disc outside;
+	font-weight: normal;
+}
+
+.ul_blue {
+	color: #336699;
+	text-decoration: none;
+}
+
+.reference {
+	color: #333333;
+	font: 10px Verdana, Arial, Helvetica, sans-serif;
+	font-weight:normal;
+}
+
+.main_text {
+	color: #333333;
+	list-style: disc outside;
+	text-decoration: none;
+	text-align: left;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+}
+
+.main_text_ital {
+	color: #333333;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	font-style:italic;
+}
+
+.content {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	color: #333333;
+	font-size: 10px;
+	font-weight: normal;
+	list-style: disc outside;
+}
+
+.subtitle1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	color: #336699;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.subtitle2 {
+	color: #336699;
+	font: italic bold 12px Verdana, Arial, Helvetica, sans-serif;
+}
+
+.new {
+	color: #CC3300;
+	font: bold 9px Verdana, Arial, Helvetica, sans-serif;
+}
+
+.title1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+color: #336699;
+font-size: 18px;
+font-weight: bold;
+
+}
+
+.title2 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+color: #336699;
+font-size: 16px;
+font-style:italic;
+
+}
+.text_bold {
+	font: bold 11px Verdana, Arial, Helvetica, sans-serif;
+	color: #666666;
+}
+x
+.notbold {
+	font-weight: normal;
+}

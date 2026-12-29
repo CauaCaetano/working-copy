@@ -1,0 +1,380 @@
+body {
+width : 900px;
+height : 100%;
+margin-left : auto;
+margin-right : auto;
+text-align : center;
+position : relative;
+}
+
+
+div.border {
+position : absolute;
+top : -6px;
+width : 900px;
+height : 100%;
+}
+
+
+div.top {
+position : relative;
+top : 40px;
+margin-left : auto;
+margin-right : auto;
+height : 100px;
+}
+
+
+div.content1 {
+position : relative;
+top : 90px;
+margin-left : auto;
+margin-right : auto;
+width : 800px;
+height : 204px;
+text-align : left;
+font-family : "arial";
+}
+
+
+div.price {
+color : blue;
+font-size : x-large;
+}
+
+
+div.facebooklink1 {
+position : absolute;
+top : 851px;
+left : 40px;
+background-color : #ffffff;
+width : 260px;
+}
+
+
+div.facebooklink1 a {
+color : #3b5998;
+text-decoration : none;
+font-size : 20px;
+font-weight : bold;
+font-family : "lucida grande", tahoma, verdana, arial, sans-serif;
+background-color : #ffffff;
+}
+
+
+div.facebooklink1 a img {
+color : #ffffff;
+text-decoration : none;
+}
+
+div.validcsslogo a {
+position : absolute;
+top : 860px;
+left : 700px;
+}
+
+div.validxhtmllogo a {
+position: absolute;
+top: 860px;
+left: 797px;
+}
+
+
+div.contactextralinks {
+margin-left : auto;
+margin-right : auto;
+width : 500px;
+}
+
+
+div.contactextralinks td {
+width : 300px;
+}
+
+
+div.contactextralinks a {
+color : #ffffff;
+text-decoration : none;
+}
+
+
+div.contactform {
+position : absolute;
+top : 410px;
+left : 80px;
+}
+
+
+div.contactformthanks a {
+color : #ffffff;
+text-decoration : none;
+}
+
+
+div.used {
+height:660px;
+overflow:scroll;
+}
+
+div.used table {
+border-style : solid;
+border-width : 2px;
+border-color : black;
+}
+
+
+div.used td {
+border-style : solid;
+border-width : 2px;
+border-color : black;
+}
+
+
+div.usedtitle {
+font-weight : bold;
+color : red;
+}
+
+
+div.usedlink {
+margin-left : auto;
+margin-right : auto;
+position : relative;
+width : 288px;
+}
+
+
+div.menu {
+position : absolute;
+top : 140px;
+width : 100%;
+}
+
+
+div.desctitle {
+text-align : center;
+font-size : 40px;
+height : 80px;
+}
+
+
+div.description {
+font-size : 28px;
+text-align : left;
+}
+
+
+div.specs {
+font-size : 20px;
+}
+
+
+div.content2 {
+position : relative;
+top : 90px;
+margin-left : auto;
+margin-right : auto;
+width : 800px;
+height : 204px;
+text-align : left;
+font-family : "Franklin Gothic Book";
+}
+
+
+div.content2 table {
+margin-left : 30px;
+white-space : nowrap;
+}
+
+
+div.content2 td {
+width : 190px;
+white-space : nowrap;
+}
+
+
+div.content2 a {
+color : #003300;
+text-decoration : none;
+font-size : 20px;
+font-weight : bold;
+}
+
+
+div.content3 {
+position : relative;
+top : 90px;
+margin-left : auto;
+margin-right : auto;
+width : 800px;
+height : 650px;
+text-align : left;
+font-family : "arial";
+overflow : scroll;
+}
+
+
+div.atvimages {
+display : block;
+float : left;
+padding : 8px;
+}
+
+
+div.specs {
+width : 154px;
+margin-right : auto;
+margin-left : auto;
+}
+
+
+p.sloganpart1 {
+color : #003300;
+font-size : 45px;
+font-weight : bold;
+white-space : nowrap;
+position : absolute;
+top : 75px;
+left : 455px;
+}
+
+
+p.sloganpart2 {
+color : #003300;
+font-size : 45px;
+font-weight : bold;
+white-space : nowrap;
+position : absolute;
+top : 420px;
+left : 20px;
+}
+
+/*uses webkit to rotate slogan text*/
+p.sloganpart1 {
+-webkit-transform: rotate(45deg); 
+-moz-transform: rotate(45deg); 
+-ms-transform: rotate(45deg); 
+-o-transform: rotate(45deg); 
+transform: rotate(45deg);
+}
+
+p.sloganpart2 {
+-webkit-transform: rotate(45deg); 
+-moz-transform: rotate(45deg); 
+-ms-transform: rotate(45deg); 
+-o-transform: rotate(45deg); 
+transform: rotate(45deg);
+}
+
+#menu_container #nav {
+position : relative;
+z-index : 1500;
+margin : 50px 0 150px 0;
+}
+
+#nav h2 {
+font-family : "arial", sans-serif;
+font-weight : normal;
+color : #090;
+}
+
+#nav h3 {
+font-family : "arial", sans-serif;
+font-weight : normal;
+}
+
+#pmenu {
+padding : 0;
+margin : 0 auto;
+list-style-type : none;
+display : table;
+}
+
+#pmenu ul {
+padding : 0;
+margin : 0;
+list-style-type : none;
+display : block;
+}
+
+#pmenu li ul {
+display : none;
+z-index : 1500;
+}
+
+#pmenu li a, #pmenu li a:visited {
+display : block;
+width : 120px;
+font-size : 17px;
+color : #fff;
+height : 25px;
+line-height : 24px;
+text-decoration : none;
+text-indent : 5px;
+border : 1px solid #000;
+border-width : 1px 0 1px 1px;
+text-align : left;
+}
+
+#pmenu li ul li a, #pmenu li ul li a:visited {
+border-width : 0 1px 1px 1px;
+}
+
+#pmenu li a.enclose, #pmenu li a.enclose:visited {
+border-width : 1px;
+}
+
+#pmenu li {
+float : left;
+background : #0e5eab;
+}
+
+#pmenu li.tc {
+display : table-cell;
+}
+
+#pmenu li:hover {
+position : relative;
+}
+
+#pmenu li:hover > a {
+background : #dfd7ca;
+color : #c00;
+}
+
+#pmenu li:hover > ul {
+display : block;
+position : absolute;
+top : -11px;
+left : 80px;
+padding : 10px 30px 30px 30px;
+background : transparent url(transparent.gif);
+width : 120px;
+}
+
+#pmenu > li:hover > ul {
+left : -30px;
+top : 16px;
+}
+
+#pmenu table {
+position : absolute;
+border-collapse : collapse;
+top : 0;
+left : 0;
+z-index : 100;
+font-size : 1em;
+}
+
+#pmenu li a:hover {
+position : relative;
+background : #dfd7ca;
+color : #c00;
+}
+
+#pmenu li a:active, #pmenu li a:focus {
+background : #dfd7ca;
+color : #c00;
+}
+
+

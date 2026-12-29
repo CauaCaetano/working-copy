@@ -1,0 +1,89 @@
+/* CSS Document */
+
+/* Main Structure_start */
+#wrapper{
+	width:790px;
+	background-color:#FFFFFF;
+	margin: 0 auto; 
+	text-align:left; 
+}
+#header{
+	position:relative;
+	width:790px;
+	margin:0px;
+}
+#container{
+	position:relative;
+	width:790px;
+	margin:0px;
+}
+#footer{
+	position:static;
+	clear:both; 
+	width:778px;
+	height:90px;
+	color:#1B5380;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	text-align:right;
+	padding-top:8px;
+	padding-right:12px;
+	border-top:#1B5380 1px solid;
+}
+/* Main Structure_end */
+
+/* Header_Element_start */
+#back_circle_pic_header{
+	width:790px;
+	background-repeat:no-repeat;
+	margin:0px;
+	padding:0px;
+	
+}
+#nav_area{
+	width:790px;
+	background-color:#FFFFFF;
+	margin:0px;
+	padding:0px;
+}
+/* Header_Element_end */
+
+/* Container_Element_start */
+#container_left_side{
+	float:left;
+	display:inline-block;
+	background-color: #EBEBEB;
+	width:180px;
+	height:480px;
+	margin:0px;
+}
+#submenu{
+	clear:both;
+	width:150px;
+	color:#1B5380;
+	font-family:Arial, Helvetica, sans-serif;
+	font-weight:bold;
+	font-size:13px;
+	margin:20px 15px 12px 16px;
+}
+#submenu a:link, #submenu a:visited{
+	color:#1B5380;
+	font-family:Arial, Helvetica, sans-serif;
+	font-weight:bold;
+	font-size:13px;
+	text-decoration:none;
+}
+#submenu a:hover{
+	color: #099;
+	background-color:#cff;
+	border:0px solid #1B5380;
+	font-family:Arial, Helvetica, sans-serif;
+	font-weight:bold;
+	font-size:13px;
+	/* text-decoration: underline;*/
+}
+/* Container_Element_end */
+
+/* Footer_Element_start */
+
+/* Footer_Element_end */

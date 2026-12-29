@@ -1,0 +1,57 @@
+body {
+	background-color: #EEEEEE;
+}
+
+h1 { font-size:20px; }
+
+.small { font-size:10px; }
+
+.nav a {
+    display:block;
+    width: 120px;
+    height: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    padding-left: 5px;
+    text-decoration: none;
+    background-color: Silver;
+	 margin-top: 1px;
+    border-bottom: solid #FFFFFF;
+}
+
+.nav a:link {
+    color: Black;
+}
+
+.nav a:visited {
+    color: Black;
+}
+
+.nav a:hover {
+    color: Red;
+}
+
+td {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+   color: #333333;
+}
+
+caption {
+	font-size: 18px;
+	font-weight: bold;
+   color: #333333;
+}
+
+a:link {
+	color: #333333;
+}
+
+a:visited {
+	color: #333333;
+}
+
+a:hover {
+	color: Red;
+}

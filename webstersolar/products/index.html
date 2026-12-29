@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#"><!--<![endif]--><head><meta name="robots" content="noindex,nofollow">
+	<meta charset="UTF-8">
+			
+	
+	
+
+		<!--[if lt IE 9]>
+	<script src="/working-copy/webstersolar/wp-content/themes/Divi/js/html5.js" type="text/javascript"></script>
+	<![endif]-->
+
+	<script type="text/javascript">
+		document.documentElement.className = 'js';
+	</script>
+
+	<title>Products</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v4.2.1 - https://yoast.com/wordpress/plugins/seo/ -->
+
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Products">
+<meta property="og:url" content="/working-copy/webstersolar/products/">
+<meta property="og:site_name" content="Webster Solar">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Products">
+<!-- / Yoast SEO plugin. -->
+
+<link rel="dns-prefetch" href="//fonts.googleapis.com">
+<link rel="dns-prefetch" href="//s.w.org">
+
+
+		
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link rel="stylesheet" id="rs-plugin-settings-css" href="/working-copy/webstersolar/wp-content/plugins/revslider/rs-plugin/css/settings.css?ver=4.6.93" type="text/css" media="all">
+<style id="rs-plugin-settings-inline-css" type="text/css">
+.tp-caption a{color:#ff7302;text-shadow:none;-webkit-transition:all 0.2s ease-out;-moz-transition:all 0.2s ease-out;-o-transition:all 0.2s ease-out;-ms-transition:all 0.2s ease-out}.tp-caption a:hover{color:#ffa902}
+</style>
+<link rel="stylesheet" id="divi-fonts-css" href="http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&amp;subset=latin,latin-ext" type="text/css" media="all">
+<link rel="stylesheet" id="divi-style-css" href="/working-copy/webstersolar/wp-content/themes/Divi/style.css?ver=3.0.34" type="text/css" media="all">
+<link rel="stylesheet" id="et-shortcodes-css-css" href="/working-copy/webstersolar/wp-content/themes/Divi/epanel/shortcodes/css/shortcodes.css?ver=3.0.34" type="text/css" media="all">
+<link rel="stylesheet" id="et-shortcodes-responsive-css-css" href="/working-copy/webstersolar/wp-content/themes/Divi/epanel/shortcodes/css/shortcodes_responsive.css?ver=3.0.34" type="text/css" media="all">
+<link rel="stylesheet" id="magnific-popup-css" href="/working-copy/webstersolar/wp-content/themes/Divi/includes/builder/styles/magnific_popup.css?ver=3.0.34" type="text/css" media="all">
+<script type="text/javascript" src="/working-copy/webstersolar/wp-includes/js/jquery/jquery.js?ver=1.12.4"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-content/plugins/revslider/rs-plugin/js/jquery.themepunch.tools.min.js?ver=4.6.93"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-content/plugins/revslider/rs-plugin/js/jquery.themepunch.revolution.min.js?ver=4.6.93"></script>
+
+
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="/working-copy/webstersolar/wp-includes/wlwmanifest.xml"> 
+
+
+
+
+		<script type="text/javascript">
+			jQuery(document).ready(function() {
+				// CUSTOM AJAX CONTENT LOADING FUNCTION
+				var ajaxRevslider = function(obj) {
+				
+					// obj.type : Post Type
+					// obj.id : ID of Content to Load
+					// obj.aspectratio : The Aspect Ratio of the Container / Media
+					// obj.selector : The Container Selector where the Content of Ajax will be injected. It is done via the Essential Grid on Return of Content
+					
+					var content = "";
+
+					data = {};
+					
+					data.action = 'revslider_ajax_call_front';
+					data.client_action = 'get_slider_html';
+					data.token = 'bd8a5e00f5';
+					data.type = obj.type;
+					data.id = obj.id;
+					data.aspectratio = obj.aspectratio;
+					
+					// SYNC AJAX REQUEST
+					jQuery.ajax({
+						type:"post",
+						url:"/working-copy/webstersolar/wp-admin/admin-ajax.php",
+						dataType: 'json',
+						data:data,
+						async:false,
+						success: function(ret, textStatus, XMLHttpRequest) {
+							if(ret.success == true)
+								content = ret.data;								
+						},
+						error: function(e) {
+							console.log(e);
+						}
+					});
+					
+					 // FIRST RETURN THE CONTENT WHEN IT IS LOADED !!
+					 return content;						 
+				};
+				
+				// CUSTOM AJAX FUNCTION TO REMOVE THE SLIDER
+				var ajaxRemoveRevslider = function(obj) {
+					return jQuery(obj.selector+" .rev_slider").revkill();
+				};
+
+				// EXTEND THE AJAX CONTENT LOADING TYPES WITH TYPE AND FUNCTION
+				var extendessential = setInterval(function() {
+					if (jQuery.fn.tpessential != undefined) {
+						clearInterval(extendessential);
+						if(typeof(jQuery.fn.tpessential.defaults) !== 'undefined') {
+							jQuery.fn.tpessential.defaults.ajaxTypes.push({type:"revslider",func:ajaxRevslider,killfunc:ajaxRemoveRevslider,openAnimationSpeed:0.3});   
+							// type:  Name of the Post to load via Ajax into the Essential Grid Ajax Container
+							// func: the Function Name which is Called once the Item with the Post Type has been clicked
+							// killfunc: function to kill in case the Ajax Window going to be removed (before Remove function !
+							// openAnimationSpeed: how quick the Ajax Content window should be animated (default is 0.3)
+						}
+					}
+				},30);
+			});
+		</script>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">		<style id="theme-customizer-css">
+																																				
+		
+																										
+		
+																														
+		@media only screen and ( min-width: 981px ) {
+																																																															
+					}
+					@media only screen and ( min-width: 1350px) {
+				.et_pb_row { padding: 27px 0; }
+				.et_pb_section { padding: 54px 0; }
+				.single.et_pb_pagebuilder_layout.et_full_width_page .et_post_meta_wrapper { padding-top: 81px; }
+				.et_pb_section.et_pb_section_first { padding-top: inherit; }
+				.et_pb_fullwidth_section { padding: 0; }
+			}
+		
+		@media only screen and ( max-width: 980px ) {
+																				}
+		@media only screen and ( max-width: 767px ) {
+														}
+	</style>
+
+	
+	
+	
+	<style id="module-customizer-css">
+			</style>
+
+	<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-24818458-41', 'auto');
+  ga('send', 'pageview');
+
+</script>
+</head>
+<body class="page-template-default page page-id-124 et_pb_button_helper_class et_fixed_nav et_show_nav et_cover_background et_pb_gutter windows et_pb_gutters3 et_primary_nav_dropdown_animation_fade et_secondary_nav_dropdown_animation_fade et_pb_footer_columns4 et_header_style_left et_pb_pagebuilder_layout et_right_sidebar et_divi_theme chrome"><div id="aviso-copia" style="position:relative;z-index:99999;background:#111;color:#fff;font:15px/1.45 Arial,sans-serif;padding:10px 16px;text-align:center">Working copy prepared for Webster Solar Energy. This is not the official website. Forms are switched off.</div>
+	<div id="page-container">
+
+	
+	
+		<header id="main-header" data-height-onload="66">
+			<div class="container clearfix et_menu_container">
+							<div class="logo_container">
+					<span class="logo_helper"></span>
+					<a href="/working-copy/webstersolar/">
+						<img src="/working-copy/webstersolar/wp-content/themes/Divi/images/logo.png" alt="Webster Solar" id="logo" data-height-percentage="54">
+					</a>
+				</div>
+				<div id="et-top-navigation" data-height="66" data-fixed-height="40">
+											<nav id="top-menu-nav">
+						<ul id="top-menu" class="nav"><li id="menu-item-49" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-49"><a href="/working-copy/webstersolar/">Home</a></li>
+<li id="menu-item-48" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-48"><a href="/working-copy/webstersolar/about-us/">About Us</a></li>
+<li id="menu-item-47" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor menu-item-has-children menu-item-47"><a href="/working-copy/webstersolar/products-and-systems/">Products and Systems</a>
+<ul class="sub-menu">
+	<li id="menu-item-132" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-124 current_page_item menu-item-has-children menu-item-132"><a href="/working-copy/webstersolar/products/">Products</a>
+	<ul class="sub-menu">
+		<li id="menu-item-122" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-122"><a href="/working-copy/webstersolar/accesories/">Accessories</a></li>
+		<li id="menu-item-137" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137"><a href="/working-copy/webstersolar/compact-back-power-units/">Compact Backup Power Units</a></li>
+		<li id="menu-item-134" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-134"><a href="/working-copy/webstersolar/batteries/">Batteries</a></li>
+		<li id="menu-item-138" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-138"><a href="/working-copy/webstersolar/charge-controllers/">Charge Controllers</a></li>
+		<li id="menu-item-136" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136"><a href="/working-copy/webstersolar/fridges/">Fridges and Freezers</a></li>
+		<li id="menu-item-133" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-133"><a href="/working-copy/webstersolar/generators/">Generators</a></li>
+		<li id="menu-item-719" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-719"><a href="/working-copy/webstersolar/grid-tie-inverters-and-chargers/">Inverter/Chargers</a></li>
+		<li id="menu-item-200" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-200"><a href="/working-copy/webstersolar/mobile-inverter-chargers/">Mobile Inverter Chargers</a></li>
+		<li id="menu-item-123" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-123"><a href="/working-copy/webstersolar/micro-hydro-systems/">Micro Hydro Systems</a></li>
+		<li id="menu-item-917" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-917"><a href="/working-copy/webstersolar/residential-grid-tie-inverters/">Residential Grid Tie Inverters</a></li>
+		<li id="menu-item-139" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-139"><a href="/working-copy/webstersolar/solar-panels-mounts/">Solar Panels</a></li>
+	</ul>
+</li>
+	<li id="menu-item-820" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-820"><a href="/working-copy/webstersolar/kits/">Kits</a>
+	<ul class="sub-menu">
+		<li id="menu-item-821" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-821"><a href="/working-copy/webstersolar/home-power-kits/">On Grid Home Kits</a></li>
+		<li id="menu-item-822" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-822"><a href="/working-copy/webstersolar/cabin-kits/">Off-Grid Cabin Kits</a></li>
+		<li id="menu-item-823" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-823"><a href="/working-copy/webstersolar/rv-boat-kits/">RV &amp; Boat Kits</a></li>
+		<li id="menu-item-718" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-718"><a href="/working-copy/webstersolar/rv-kits/">RV Kits</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-46" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-46"><a href="/working-copy/webstersolar/contact-us/">Contact Us</a></li>
+</ul>						</nav>
+					
+					
+					
+										<div id="et_top_search">
+						<span id="et_search_icon"></span>
+					</div>
+					
+					<div id="et_mobile_nav_menu">
+				<div class="mobile_nav closed">
+					<span class="select_page">Select Page</span>
+					<span class="mobile_menu_bar mobile_menu_bar_toggle"></span>
+				</div>
+			</div>				</div> <!-- #et-top-navigation -->
+			</div> <!-- .container -->
+			<div class="et_search_outer">
+				<div class="container et_search_form_container">
+					<form role="search" method="get" class="et-search-form" onsubmit="return false" data-off="1">
+					<input type="search" class="et-search-field" placeholder="Search …" value="" name="s" title="Search for:">					</form>
+					<span class="et_close_search_field"></span>
+				</div>
+			</div>
+		</header> <!-- #main-header -->
+
+		<div id="et-main-area">
+<div id="main-content">
+
+
+			
+				<article id="post-124" class="post-124 page type-page status-publish hentry">
+
+				
+					<div class="entry-content">
+					<div class="et_pb_section  et_pb_section_0 et_section_specialty">
+				
+				<div class="et_pb_row">
+					
+					<div class="et_pb_column et_pb_column_3_4  et_pb_column_0 et_pb_specialty_column">
+				
+				<div class=" et_pb_row_inner et_pb_row_inner_0">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_inner  et_pb_column_inner_0">
+				
+				<div class="et_pb_text et_pb_module et_pb_bg_layout_light et_pb_text_align_left  et_pb_text_0">
+				
+<h1><span style="text-decoration: underline;">Products<br>
+</span></h1>
+
+			</div> <!-- .et_pb_text --><div class="et_pb_filterable_portfolio et_pb_portfolio et_pb_filterable_portfolio_grid clearfix et_pb_module et_pb_bg_layout_light  et_pb_filterable_portfolio_0" data-posts-number="9">
+				<div class="et_pb_portfolio_filters clearfix"><ul class="clearfix"><li class="et_pb_portfolio_filter et_pb_portfolio_filter_all"><a href="#" class="active" data-category-slug="all">All</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="bup">Back Up Power Systems</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="batteries">Batteries</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="charge-controllers">Charge Controllers</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="fridges">Fridges</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="generators">Generators</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="inverters-chargers">Inverter/Chargers</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="mhs">Micro Hydro Systems</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="mic">Mobile Inverter Chargers</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="mobile-inverters">Mobile Inverters</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="products">Products</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="residential-grid-tie-inverters">Residential Grid Tie Inverters</a></li><li class="et_pb_portfolio_filter"><a href="#" data-category-slug="solar-panels">Solar Panels</a></li></ul></div><!-- .et_pb_portfolio_filters -->
+
+				<div class="et_pb_portfolio_items_wrapper ">
+					<div class="et_pb_portfolio_items">				<div id="post-1073" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers post-1073 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers">
+										<a href="/working-copy/webstersolar/project/pwm-solar-controller/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/04/Solar-Charge-Controller-1-300x284.jpg" alt="PWM Solar Controller" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/pwm-solar-controller/">PWM Solar Controller</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-1068" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers post-1068 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers">
+										<a href="/working-copy/webstersolar/project/mppt-solar-charge-controller-2/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/04/MPPT-1-300x284.jpg" alt="MPPT Solar Charge Controller" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/mppt-solar-charge-controller-2/">MPPT Solar Charge Controller</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-1063" class="et_pb_portfolio_item et_pb_grid_item project_category_batteries post-1063 project type-project status-publish has-post-thumbnail hentry project_category-batteries">
+										<a href="/working-copy/webstersolar/project/us-battery-l16-xc2/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/04/US-Battery-2-300x284.jpg" alt="US Battery L16 XC2" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/us-battery-l16-xc2/">US Battery L16 XC2</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-1025" class="et_pb_portfolio_item et_pb_grid_item project_category_solar-panels post-1025 project type-project status-publish has-post-thumbnail hentry project_category-solar-panels">
+										<a href="/working-copy/webstersolar/project/semi-flex-saronic-solar-panels/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/04/SR100-300x284.jpg" alt="Semi Flex Saronic Solar Panels" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/semi-flex-saronic-solar-panels/">Semi Flex Saronic Solar Panels</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-1018" class="et_pb_portfolio_item et_pb_grid_item project_category_solar-panels post-1018 project type-project status-publish has-post-thumbnail hentry project_category-solar-panels">
+										<a href="/working-copy/webstersolar/project/saronic-solar-panels/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/04/Large-Solar-Panel-2-1-300x284.png" alt="M36PCS (MONO) Saronic Solar Panels" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/saronic-solar-panels/">M36PCS (MONO) Saronic Solar Panels</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-572" class="et_pb_portfolio_item et_pb_grid_item project_category_batteries project_category_products post-572 project type-project status-publish has-post-thumbnail hentry project_category-batteries project_category-products">
+										<a href="/working-copy/webstersolar/project/u-s-battery-6-volt-deep-cycle-golf-cart-batteries/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/US_2200_72dpi-300x284.png" alt="U.S. Battery 6-Volt Deep Cycle Golf Cart Batteries" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/u-s-battery-6-volt-deep-cycle-golf-cart-batteries/">U.S. Battery 6-Volt Deep Cycle Golf Cart Batteries</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-555" class="et_pb_portfolio_item et_pb_grid_item project_category_batteries project_category_products post-555 project type-project status-publish has-post-thumbnail hentry project_category-batteries project_category-products">
+										<a href="/working-copy/webstersolar/project/tab-solar-2-volt-batteries/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Tubular-Battery-300x284.png" alt="Tubular 2 Volt Battery" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/tab-solar-2-volt-batteries/">Tubular 2 Volt Battery</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-1001" class="et_pb_portfolio_item et_pb_grid_item project_category_solar-panels post-1001 project type-project status-publish has-post-thumbnail hentry project_category-solar-panels">
+										<a href="/working-copy/webstersolar/project/canadian-solar-superpower-cs6k-300ms/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/01/CS6K-300x284.png" alt="Canadian Solar Superpower CS6K-300MS" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/canadian-solar-superpower-cs6k-300ms/">Canadian Solar Superpower CS6K-300MS</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-998" class="et_pb_portfolio_item et_pb_grid_item project_category_solar-panels post-998 project type-project status-publish has-post-thumbnail hentry project_category-solar-panels">
+										<a href="/working-copy/webstersolar/project/canadian-solar-maxpower-cs6u-330p/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/01/CS6-300x284.png" alt="Canadian Solar Maxpower CS6U-330P" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/canadian-solar-maxpower-cs6u-330p/">Canadian Solar Maxpower CS6U-330P</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-988" class="et_pb_portfolio_item et_pb_grid_item project_category_solar-panels post-988 project type-project status-publish has-post-thumbnail hentry project_category-solar-panels">
+										<a href="/working-copy/webstersolar/project/canadian-solar-cs6k/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/01/CS6-300x284.png" alt="Canadian Solar CS6K-275P" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/canadian-solar-cs6k/">Canadian Solar CS6K-275P</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-975" class="et_pb_portfolio_item et_pb_grid_item project_category_batteries post-975 project type-project status-publish has-post-thumbnail hentry project_category-batteries">
+										<a href="/working-copy/webstersolar/project/tubular-l16-battery/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/04/Discover-Energy-Storage-2-300x284.jpg" alt="Tubular L16 Battery" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/tubular-l16-battery/">Tubular L16 Battery</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-958" class="et_pb_portfolio_item et_pb_grid_item project_category_mobile-inverters post-958 project type-project status-publish has-post-thumbnail hentry project_category-mobile-inverters">
+										<a href="/working-copy/webstersolar/project/freedom-x-sine-wave-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/01/FreedomX-300x284.png" alt="Freedom X Sine Wave Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/freedom-x-sine-wave-inverter/">Freedom X Sine Wave Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-950" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers post-950 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers">
+										<a href="/working-copy/webstersolar/project/flex-max-80/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/01/flexmax60_db271330102b36a207c4c96920092a63.jpg" alt="Flex Max 80" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/flex-max-80/">Flex Max 80</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-944" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers post-944 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers">
+										<a href="/working-copy/webstersolar/project/me-pt100/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/01/magnum-pt100-300.jpg" alt="Me-PT100" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/me-pt100/">Me-PT100</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-931" class="et_pb_portfolio_item et_pb_grid_item project_category_bup project_category_inverters-chargers project_category_mic post-931 project type-project status-publish has-post-thumbnail hentry project_category-bup project_category-inverters-chargers project_category-mic">
+										<a href="/working-copy/webstersolar/project/freedom-xc-2-0-kw-invertercharger/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Freedom-xc-400x284.png" alt="Freedom XC 2.0 KW Inverter/Charger" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/freedom-xc-2-0-kw-invertercharger/">Freedom XC 2.0 KW Inverter/Charger</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-909" class="et_pb_portfolio_item et_pb_grid_item project_category_residential-grid-tie-inverters post-909 project type-project status-publish has-post-thumbnail hentry project_category-residential-grid-tie-inverters">
+										<a href="/working-copy/webstersolar/project/ap-systems-yc500a-microinverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/04/APS-1-300x284.jpg" alt="AP Systems YC500A Microinverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/ap-systems-yc500a-microinverter/">AP Systems YC500A Microinverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-906" class="et_pb_portfolio_item et_pb_grid_item project_category_residential-grid-tie-inverters post-906 project type-project status-publish has-post-thumbnail hentry project_category-residential-grid-tie-inverters">
+										<a href="/working-copy/webstersolar/project/solaredge-power-optimizer/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/01/solaredge-p300-400x284.jpg" alt="SolarEdge Power Optimizer" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/solaredge-power-optimizer/">SolarEdge Power Optimizer</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-896" class="et_pb_portfolio_item et_pb_grid_item project_category_residential-grid-tie-inverters post-896 project type-project status-publish has-post-thumbnail hentry project_category-residential-grid-tie-inverters">
+										<a href="/working-copy/webstersolar/project/solaredge-single-phase-inverters/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/01/solaredge-inverter-400x284.jpg" alt="SolarEdge Single Phase Inverters" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/solaredge-single-phase-inverters/">SolarEdge Single Phase Inverters</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-982" class="et_pb_portfolio_item et_pb_grid_item project_category_batteries post-982 project type-project status-publish has-post-thumbnail hentry project_category-batteries">
+										<a href="/working-copy/webstersolar/project/evl16a-a-battery/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/01/EVL16A-A_R_large-300x284.png" alt="EVL16A-A Battery" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/evl16a-a-battery/">EVL16A-A Battery</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-677" class="et_pb_portfolio_item et_pb_grid_item project_category_generators project_category_products post-677 project type-project status-publish has-post-thumbnail hentry project_category-generators project_category-products">
+										<a href="/working-copy/webstersolar/project/bs-10-kw1-standby-generator-system/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/BRIGS_10kW_front-300x284.png" alt="B&amp;S 10 kW1 Standby Generator System" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/bs-10-kw1-standby-generator-system/">B&amp;S 10 kW1 Standby Generator System</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-673" class="et_pb_portfolio_item et_pb_grid_item project_category_generators project_category_products post-673 project type-project status-publish has-post-thumbnail hentry project_category-generators project_category-products">
+										<a href="/working-copy/webstersolar/project/kohler-12-kw-generator/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/kohler-12res-12-kw-120-240v-300x284.png" alt="Kohler 12 kW Generator" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/kohler-12-kw-generator/">Kohler 12 kW Generator</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-669" class="et_pb_portfolio_item et_pb_grid_item project_category_generators project_category_products post-669 project type-project status-publish has-post-thumbnail hentry project_category-generators project_category-products">
+										<a href="/working-copy/webstersolar/project/yamaha-ef3000is-inverter-generator/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/EF3000iS-3-300x284.png" alt="Yamaha EF3000iS Inverter Generator" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/yamaha-ef3000is-inverter-generator/">Yamaha EF3000iS Inverter Generator</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-661" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-661 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/lcd-mppt-50a/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/LCD-MPPT-50A-300x284.png" alt="LCD MPPT 50A" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/lcd-mppt-50a/">LCD MPPT 50A</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-653" class="et_pb_portfolio_item et_pb_grid_item project_category_fridges project_category_products post-653 project type-project status-publish has-post-thumbnail hentry project_category-fridges project_category-products">
+										<a href="/working-copy/webstersolar/project/unique-18-cuft-propane-refrigerator/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/UGP-18SS_3-4-353x500-300x284.png" alt="Unique 18 cu/ft Propane Refrigerator" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/unique-18-cuft-propane-refrigerator/">Unique 18 cu/ft Propane Refrigerator</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-648" class="et_pb_portfolio_item et_pb_grid_item project_category_fridges project_category_products post-648 project type-project status-publish has-post-thumbnail hentry project_category-fridges project_category-products">
+										<a href="/working-copy/webstersolar/project/sundanzer-solar-refridgerators-freezers/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Sundanzer-Fridge-300x284.jpeg" alt="Sundanzer Solar Refridgerators &amp; Freezers" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/sundanzer-solar-refridgerators-freezers/">Sundanzer Solar Refridgerators &amp; Freezers</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-639" class="et_pb_portfolio_item et_pb_grid_item project_category_products project_category_rv-kits post-639 project type-project status-publish has-post-thumbnail hentry project_category-products project_category-rv-kits">
+										<a href="/working-copy/webstersolar/project/rvboat-kit-80/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/RV-KIT-80-300x284.png" alt="RV/Boat Kit 80" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/rvboat-kit-80/">RV/Boat Kit 80</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-637" class="et_pb_portfolio_item et_pb_grid_item project_category_products project_category_rv-kits post-637 project type-project status-publish has-post-thumbnail hentry project_category-products project_category-rv-kits">
+										<a href="/working-copy/webstersolar/project/rvboat-kit-280/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/RV-KIT-240-300x284.png" alt="RV/Boat Kit 280" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/rvboat-kit-280/">RV/Boat Kit 280</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-631" class="et_pb_portfolio_item et_pb_grid_item project_category_products project_category_rv-kits post-631 project type-project status-publish has-post-thumbnail hentry project_category-products project_category-rv-kits">
+										<a href="/working-copy/webstersolar/project/custom-solar-pv-kits/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/RV-KIT-CUSTOM-300x284.png" alt="Custom Solar (PV) Kits" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/custom-solar-pv-kits/">Custom Solar (PV) Kits</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-626" class="et_pb_portfolio_item et_pb_grid_item project_category_mhs project_category_products post-626 project type-project status-publish has-post-thumbnail hentry project_category-mhs project_category-products">
+										<a href="/working-copy/webstersolar/project/powerspout-lh-low-head/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Powerspout-LH-300x284.png" alt="Powerspout LH (Low Head)" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/powerspout-lh-low-head/">Powerspout LH (Low Head)</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-620" class="et_pb_portfolio_item et_pb_grid_item project_category_mhs project_category_products post-620 project type-project status-publish has-post-thumbnail hentry project_category-mhs project_category-products">
+										<a href="/working-copy/webstersolar/project/enhanced-pm/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Micro-Hydro-Generator-Model-300x284.png" alt="Enhanced PM Series" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/enhanced-pm/">Enhanced PM Series</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-592" class="et_pb_portfolio_item et_pb_grid_item project_category_products project_category_solar-panels post-592 project type-project status-publish has-post-thumbnail hentry project_category-products project_category-solar-panels">
+										<a href="/working-copy/webstersolar/project/12v-portable-solar-panels-canadian-energy/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Folding-Solar-Panel-2-300x284.png" alt="12V Portable Solar Panels by Canadian Energy" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/12v-portable-solar-panels-canadian-energy/">12V Portable Solar Panels by Canadian Energy</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-589" class="et_pb_portfolio_item et_pb_grid_item project_category_products project_category_solar-panels post-589 project type-project status-publish has-post-thumbnail hentry project_category-products project_category-solar-panels">
+										<a href="/working-copy/webstersolar/project/12v-solar-panels-invensun/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Invensun-Product-300x284.png" alt="12V Solar Panels from Invensun" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/12v-solar-panels-invensun/">12V Solar Panels from Invensun</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-562" class="et_pb_portfolio_item et_pb_grid_item project_category_batteries project_category_products post-562 project type-project status-publish has-post-thumbnail hentry project_category-batteries project_category-products">
+										<a href="/working-copy/webstersolar/project/discover-ev-series/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2018/04/Discover-Battery-1-300x284.jpg" alt="Discover EV Series" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/discover-ev-series/">Discover EV Series</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-574" class="et_pb_portfolio_item et_pb_grid_item project_category_batteries project_category_products post-574 project type-project status-publish has-post-thumbnail hentry project_category-batteries project_category-products">
+										<a href="/working-copy/webstersolar/project/surrette-renewable-series/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/rolls-battery-300x284.png" alt="Surrette Renewable Series" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/surrette-renewable-series/">Surrette Renewable Series</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-482" class="et_pb_portfolio_item et_pb_grid_item project_category_bup project_category_products post-482 project type-project status-publish has-post-thumbnail hentry project_category-bup project_category-products">
+										<a href="/working-copy/webstersolar/project/xantrex-powerhub-1800/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/PowerHub-1800.jpg" alt="Xantrex PowerHub 1800" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/xantrex-powerhub-1800/">Xantrex PowerHub 1800</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-477" class="et_pb_portfolio_item et_pb_grid_item project_category_bup project_category_products post-477 project type-project status-publish has-post-thumbnail hentry project_category-bup project_category-products">
+										<a href="/working-copy/webstersolar/project/xpower-powerpack-1500/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/PowerPack-1500-300x284.jpg" alt="XPower Powerpack 1500" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/xpower-powerpack-1500/">XPower Powerpack 1500</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-475" class="et_pb_portfolio_item et_pb_grid_item project_category_inverters-chargers project_category_products post-475 project type-project status-publish has-post-thumbnail hentry project_category-inverters-chargers project_category-products">
+										<a href="/working-copy/webstersolar/project/power-panel-packages/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/XW-Power-Panel-300x284.jpg" alt="Custom Power Panel" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/power-panel-packages/">Custom Power Panel</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-473" class="et_pb_portfolio_item et_pb_grid_item project_category_inverters-chargers project_category_products post-473 project type-project status-publish has-post-thumbnail hentry project_category-inverters-chargers project_category-products">
+										<a href="/working-copy/webstersolar/project/conext-sw-solar-hybrid-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/image003-300x284.jpg" alt="Conext SW Solar Hybrid Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/conext-sw-solar-hybrid-inverter/">Conext SW Solar Hybrid Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-471" class="et_pb_portfolio_item et_pb_grid_item project_category_inverters-chargers project_category_products post-471 project type-project status-publish has-post-thumbnail hentry project_category-inverters-chargers project_category-products">
+										<a href="/working-copy/webstersolar/project/conext-xw-solar-hybrid-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/conext_xw_8548e-300x284.jpg" alt="Conext XW+ Solar Hybrid Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/conext-xw-solar-hybrid-inverter/">Conext XW+ Solar Hybrid Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-466" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-466 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/mppt-solar-charge-controller/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/EPsolar-Tracer2210RN-MPPT-20A-100V-solar-charge-controller-12-24V-solar-panel-battery-charger-controller-true-300x284.jpg" alt="Tracer MPPT Solar Charge Controller" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/mppt-solar-charge-controller/">Tracer MPPT Solar Charge Controller</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-463" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-463 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/cp12v30a-charge-controller/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/CP12V30A-Image-300x284.png" alt="CP12V30A Charge Controller" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/cp12v30a-charge-controller/">CP12V30A Charge Controller</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-461" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-461 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/brat-midnite-solar/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/brat_front_web-300x284.png" alt="Brat by Midnite Solar" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/brat-midnite-solar/">Brat by Midnite Solar</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-459" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-459 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/solar-boost-3024il-blue-sky/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Blue_Sky_SolarBoost_3024iL--300x284.png" alt="Solar Boost 3024iL by Blue Sky" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/solar-boost-3024il-blue-sky/">Solar Boost 3024iL by Blue Sky</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-456" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-456 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/solar-boost-2512i-hv-blue-sky/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Blue-Sky-Solar-Boost-2512iX-300x284.png" alt="Solar Boost 2512i-HV by Blue Sky" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/solar-boost-2512i-hv-blue-sky/">Solar Boost 2512i-HV by Blue Sky</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-453" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-453 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/midnite-solar-classic-charge-controller-series/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/classic_charge-control-300x284.jpg" alt="MidNite Solar Classic Charge Controller Series" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/midnite-solar-classic-charge-controller-series/">MidNite Solar Classic Charge Controller Series</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-449" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-449 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/sunsaver-pwm-charge-controller/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Morningstar-SunSaver-SS-10L-300x284.png" alt="SunSaver PWM Charge Controller" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/sunsaver-pwm-charge-controller/">SunSaver PWM Charge Controller</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-447" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-447 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/c-series-pwm-charge-controller/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/xantrex-c35-300x284.jpg" alt="C Series PWM Charge Controller" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/c-series-pwm-charge-controller/">C Series PWM Charge Controller</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-422" class="et_pb_portfolio_item et_pb_grid_item project_category_charge-controllers project_category_products post-422 project type-project status-publish has-post-thumbnail hentry project_category-charge-controllers project_category-products">
+										<a href="/working-copy/webstersolar/project/conext-mppt-charge-controller/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/schneider-electric-conext-mppt-60-150-solar-charge-controller-2-286x284.jpg" alt="Conext MPPT Charge Controller" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/conext-mppt-charge-controller/">Conext MPPT Charge Controller</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-188" class="et_pb_portfolio_item et_pb_grid_item project_category_mic project_category_products post-188 project type-project status-publish has-post-thumbnail hentry project_category-mic project_category-products">
+										<a href="/working-copy/webstersolar/project/freedom-hf-inverter-charger/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Freedom-HFS-Inv-Chrgr-400x284.jpg" alt="Freedom HF Inverter / Charger" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/freedom-hf-inverter-charger/">Freedom HF Inverter / Charger</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-195" class="et_pb_portfolio_item et_pb_grid_item project_category_mic project_category_products post-195 project type-project status-publish has-post-thumbnail hentry project_category-mic project_category-products">
+										<a href="/working-copy/webstersolar/project/freedom-hfs-inverter-charger/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Freedom-HFS-Inv-Chrgr-400x284.jpg" alt="Freedom HFS Inverter / Charger" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/freedom-hfs-inverter-charger/">Freedom HFS Inverter / Charger</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-242" class="et_pb_portfolio_item et_pb_grid_item project_category_mobile-inverters project_category_products post-242 project type-project status-publish has-post-thumbnail hentry project_category-mobile-inverters project_category-products">
+										<a href="/working-copy/webstersolar/project/digital-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Digital-Inv-400x284.jpg" alt="Digital Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/digital-inverter/">Digital Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-239" class="et_pb_portfolio_item et_pb_grid_item project_category_mobile-inverters project_category_products post-239 project type-project status-publish has-post-thumbnail hentry project_category-mobile-inverters project_category-products">
+										<a href="/working-copy/webstersolar/project/freedom-xi-true-sine-wave-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Freedom-XI-Inv-400x284.png" alt="Freedom Xi True Sine Wave Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/freedom-xi-true-sine-wave-inverter/">Freedom Xi True Sine Wave Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-237" class="et_pb_portfolio_item et_pb_grid_item project_category_mobile-inverters project_category_products post-237 project type-project status-publish has-post-thumbnail hentry project_category-mobile-inverters project_category-products">
+										<a href="/working-copy/webstersolar/project/xpower-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/XPower-Inv-400x284.jpg" alt="XPower Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/xpower-inverter/">XPower Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-235" class="et_pb_portfolio_item et_pb_grid_item project_category_mobile-inverters project_category_products post-235 project type-project status-publish has-post-thumbnail hentry project_category-mobile-inverters project_category-products">
+										<a href="/working-copy/webstersolar/project/xpower-450-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/XPower-450-Inv-400x284.jpg" alt="XPower 450 Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/xpower-450-inverter/">XPower 450 Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-233" class="et_pb_portfolio_item et_pb_grid_item project_category_mobile-inverters project_category_products post-233 project type-project status-publish has-post-thumbnail hentry project_category-mobile-inverters project_category-products">
+										<a href="/working-copy/webstersolar/project/pro-series-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Pro-Series-Inv-400x284.jpg" alt="PRO Series Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/pro-series-inverter/">PRO Series Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-231" class="et_pb_portfolio_item et_pb_grid_item project_category_mobile-inverters project_category_products post-231 project type-project status-publish has-post-thumbnail hentry project_category-mobile-inverters project_category-products">
+										<a href="/working-copy/webstersolar/project/prowatt-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/ProWatt-Inv-383x284.jpg" alt="PROwatt Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/prowatt-inverter/">PROwatt Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-220" class="et_pb_portfolio_item et_pb_grid_item project_category_mobile-inverters project_category_products post-220 project type-project status-publish has-post-thumbnail hentry project_category-mobile-inverters project_category-products">
+										<a href="/working-copy/webstersolar/project/prosine-inverter/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/ProSine-Inv-400x284.jpg" alt="PROsine Inverter" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/prosine-inverter/">PROsine Inverter</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-193" class="et_pb_portfolio_item et_pb_grid_item project_category_mic project_category_products post-193 project type-project status-publish has-post-thumbnail hentry project_category-mic project_category-products">
+										<a href="/working-copy/webstersolar/project/freedom-sw-inverter-charger/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Freedom-SW-Inv-Chrgr-400x284.jpg" alt="Freedom SW Inverter / Charger" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/freedom-sw-inverter-charger/">Freedom SW Inverter / Charger</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-176" class="et_pb_portfolio_item et_pb_grid_item project_category_mic project_category_products post-176 project type-project status-publish has-post-thumbnail hentry project_category-mic project_category-products">
+										<a href="/working-copy/webstersolar/project/freedom-458-inverter-charger/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Freedom-458-Inv-Chrgr-400x284.jpg" alt="Freedom 458 Inverter / Charger" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/freedom-458-inverter-charger/">Freedom 458 Inverter / Charger</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-611" class="et_pb_portfolio_item et_pb_grid_item project_category_products project_category_solar-panels post-611 project type-project status-publish has-post-thumbnail hentry project_category-products project_category-solar-panels">
+										<a href="/working-copy/webstersolar/project/sharp-usa-solar-panels/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/SharpSolarPanels012214-300x284.png" alt="Sharp USA Solar Panels" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/sharp-usa-solar-panels/">Sharp USA Solar Panels</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+								<div id="post-596" class="et_pb_portfolio_item et_pb_grid_item project_category_products project_category_solar-panels post-596 project type-project status-publish has-post-thumbnail hentry project_category-products project_category-solar-panels">
+										<a href="/working-copy/webstersolar/project/pv-mounting-options/">
+													<span class="et_portfolio_image">
+														<img src="/working-copy/webstersolar/wp-content/uploads/2017/02/Ground-Adjustable-300x284.png" alt="PV Mounting Options" width="400" height="284">						<span class="et_overlay et_pb_inline_icon" data-icon=""></span>							</span>
+												</a>
+				
+									<h2><a href="/working-copy/webstersolar/project/pv-mounting-options/">PV Mounting Options</a></h2>
+				
+				
+				</div><!-- .et_pb_portfolio_item -->
+				</div><!-- .et_pb_portfolio_items -->
+				</div>
+				<div class="et_pb_portofolio_pagination"></div>
+			</div> <!-- .et_pb_filterable_portfolio -->
+			</div> <!-- .et_pb_column -->
+			</div> <!-- .et_pb_row_inner -->
+			</div> <!-- .et_pb_column --><div class="et_pb_column et_pb_column_1_4  et_pb_column_1">
+				
+				<div class="et_pb_module et_pb_space et_pb_divider_0 et-hide-mobile"></div><div class="et_pb_widget_area et_pb_widget_area_right clearfix et_pb_module et_pb_bg_layout_light  et_pb_sidebar_0">
+				<div id="nav_menu-3" class="et_pb_widget widget_nav_menu"><h4 class="widgettitle">Products</h4><div class="menu-products-menu-container"><ul id="menu-products-menu" class="menu"><li id="menu-item-271" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-271"><a href="/working-copy/webstersolar/batteries/">Batteries</a></li>
+<li id="menu-item-275" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-275"><a href="/working-copy/webstersolar/charge-controllers/">Charge Controllers</a></li>
+<li id="menu-item-274" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-274"><a href="/working-copy/webstersolar/compact-back-power-units/">Compact Backup Power Units</a></li>
+<li id="menu-item-273" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-273"><a href="/working-copy/webstersolar/fridges/">Fridges and Freezers</a></li>
+<li id="menu-item-270" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270"><a href="/working-copy/webstersolar/generators/">Generators</a></li>
+<li id="menu-item-717" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-717"><a href="/working-copy/webstersolar/grid-tie-inverters-and-chargers/">Inverter / Chargers</a></li>
+<li id="menu-item-269" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-269"><a href="/working-copy/webstersolar/micro-hydro-systems/">Micro Hydro Systems</a></li>
+<li id="menu-item-266" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-266"><a href="/working-copy/webstersolar/mobile-inverters/">Mobile Inverters</a></li>
+<li id="menu-item-281" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-281"><a href="/working-copy/webstersolar/mobile-inverter-chargers/">Mobile Inverter Chargers</a></li>
+<li id="menu-item-918" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-918"><a href="/working-copy/webstersolar/residential-grid-tie-inverters/">Residential Grid Tie Inverters</a></li>
+<li id="menu-item-276" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-276"><a href="/working-copy/webstersolar/solar-panels-mounts/">Solar Panels</a></li>
+<li id="menu-item-825" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-825"><a href="/working-copy/webstersolar/kits/">Kits</a></li>
+<li id="menu-item-827" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-827"><a href="/working-copy/webstersolar/cabin-kits/">Off-Grid Cabin Kits</a></li>
+<li id="menu-item-828" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-828"><a href="/working-copy/webstersolar/rv-boat-kits/">RV &amp; Boat Kits</a></li>
+<li id="menu-item-826" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-826"><a href="/working-copy/webstersolar/home-power-kits/">On Grid Home Kits</a></li>
+</ul></div></div> <!-- end .et_pb_widget --><div id="search-2" class="et_pb_widget widget_search"><form role="search" method="get" id="searchform" class="searchform" onsubmit="return false" data-off="1">
+				<div>
+					<label class="screen-reader-text" for="s">Search for:</label>
+					<input type="text" value="" name="s" id="s">
+					<input type="submit" id="searchsubmit" value="Search">
+				</div>
+			</form></div> <!-- end .et_pb_widget -->
+			</div> <!-- .et_pb_widget_area -->
+			</div> <!-- .et_pb_column -->
+				</div> <!-- .et_pb_row -->
+			</div> <!-- .et_pb_section -->
+					</div> <!-- .entry-content -->
+
+				
+				</article> <!-- .et_pb_post -->
+
+			
+
+</div> <!-- #main-content -->
+
+
+			<footer id="main-footer">
+				
+<div class="container">
+	<div id="footer-widgets" class="clearfix">
+	<div class="footer-widget"><div id="nav_menu-2" class="fwidget et_pb_widget widget_nav_menu"><h4 class="title">Menu</h4><div class="menu-footer-menu-container"><ul id="menu-footer-menu" class="menu"><li id="menu-item-171" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-171"><a href="/working-copy/webstersolar/">Home</a></li>
+<li id="menu-item-172" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-172"><a href="/working-copy/webstersolar/about-us/">About Us</a></li>
+<li id="menu-item-174" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-174"><a href="/working-copy/webstersolar/products-and-systems/">Products and Systems</a></li>
+<li id="menu-item-173" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-173"><a href="/working-copy/webstersolar/contact-us/">Contact Us</a></li>
+</ul></div></div> <!-- end .fwidget --></div> <!-- end .footer-widget --><div class="footer-widget"></div> <!-- end .footer-widget --><div class="footer-widget"></div> <!-- end .footer-widget -->	</div> <!-- #footer-widgets -->
+</div>	<!-- .container -->
+
+		
+				<div id="footer-bottom">
+					<div class="container clearfix">
+				<ul class="et-social-icons">
+
+	<li class="et-social-icon et-social-facebook">
+		<a href="#" class="icon">
+			<span>Facebook</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-twitter">
+		<a href="#" class="icon">
+			<span>Twitter</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-google-plus">
+		<a href="#" class="icon">
+			<span>Google</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-rss">
+		<a href="" class="icon">
+			<span>RSS</span>
+		</a>
+	</li>
+
+</ul><p id="footer-info">Designed by <a href="http://www.elegantthemes.com" title="Premium WordPress Themes">Elegant Themes</a> | Powered by <a href="http://www.wordpress.org">WordPress</a></p>					</div>	<!-- .container -->
+				</div>
+			</footer> <!-- #main-footer -->
+		</div> <!-- #et-main-area -->
+
+
+	</div> <!-- #page-container -->
+
+	<style type="text/css" id="et-builder-advanced-style">
+				
+.et_pb_divider_0 { height: 32px; }
+.et_pb_filterable_portfolio_0 .et_overlay { background-color: rgba(204,204,204,0.32);
+					border-color: rgba(204,204,204,0.32); }
+.et_pb_filterable_portfolio_0 .et_overlay:before { color: #3f3f3f !important; }
+.et_pb_filterable_portfolio_0.et_pb_filterable_portfolio .et_pb_portfolio_filter a { color: #000000 !important; }
+.et_pb_filterable_portfolio_0.et_pb_filterable_portfolio .post-meta, .et_pb_filterable_portfolio_0.et_pb_filterable_portfolio .post-meta a { color: #333333 !important; }
+			</style><style type="text/css" id="et-builder-page-custom-style">
+				 .et_pb_bg_layout_dark { color: #ffffff !important; } .page.et_pb_pagebuilder_layout #main-content { background-color: rgba(255,255,255,0); } .et_pb_section { background-color: #ffffff; }
+			</style><script type="text/javascript" src="/working-copy/webstersolar/wp-content/themes/Divi/includes/builder/scripts/frontend-builder-global-functions.js?ver=3.0.34"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-content/themes/Divi/includes/builder/scripts/jquery.mobile.custom.min.js?ver=3.0.34"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-content/themes/Divi/js/custom.js?ver=3.0.34"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-content/themes/Divi/includes/builder/scripts/jquery.fitvids.js?ver=3.0.34"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-content/themes/Divi/includes/builder/scripts/waypoints.min.js?ver=3.0.34"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-content/themes/Divi/includes/builder/scripts/jquery.magnific-popup.js?ver=3.0.34"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var et_pb_custom = {"ajaxurl":"\/working-copy\/webstersolar\/wp-admin\/admin-ajax.php","images_uri":"\/working-copy\/webstersolar\/wp-content\/themes\/Divi\/images","builder_images_uri":"\/working-copy\/webstersolar\/wp-content\/themes\/Divi\/includes\/builder\/images","et_frontend_nonce":"086c521f07","subscription_failed":"Please, check the fields below to make sure you entered the correct information.","et_ab_log_nonce":"5878ca774e","fill_message":"Please, fill in the following fields:","contact_error_message":"Please, fix the following errors:","invalid":"Invalid email","captcha":"Captcha","prev":"Prev","previous":"Previous","next":"Next","wrong_captcha":"You entered the wrong number in captcha.","is_builder_plugin_used":"","ignore_waypoints":"no","is_divi_theme_used":"1","widget_search_selector":".widget_search","is_ab_testing_active":"","page_id":"124","unique_test_id":"","ab_bounce_rate":"5","is_cache_plugin_active":"no","is_shortcode_tracking":""};
+/* ]]> */
+</script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-content/themes/Divi/includes/builder/scripts/frontend-builder-scripts.js?ver=3.0.34"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-includes/js/wp-embed.min.js?ver=4.9.8"></script>
+<script type="text/javascript" src="/working-copy/webstersolar/wp-content/themes/Divi/includes/builder/scripts/jquery.hashchange.js?ver=3.0.34"></script>
+
+</body></html>

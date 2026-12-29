@@ -1,0 +1,173 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+@media only screen and (min-width:768px) and (max-width:1024px){
+.container{ width:95%;}
+.logo{width: 25%;}
+.logo img{width: 100%;}
+.nav_prt{width: 70%;}
+.nav_prt ul {width: 100%;}
+.nav_prt ul li{margin: 0 0 0 5%;}
+.nav_prt ul li a{font-size: 12px;}
+.ban_txt_pic img{margin: 3% 0 0 0;}
+.ban_txt_main{padding: 10px; margin: 3px 0 0 0;}
+.ban_txt_main p{font: normal 20px/24px "CronosProRegular";}
+.nbs-flexisel-nav-left{left: -15px !important;}
+.nbs-flexisel-nav-right{right: -15px !important;}
+.abt_top h3{font: normal 24px/25px "CronosProRegular";}
+.abLft{width: 48%;}
+.abLft p{font: normal 18px/22px "CronosProRegular"}
+.abRit{width: 48%;}
+.abRit p{font: normal 18px/22px "CronosProRegular"}
+.mid_txt h3{font: normal 25px/25px "CronosProRegular";}
+.mid_txt ul li a{font: normal 25px/25px "CronosProRegular";}
+.abt_top p{font-size: 16px;}
+.abt_top p span{font-size: 20px;}
+.foot_list2{margin: 25px 0 0 115px;}
+.foot_list{width: 55%;}
+.foot_list2{width: 30%; margin: 0; float: right;}
+
+.otr_menu{margin: 95px 0 0 0;}
+.otr_inr_mnu ul li{margin: 0 2%;}
+.otr_inr_mnu ul li a{font-size: 12px;}
+.redBer{font-size: 14px;}
+.in_dit p{font: 600 14px/24px "Raleway",sans-serif;}
+
+.product_sec p br{ display: none;}
+.product_text_left{ width: 48%;}
+.product_details ul li{ width: 23%; margin: 25px 2% 0 0;}
+.our_work_box{ width: 32%; margin-right: 2%;}
+.our_work_box img { margin-top: 7%;}
+
+
+
+
+
+
+
+
+
+}
+
+
+@media only screen and (max-width:767px) {
+.container{ width:95%;}
+.logo{width: 25%;}
+.logo img{width: 100%;}
+.admin-bar .top_prt_inr { top: 46px; }
+.top_prt_inr{position: fixed;}
+.nav_prt{display: none;}
+.banner{margin: 0; margin-bottom: 60px;}
+.ban_txt{width: 90%;}
+.nbs-flexisel-nav-left{top: 10px !important;}
+.nbs-flexisel-nav-right{top: 10px !important;}
+.ban_txt_pic img{margin: 3% 0 0 0;}
+.ban_txt_main{padding: 10px; margin: 3px 0 0 0;}
+.ban_txt_main p{font: normal 20px/24px "CronosProRegular";}
+.nbs-flexisel-nav-left{left: 0 !important;}
+.nbs-flexisel-nav-right{right: 0 !important;}
+.abt_top h3{font: normal 24px/25px "CronosProRegular";}
+.abLft{width: 48%;}
+.abLft p{font: normal 18px/22px "CronosProRegular"}
+.abRit{width: 48%;}
+.abRit p{font: normal 18px/22px "CronosProRegular"}
+.mid_txt h3{font: normal 25px/25px "CronosProRegular";}
+.mid_txt ul li a{font: normal 25px/25px "CronosProRegular";}
+.abt_top p{font-size: 16px;}
+.abt_top p span{font-size: 20px;}
+.foot_list2{margin: 25px 0 0 115px;}
+.mob_menu{display: block;}
+.nbs-flexisel-nav-left{left: -15px !important;}
+.nbs-flexisel-nav-right{right: -15px !important;}
+.otr_menu{margin: 56px 0 0 0;}
+.otr_inr_mnu ul li{margin: 0 2%;}
+.otr_inr_mnu ul li a{font-size: 12px;}
+.redBer{font-size: 14px;}
+.in_dit p{font: 600 14px/24px "Raleway",sans-serif;}
+
+.product_sec p br{ display: none;}
+.product_text_left{ width: 48%;}
+.product_details ul li{ width: 23%; margin: 25px 2% 0 0;}
+.product_text p{ font: 16px/18px "CronosProRegular" !important;}
+.product_text_left p{ font: 16px/21px "CronosProRegular" !important;}
+.product_sec p{ font: 18px/22px "CronosProRegular";}
+.product_pdng { padding-top: 20px;}
+
+.our_work_sec{ margin-top: 32px; }
+.our_work_box{ width: 32%; margin-right: 2%;}
+.our_work_box img { margin-top: 7%;}
+
+.otr_menuMob { margin: 94px 0 0 0; }
+
+.text-responsive .test { font-size: 15px !important;}
+.inr_caro { top: 100%;}
+
+}
+
+
+@media only screen and (max-width:599px) {
+.logo{width: 40%;}
+.ban_txt_pic{display: none;}
+.ban_txt_main{margin: 5% 0 0 0;}
+.ban_txt_main p {font: 14px/20px "CronosProRegular";}
+.abLft{width: 100%; margin: 15px 0 0 0;}
+.abLft p{font-size: 16px;}
+.abRit{width: 100%; margin: 15px 0 0 0;}
+.abRit p{font-size: 16px;}
+.mid_txt ul li{ margin: 0 0 10px 0;}
+.foot_list{width: 100%;}
+.foot_list li{width: 100% !important;}
+.foot_list2{width: 100%; margin: 20px 0 0 0;}
+.foot_list2 li{width: 50% !important; text-align: center;}
+
+.nbs-flexisel-nav-left{left: 0 !important;}
+.nbs-flexisel-nav-right{right: 0 !important;}
+.otr_menuMob { margin: 94px 0 0 0; }
+
+.tp-caption.text-responsive, .text-responsive { top: 35% !important; }
+.text-responsive .test { background-color: rgba(54, 11, 1, 0.8) !important; font-size: 15px !important; transform: none !important;-webkit-transform: none !important; padding: 15px !important}
+.caro_bit li {font-size: 13px !important;}
+.text-responsive .test br { display: none;}
+}
+
+@media only screen and (max-width:550px){
+.otr_inr_mnu{display: none;}
+.mob_clk{display: block !important; padding: 3% 5px 3% 0;}
+.in_bot_lft{width: 100%;}
+.in_bot_rit{width: 100%; margin: 20px 0 0 0; float: left;}
+.otr_menu{margin: 56px 0 0 0; position: fixed; float: left;}
+.otr_menuMob { margin: 90px 0 0 0; }
+.caro_bit li {font-size: 10px !important;}
+}
+
+
+@media only screen and (max-width:480px){
+.cont_body_top h2{font: bold 24px/24px "CronosProRegular";}
+.cont_body_top p{font: normal 20px/20px "CronosProRegular"}
+.product_details ul li{ width: 48%; min-height: 266px;}
+.product_text{ min-height: 46px;}
+.product_text p{ font: 15px/18px "CronosProRegular" !important;}
+.tp-caption.text-responsive, .text-responsive {top: 100px !important;width: 250px;padding: 0 !important;/*left: 10px !important;*/}
+.text-responsive .test { margin: 0 !important; padding: 15px !important;}
+.nbs-flexisel-nav-left, .nbs-flexisel-nav-right {display: none;}
+}
+
+@media only screen and (max-width:400px){
+.product_details ul li{ width: 100%; min-height: inherit;}
+.product_text{ min-height: inherit;}
+.product_text p { font: 16px/18px "CronosProRegular" !important;}
+.text-responsive .test { font-size: 13px !important;}
+}
+
+@media only screen and (max-width:350px){
+.redBer {font-size: 12px;}
+.in_dit p{font-size: 12px;}
+.cont_body_top h2{font: bold 20px/20px "CronosProRegular";}
+.cont_body_top p{font: normal 18px/20px "CronosProRegular"}
+.tp-caption.text-responsive, .text-responsive {top: 70px !important;}
+.text-responsive .test { font-size: 11px !important;}
+.inr_caro {display: none;}
+.banner { margin-bottom: 0px;}
+}
+

@@ -1,0 +1,24 @@
+.fa-settings:before {
+  content: "\f085";
+}
+
+@font-face {
+  font-family: 'icomoon';
+  src:  url('/working-copy/armidaleultrasound/fonts/x/icomoon.eot?mxnxbx');
+  src:  url('/working-copy/armidaleultrasound/fonts/x/icomoon.eot?mxnxbx/icomoon.eot?mxnxbx#iefix') format('embedded-opentype'),
+    url('/working-copy/armidaleultrasound/fonts/x/icomoon.ttf?mxnxbx') format('truetype'),
+    url('/working-copy/armidaleultrasound/fonts/x/icomoon.woff?mxnxbx') format('woff'),
+    url('/working-copy/armidaleultrasound/fonts/x/icomoon.svg?mxnxbx#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.fa-twitter-x{
+  font-family: 'icomoon' !important;
+}
+
+.fa-twitter-x:before {
+  content: "\e900";
+}

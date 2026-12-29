@@ -1,0 +1,146 @@
+/**
+ * @package Interior Business Theme - Adodis Drupal Theme
+ * @version 1.1 November 25, 2010
+ * @author Adodis Theme http://www.drupal-themes.adodis.com
+ * @copyright Copyright (C) 2010 Adodis Drupal Theme
+ * @license http://www.gnu.org/licenses/gpl-2.0.html GNU/GPLv2 only
+ */
+
+
+#menu #naviagtion_menu ul {
+	padding: 0;
+	margin: 0;
+	list-style: none;
+}
+
+#menu #naviagtion_menu {
+	padding:6px 0 0;
+}
+
+#menu #naviagtion_menu a {
+	display: block;
+	margin: 0;
+	padding: 7px 20px 15px;
+	font-weight: normal;
+	font-family: Arial, Helvetica, sans-serif;;
+	text-decoration: none;
+	outline: none;
+	font-weight:bold;
+	color:#000000;
+}
+
+#menu #naviagtion_menu li a.active, #menu #naviagtion_menu li a:hover, #menu #naviagtion_menu li:hover a, #menu #naviagtion_menu li.active-trail a {
+		background:url(../images/mnu_active_bg.gif) center 104% no-repeat;
+		color: #FFFFFF;
+}
+
+#menu #naviagtion_menu li {
+	float: left;
+	list-style: none;
+	margin: 0 0 0 5px;
+}
+#menu #naviagtion_menu li ul li.last {
+	border:none;
+}
+#menu #naviagtion_menu li ul li {
+	margin:0;
+}
+
+#menu #naviagtion_menu li:hover, #menu #naviagtion_menu li.active-trail {
+	background:#074b7b url(../images/menu_bg.gif) center bottom repeat-x;
+}
+
+/*** First Level menu ****/
+
+#menu #naviagtion_menu li ul {
+	background: url("../images/dropdown-repeated-bg.png") repeat scroll 0 0 transparent;
+    border: 1px solid #EEE6CB;
+    margin: 0 0 0 0;
+    position: absolute;
+    width: 200px;
+    z-index: 100;
+    left: -999em;
+
+}
+
+#menu #naviagtion_menu li:hover ul {
+	left: auto;
+}
+
+#menu #naviagtion_menu li ul li a {
+	padding: 10px 11px 10px 11px;
+	width: 162px;
+}
+
+#menu #naviagtion_menu li li ul li a {
+	padding: 10px 11px 10px 11px;
+	width: 162px;
+}
+
+#menu #naviagtion_menu li ul li a:hover, #menu #naviagtion_menu li ul li a.active,
+ #menu #naviagtion_menu li ul li.active-trail a, #menu #naviagtion_menu li ul li:hover a,
+ #menu #naviagtion_menu li:hover ul li a:hover,  #menu #naviagtion_menu li:hover ul li a.active,
+ #menu #naviagtion_menu li ul li.expanded:hover a, #menu #naviagtion_menu li ul li.expanded:hover li a:hover,
+ #menu #naviagtion_menu li ul li.expanded:hover li a.active-trail   {
+	background:#074b7b;
+	color:#fff;
+}
+
+#menu #naviagtion_menu li ul li.expanded:hover a {
+	border-right:none;
+}
+
+#menu #naviagtion_menu li ul li.expanded:hover {
+	background:url(../images/dropdown-hover-right-bg.png) 191px center no-repeat;
+
+}
+
+#menu #naviagtion_menu li ul li a:hover span:first-child,#menu #naviagtion_menu li ul li a.active span:first-child,
+#menu #naviagtion_menu li ul li.expanded:hover a span:first-child,
+#menu #naviagtion_menu li ul li.expanded:hover a:hover span:first-child,
+#menu #naviagtion_menu li ul li.expanded:hover a:active span:first-child,
+#menu #naviagtion_menu li ul li.expanded:hover a span:first-child,
+#menu #naviagtion_menu li ul li.expanded:hover a.active span:first-child {
+	background: url("../images/dropdown-hover-arrow.png") no-repeat scroll left center transparent;
+}
+
+#menu #naviagtion_menu li ul li {
+	background:none;
+	border-bottom:1px dotted #cdc5a8;
+	padding:0 8px;
+}
+
+#menu #naviagtion_menu li:hover ul li {
+	background:none;
+	padding:0 8px;
+}
+
+#menu #naviagtion_menu li:hover ul li a, #menu #naviagtion_menu li ul li.expanded:hover li a {
+	background:none;
+	color:#000;
+	border:none;
+}
+
+#menu #naviagtion_menu li ul li a span:first-child, #menu #naviagtion_menu li ul li.expanded:hover li a span:first-child {
+	background: url("../images/dropdown-normal-arrow.png") no-repeat scroll left center transparent;
+    padding-left: 15px;
+}
+
+/*** Second Level menu ****/
+#menu #naviagtion_menu li ul ul {
+	margin-left: 192px;
+	position: absolute;
+	width: 200px;
+	margin-top: -40px;
+	left: -999em;
+	z-index: 100;
+	background: url("../images/dropdown-repeated-bg.png") repeat scroll 0 0 transparent;
+    border: 1px solid #EEE6CB;
+}
+
+#menu #naviagtion_menu li:hover ul li:hover ul {
+	left: auto;
+}
+#menu #naviagtion_menu li:hover ul ul,#menu #naviagtion_menu li.sfhover ul ul {
+	left: -999em;
+}

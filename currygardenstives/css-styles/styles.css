@@ -1,0 +1,247 @@
+@charset "UTF-8";
+h1 {
+	font-family: Arial, Helvetica, sans-serif;
+	color: #FFF;
+	text-align: left;
+	font-size: 18px;
+	margin: 0px;
+	padding: 0px;
+	line-height: 25px;
+	font-weight: bold;
+}
+#slider {
+	float: none;
+	height: 330px;
+	width: 655px;
+	position: absolute;
+	top: 247px;
+	left: 300px;
+	z-index: 500;
+	border: 1px solid #E4D2FF;
+}
+body p {
+	text-align: justify;
+}
+#content {
+	height: 1200px;
+	width: 960px;
+	margin-right: auto;
+	margin-left: auto;
+	position: relative;
+}
+#content2 {
+	height: 1400px;
+	width: 960px;
+	margin-right: auto;
+	margin-left: auto;
+	position: relative;
+}
+#wrapper {
+	height: 1270px;
+	width: 100%;
+	margin-right: auto;
+	margin-left: auto;
+	background-image: url(../images/background1.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+	position: relative;
+	background-color: #020205;
+	border-bottom-width: 1px;
+	border-bottom-style: dotted;
+	border-bottom-color: #CCC;
+}
+#wrapper2 {
+	height: 1470px;
+	width: 100%;
+	margin-right: auto;
+	margin-left: auto;
+	background-image: url(../images/background1.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+	position: relative;
+	background-color: #020205;
+	border-bottom-width: 1px;
+	border-bottom-style: dotted;
+	border-bottom-color: #776a8e;
+}
+#icons {
+	position: absolute;
+	height: 85px;
+	width: 680px;
+	left: 285px;
+	top: 1150px;
+	text-align: right;
+}
+#icons2 {
+	position: absolute;
+	height: 85px;
+	width: 680px;
+	left: 285px;
+	top: 1370px;
+	text-align: right;
+}
+#toplinks {
+	height: 38px;
+	width: 980px;
+}
+#toplink-item {
+	float: right;
+	height: 22px;
+	width: auto;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	color: #FFF;
+	padding-top: 2px;
+	padding-right: 10px;
+	margin-left: 10px;
+	border-right-width: 1px;
+	border-right-style: dotted;
+	border-right-color: #FFF;
+	margin-top: 7px;
+}
+#toptext {
+	float: right;
+	height: 220px;
+	width: 655px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #CCC;
+	font-size: 11px;
+	text-align: left;
+	line-height: 20px;
+}
+#facebook-like {
+	float: left;
+	height: 28px;
+	width: 80px;
+	padding-top: 10px;
+}
+#form {
+	position: absolute;
+	height: 540px;
+	width: 235px;
+	left: 15px;
+	top: 635px;
+	border-right-width: 1px;
+	border-right-style: dotted;
+	border-right-color: #CCC;
+}
+#form2 {
+	position: absolute;
+	height: 740px;
+	width: 235px;
+	left: 15px;
+	top: 635px;
+	border-right-width: 1px;
+	border-right-style: dotted;
+	border-right-color: #CCC;
+}
+#right-pane {
+	position: absolute;
+	height: 460px;
+	width: 235px;
+	left: 725px;
+	top: 635px;
+	border-right-width: 1px;
+	border-right-style: dotted;
+	border-right-color: #CCC;
+}
+#right-pane2 {
+	position: absolute;
+	height: 720px;
+	width: 210px;
+	left: 745px;
+	top: 635px;
+	border-right-width: 1px;
+	border-right-style: dotted;
+	border-right-color: #CCC;
+	text-align: left;
+}
+#title {
+	height: auto;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 17px;
+	color: #FFF;
+	font-weight: bold;
+}
+#find-us {
+	height: 440px;
+	width: 395px;
+	position: absolute;
+	left: 300px;
+	top: 635px;
+	border-right-width: 1px;
+	border-right-style: dotted;
+	border-right-color: #CCC;
+}
+#find-us2 {
+	height: 720px;
+	width: 430px;
+	position: absolute;
+	left: 300px;
+	top: 635px;
+	border-right-width: 1px;
+	border-right-style: dotted;
+	border-right-color: #CCC;
+	color: #F98C26;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+#description {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #CCC;
+	padding-bottom: 15px;
+	line-height: 20px;
+	padding-right: 20px;
+}
+#gplus {
+	float: left;
+	height: 28px;
+	width: 200px;
+	padding-top: 10px;
+	color: #FFF;
+}
+#footer {
+	height: 300px;
+	width: 1000px;
+	margin-right: auto;
+	margin-left: auto;
+	background-color: #020205;
+}
+#footer2 {
+	height: 500px;
+	width: 1000px;
+	margin-right: auto;
+	margin-left: auto;
+	background-color: #020205;
+	max-width: 1000px;
+}
+#wrapper-footer {
+	background-color: #020205;
+	width: 100%;
+	margin-top: 25px;
+}
+#twitter {
+	height: 220px;
+	width: 500px;
+}
+#gmap {
+	float: right;
+	height: auto;
+	width: auto;
+	margin-right: 15px;
+	border: 10px solid #CCC;
+}
+.address-bar {
+	font-family: Arial, Helvetica, sans-serif;
+	color: #FFF;
+	height: 23px;
+	width: 1000px;
+	margin-right: auto;
+	margin-left: auto;
+	padding-top: 10px;
+	font-size: 10px;
+	border-top-width: 1px;
+	border-top-style: dotted;
+	border-top-color: #CCC;
+}

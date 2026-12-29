@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><meta name="robots" content="noindex,nofollow">
+
+<meta charset="UTF-8">
+<title>Lake Tallbot Tourist Park - Accommodation</title>
+<meta name="description" content="Lake Talbot Tourist Park at Narrandera. Located in a quiet part of town, only 1.5kms from the town centre and overlooking Lake Talbot and the natural bush reserve beyond. A spacious caravan park with ample powered caravan and camping sites. Park cabins and modern brick units suitable for singles to large groups.">
+<meta name="keywords" content="Lake Talbot, Narrandera accomodation">  
+
+		<link href="/working-copy/laketalbot/styles.css" rel="stylesheet" type="text/css">
+		<script type="text/javascript" src="/working-copy/laketalbot/linked/cms/js/jquery.js"></script>  	
+<link rel="stylesheet" href="/working-copy/laketalbot/leftMenuStyle.css" type="text/css">
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+<link rel="stylesheet" type="text/css" href="/working-copy/laketalbot/styles.css">
+<link rel="stylesheet" type="text/css" href="/working-copy/laketalbot/css/media.css">
+<link href="/working-copy/laketalbot/font-awesome.css" rel="stylesheet" type="text/css">
+      <!-----------------------all size-------------->
+        <!--[if IE]> <link rel="stylesheet" type="text/css" href="internetExplorer.css" /> <![endif]-->
+        <!-- SCRIPTS -->
+        <!--[if lt IE 9]><script defer="defer" src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+        <!-- html5.js for IE less than 9 -->
+        <!--[if lt IE 9]>
+        <script defer="defer" src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+        <![endif]-->
+        <!-- css3-mediaqueries.js for IE less than 9 -->
+        <!--[if lt IE 9]>
+        <script defer="defer" src="http://css3-mediaqueries-js.googlecode.com/svn/trunk/css3-mediaqueries.js"></script>
+        <![endif]-->
+        
+        <script type="text/javascript">
+        if (navigator.userAgent.match(/iPhone/i) || navigator.userAgent.match(/iPad/i)) {
+        var viewportmeta = document.querySelectorAll('meta[name="viewport"]')[0];
+        if (viewportmeta) {
+        viewportmeta.content = 'width=device-width, minimum-scale=1.0, maximum-scale=1.0';
+        document.body.addEventListener('gesturestart', function() {
+        viewportmeta.content = 'width=device-width, minimum-scale=0.25, maximum-scale=1.6';
+        }, false);
+        }
+        }
+        </script>
+   	   <!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7/html5shiv.min.js"></script><![endif]-->
+
+<script type="text/javascript" src="/working-copy/laketalbot/js/jquery-1.10.2.min.js"></script>
+<script type="text/javascript" src="/working-copy/laketalbot/js/script.js"></script>
+  <script type="text/javascript">
+$s = jQuery.noConflict();
+$s(document).ready(function(){
+$s('#nav').prepend('<a class="toggleMenu" href="javascript:void(0)">Menu</a>');
+});
+</script>
+
+<link rel="stylesheet" href="/working-copy/laketalbot/linked/cms/css/lightbox_new.css" type="text/css">
+
+<script>
+		$=jQuery.noConflict();
+  			$(document).ready(function($){
+			$(".lightbox").click(function(e){
+			e.preventDefault();
+			var lightboxImagePath = $(this).attr('href');
+			
+			//alert(lightboxImagePath.substring(lightboxImagePath.lastIndexOf('.')+1));
+			var fileExtension = lightboxImagePath.substring(lightboxImagePath.lastIndexOf('.')+1);
+			
+			var imageNumber = $('.lightbox').index($(this))+1;
+			var NumberOfImage = $(".lightbox").length;
+			var lightboxCloseImage = "/linked/cms/images/close.png";
+			if(!$(".black_overlay").length)
+			{
+				//Create Overlay background for lightbox.
+				var objBody = document.getElementsByTagName("body").item(0);	
+				var objOverlay = document.createElement("div");
+				objOverlay.setAttribute('id','fade');
+				objOverlay.setAttribute('class','black_overlay');
+				//objOverlay.setAttribute('onclick','removeLightBox()');
+				objBody.appendChild(objOverlay);
+			}
+			$("#fade").css("display","block");
+			if (fileExtension=="png" || fileExtension =="jpg" || fileExtension =="jpeg" || fileExtension =="gif")
+			{
+				var imageNumber = $('.lightbox').index($(this))+1;
+				var NumberOfImage = $(".lightbox").length;
+				var lightboxCloseImage = "/linked/cms/images/close.png";
+				if(!$(".white_content").length)
+				{
+					var objBody = document.getElementsByTagName("body").item(0);
+					//  Create Lightbox canvas to display image.
+					var objCanvas = document.createElement("div");
+					objCanvas.setAttribute('id','canvas');
+					objCanvas.setAttribute('class','white_content');
+					objBody.appendChild(objCanvas);
+					
+					//  Create lightbox_canvas image tag to contain lightbox image.
+					var objLightboxImg = document.createElement("img");
+					objLightboxImg.setAttribute('id','lightbox_canvas');
+					objLightboxImg.setAttribute('src','#');
+					objLightboxImg.setAttribute('alt',"");
+					objCanvas.appendChild(objLightboxImg);
+					
+					//  Create close image container div.
+					var objCloseDiv = document.createElement("div");
+					objCloseDiv.setAttribute('id','closeImg');
+					objCanvas.appendChild(objCloseDiv);
+					
+					//  Create close image anchor tag.
+					var objCloseAnchor = document.createElement("a");
+					objCloseAnchor.setAttribute("href","javascript:void(0)");
+					objCloseDiv.appendChild(objCloseAnchor);
+					//  Create close image image tag to contain close image.
+					var objCloseImg = document.createElement("img");
+					objCloseImg.setAttribute('src',lightboxCloseImage);
+					objCloseImg.setAttribute('alt','');
+					objCloseImg.setAttribute('onclick','removeLightBoxByImg()');
+					objCloseAnchor.appendChild(objCloseImg);
+					
+					//  Create Image Count Div. 
+					var objImageCountDiv = document.createElement("div");
+					objImageCountDiv.setAttribute('id','imageCount');
+					objCloseDiv.appendChild(objImageCountDiv);
+					
+				}
+					document.getElementById("lightbox_canvas").src = lightboxImagePath;
+					
+					$("#canvas").fadeIn("slow",function(){
+					$("#closeImg").slideDown("slow");
+					});
+					$("#imageCount").text(imageNumber+" Image of "+NumberOfImage);
+			}
+			else if(fileExtension =="html" || fileExtension =="htm" || fileExtension =="pdf" || fileExtension =="com" || fileExtension =="au" || fileExtension =="asp" || fileExtension =="aspx" || fileExtension =="net" || fileExtension =="org" || fileExtension =="asn" || fileExtension =="map" || fileExtension =="jsp" || fileExtension =="nz")
+			{
+				var lightboxCloseImage = "/linked/cms/images/closeIframeLightbox.png";
+				if(!$("#IframeLightboxcontainer").length)
+				{
+				
+					var objBody = document.getElementsByTagName("body").item(0);
+					// Create Iframe container DIV
+					var objContainerDiv = document.createElement("div");
+					objContainerDiv.setAttribute("id","IframeLightboxcontainer");
+					
+						objContainerDiv.style.height = 500+"px";
+					
+						objContainerDiv.style.width = 350+"px";
+						
+					objContainerDiv.setAttribute("class","lightbox_iframe")
+					objBody.appendChild(objContainerDiv);
+
+					
+					// Create Close Div 
+					var ObjCloseIframeDiv = document.createElement("div");
+					ObjCloseIframeDiv.setAttribute('id','closeIframe');
+					objContainerDiv.appendChild(ObjCloseIframeDiv);
+					
+					// Create Close Image
+					var objCloseIframeImg = document.createElement("img");
+					objCloseIframeImg.setAttribute('src',lightboxCloseImage);
+					objCloseIframeImg.setAttribute('alt','');
+					objCloseIframeImg.setAttribute('onclick','removeIframe()');
+					ObjCloseIframeDiv.appendChild(objCloseIframeImg);
+					
+					
+								
+					// Create Iframe 
+					
+					var objIframe = document.createElement("iframe");
+					objIframe.setAttribute('id','iframeLight');
+					
+						objIframe.setAttribute('width',350+'px');
+					
+						objIframe.setAttribute('height',500+'px');
+					
+					
+					objIframe.setAttribute('scrolling','no');
+					objContainerDiv.appendChild(objIframe);
+					
+				}
+				
+				document.getElementById("iframeLight").src = lightboxImagePath;
+				$("#IframeLightboxcontainer").fadeIn(1000,function(){
+					$("#closeIframe").fadeIn("slow");
+				});
+				
+			}
+			});
+		});
+		
+		function removeLightBoxByImg()
+		{	
+			document.getElementById("fade").style.display = "none";
+			document.getElementById("canvas").style.display = "none";
+			document.getElementById("closeImg").style.display = "none";
+			document.getElementById("lightbox_canvas").src = "";
+		}
+		function removeIframe()
+		{
+			document.getElementById("fade").style.display = "none";
+			document.getElementById("IframeLightboxcontainer").style.display = "none";
+			document.getElementById("closeIframe").style.display = "none";
+			document.getElementById("iframeLight").src = "";
+			
+		}
+		
+	</script>
+<link rel="stylesheet" href="/working-copy/laketalbot/linked/cms/css/ContactSlider.css" type="text/css">
+<script type="text/javascript" src="/working-copy/laketalbot/linked/cms/js/ContactSlider.js"></script>
+
+		<script type="text/javascript">
+			ControlEnable("False");
+			animateSlider(Number("10000"));
+			setImgHHWW(Number("800"),Number("300"));
+		</script>
+		<link rel="stylesheet" href="/working-copy/laketalbot/linked/cms/css/ContactAdBanner.css" type="text/css">
+<script type="text/javascript" src="/working-copy/laketalbot/linked/cms/js/ContactAdBanner.js"></script>
+
+		<script type="text/javascript">
+			AnimateTime("4000");
+			setBannerHHWW(Number("500"),Number("200"));
+		</script>
+		
+
+</head>
+            
+		<body><div id="aviso-copia" style="position:relative;z-index:99999;background:#111;color:#fff;font:15px/1.45 Arial,sans-serif;padding:10px 16px;text-align:center">Working copy prepared for Lake Talbot Tourist Park. This is not the official website. Forms are switched off.</div>
+    <div class="container">
+    <!-- Start Header-->
+<header>	
+<div class="wrapper">
+             <div class="top-header">
+                <h1>02 6959 1302</h1>
+            </div> <div class="clear"></div>
+            <div class="logo-panel">
+            	<div class="l-left">
+                	<a href="laketalbot.contact.com.au"><img src="/working-copy/laketalbot/images/logo.gif" alt="logo-lake-talbot-tourist-park"></a>
+                </div>
+                <div class="l-right">
+                	&nbsp;
+                    <a href="http://www.toptouristparks.com.au/"><img src="/working-copy/laketalbot/images/gday.png" alt="logo top tourist parks"></a>
+                </div>
+                <div class="clear"></div>
+            </div>
+<div id="nav">
+
+<ul>
+<li><a href="/working-copy/laketalbot/" title="Home">Home</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/" title="Accommodation">Accommodation</a>
+<ul>
+<li><a href="/working-copy/laketalbot/accommodation/hilltop-2-bedroom-unit/" title="HILLTOP 2 BEDROOM UNIT">HILLTOP 2 BEDROOM UNIT</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin/" title="LAKEVIEW 2 BEDROOM CABIN">LAKEVIEW 2 BEDROOM CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin---disabled-friendly/" title="LAKEVIEW 2 BEDROOM CABIN - DISABLED FRIENDLY">LAKEVIEW 2 BEDROOM CABIN - DISABLED FRIENDLY</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-homestead-villa/" title="LAKEVIEW 2 BEDROOM HOMESTEAD VILLA">LAKEVIEW 2 BEDROOM HOMESTEAD VILLA</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-spa-cabin/" title="LAKEVIEW SPA CABIN">LAKEVIEW SPA CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/family-ensuite-cabin/" title="FAMILY ENSUITE CABIN">FAMILY ENSUITE CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/lakeview-1-bedroom-ensuite-cabin/" title="LAKEVIEW 1 BEDROOM ENSUITE CABIN">LAKEVIEW 1 BEDROOM ENSUITE CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/motel-family-ensuite-cabin/" title="MOTEL FAMILY ENSUITE CABIN">MOTEL FAMILY ENSUITE CABIN</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/park-ensuite-cabin-dog-friendly/" title="PARK ENSUITE CABIN (Dog Friendly)">PARK ENSUITE CABIN (Dog Friendly)</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/park-cabin-no-ensuite-dog-friendly/" title="PARK CABIN NO ENSUITE (Dog friendly)">PARK CABIN NO ENSUITE (Dog friendly)</a></li>
+<li><a href="/working-copy/laketalbot/accommodation/powered-sites/" title="POWERED SITES">POWERED SITES</a></li></ul>
+</li>
+<li><a href="/working-copy/laketalbot/facilities/" title="Facilities">Facilities</a>
+<ul>
+<li><a href="/working-copy/laketalbot/facilities/view-park-map/" title="VIEW PARK MAP">VIEW PARK MAP</a></li></ul>
+</li>
+<li><a href="/working-copy/laketalbot/bookings/" title="BOOKINGS">BOOKINGS</a></li>
+<li><a href="/working-copy/laketalbot/contact-us/" title="CONTACT US">CONTACT US</a></li></ul>
+</div>
+  </div>
+       <div class="clear"></div>
+</header></div>
+    
+    <!-- End Header-->
+  <!-- Start Section -->
+    <section>
+     <div class="wrapper">
+
+<div>
+	
+		<div class="description"><div class="narrandera-accommodation">
+	<ul>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin" title="Lakeview 2 Bedroom Cabin">Lakeview 2 Bedroom Cabin</a></h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin" title="Lakeview 2 Bedroom Cabin"><img alt="Lakeview 2 Bedroom Cabin" src="/working-copy/laketalbot/images/lakeview-2-bedroom-cabin-external_970a0af5bea948f21fe3e1939268defb.jpg" title="Lakeview 2 Bedroom Cabin"></a>
+					<p>
+						For plenty of space and all the conveniences of home, our Lake View 2 Bedroom Cabin offers superior accommodation and a great picturesque outlook for families or couples traveling together. With a private patio on one side overlooking beautiful Lake Talbot these 2 Bedroom Cabins easily provide up to 8 guests with a comfortable, relaxing environment.&nbsp; NO PETS ALLOWED<br>
+						<a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $190.00 (Double per night)</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Adults $15 per person</li>
+							<li>
+								Extra Children $10 per person</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin-disabled-friendly" title="Lakeview 2 Bedroom Cabin - Disabled Friendly">Lakeview 2 Bedroom Cabin - Disabled Friendly</a></h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin-disabled-friendly" title="Lakeview 2 Bedroom Cabin - Disabled Friendly"><img alt="Lakeview 2 Bedroom Cabin - Disabled Friendly" src="/working-copy/laketalbot/images/lakeview-2-bedroom-disabled-friendly-cabin-external_cffcddf730739a84abc2a9f12eed6ee2.jpg" title="Lakeview 2 Bedroom Cabin - Disabled Friendly"></a>
+					<p>
+						Plenty of space and all the convenience of home, our brand new Lakeview 2 Bedroom Cabin - Disabled Friendly, offers superior and roomy accommodation and a great picturesque outlook for families or couples travelling together. &nbsp;Large shower cubicle allows for wheelchair access.&nbsp; NO PETS ALLOWED<br>
+						<a href="/working-copy/laketalbot/accommodation/lakeview-2-bedroom-cabin-disabled-friendly"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $200.00 (Double per night)</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Adults $15 per person</li>
+							<li>
+								Extra Children $10 per person</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/lakefront-2-bedroom-villa" title="Lakefront 2 Bedroom Villa">Lakeview Homestead 2 Bedroom Villa</a></h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/lakefront-2-bedroom-villa" title="Lakefront 2 Bedroom Villa"><img alt="Lakefront 2 Bedroom Villa" src="/working-copy/laketalbot/images/lakefront-2-bedroom-villa-exterior_3da8461a2fac175744a0f143dfc15c18.jpg" title="Lakefront 2 Bedroom Villa"></a>
+					<p>
+						Just recently constructed, these 2 bedroom &nbsp;Villas are the perfect accommodation in Narrandera for families, couples or groups traveling together or business executives seeking a little more space. Overlooking Lake Talbot these villas are fully equipped with everything to make your stay completely relaxing and enjoyable.&nbsp; NO PETS ALLOWED<br>
+						<a href="/working-copy/laketalbot/accommodation/lakefront-2-bedroom-villa"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $180.00 (Double per night)</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Adults $15 per person</li>
+							<li>
+								Extra Children $10 per person</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/lakefront-2-bedroom-villa" title="Lakefront 2 Bedroom Villa">Lakeview 1 Bedroom Spa Suite&nbsp;</a></h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/lakeview-spa-cabin" title="Lakeview Spa Cabin"><img alt="Lakeview Spa Cabin" src="/working-copy/laketalbot/images/lake-view-spa-cabin_b3d1c1f63b0428726d82b80ab1311980.jpg" title="Lakeview Spa Cabin"></a>
+					<p>
+						Our Lakeview Spa Cabins are the perfect place for 2 guests to enjoy a relaxed and peaceful stay. Each of these attractive brick cabins has a veranda with a view of the lake to add to the comfortable, spacious layout. A fully made up queen size bed and a single sofa lounge offer restful quiet sleep and the cooking facilities add the convenience of being able to prepare basic meals.&nbsp;There is a spa bath in ensuite. NO PETS ALLOWED</p>
+				</li>
+				<li>
+					<p>
+						<a href="/working-copy/laketalbot/accommodation/lakeview-spa-cabin"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $170.00 (Double per night)</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Adults $15 per person</li>
+							<li>
+								Extra Children $10 per person</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/family-ensuite-cabin" title="Family Ensuite Cabin">Family Ensuite Cabin</a></h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/family-ensuite-cabin" title="Family Ensuite Cabin"><img alt="Family Ensuite Cabin" src="/working-copy/laketalbot/images/family-ensuite-cabin_d8b56a9371acf403a72c84be6c572f95.jpg" title="Family Ensuite Cabin"></a>
+					<p>
+						Our sturdy brick Family Ensuite Cabins provide attractive, comfortable sleeping accommodation for up to 6 guests and are great value. A queen bed with linen along with 2 single beds and 2 bunks are conveniently arranged in a semi-open floor plan that includes a kitchenette, dividing wall with a wardrobe and bathroom facilities with a toilet and shower.&nbsp; NO PETS ALLOWED<br>
+						<a href="/working-copy/laketalbot/accommodation/family-ensuite-cabin"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $170.00 (Double per night)</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Adults $15 per person</li>
+							<li>
+								Extra Children $10 per person</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/lakeview-ensuite-cabin" title="Lakeview Ensuite Cabin">Lakeview 1 Bedroom Cabin</a></h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/lakeview-ensuite-cabin" title="Lakeview Ensuite Cabin"><img alt="Lakeview Ensuite Cabin" src="/working-copy/laketalbot/images/lakeview-ensuite-cabin_1f76982110896c8139e364175d159da8.jpg" title="Lakeview Ensuite Cabin"></a>
+					<p>
+						Clean, comfortable and convenient, our fully equipped Lakeview Ensuite Cabins sleeps 3 guests (1Queen bed &amp; 1 single sofa) and offer plenty of amenities to make your stay a stress-free pleasure. These brick cabins include verandas overlooking beautiful Lake Talbot and the surrounding state forest allowing allow you to relax, unwind and enjoy nature and all the natural beauty of the local environment.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;NO PETS ALLOWED<br>
+						<a href="/working-copy/laketalbot/accommodation/lakeview-ensuite-cabin"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $165.00 (Double per night)</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Adults $15 per person</li>
+							<li>
+								Extra Children $10 per person</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				&nbsp;</h1>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/ensuite-cabin" title="Ensuite Cabin">Motel Family&nbsp;</a></h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/ensuite-cabin" title="Ensuite Cabin"><img alt="Ensuite Cabin" src="/working-copy/laketalbot/images/standard-ensuite-cabin_847d2d067a57a6a6152845263034fa80.jpg" title="Ensuite Cabin"></a>
+					<p>
+						Our motel style family rooms provide terrific family accommodation when staying with us on a budget here at Lake Talbot Tourist Park. With complete cooking facilities, room for 4 and access to all the amenities and facilities of the park, the Motel Family rooms are a great place to relax and enjoy everything Narrandera Shire has to offer.&nbsp; NO PETS ALLOWED<br>
+						<a href="/working-copy/laketalbot/accommodation/ensuite-cabin"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $160.00 (Double per night)</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Adults $15 per person</li>
+							<li>
+								Extra Children $10 per person</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/park-ensuite-cabin" title="Park Ensuite Cabin">Park Ensuite Cabin</a>&nbsp;(Dog Friendly)</h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/park-ensuite-cabin" title="Park Ensuite Cabin"><img alt="Park Ensuite Cabin" src="/working-copy/laketalbot/images/park-ensuite-cabin_9d40c42d480448a2551fe0175b8ab42c.jpg" title="Park Ensuite Cabin"></a>
+					<p>
+						Comfortable and compact, our Park Ensuite Cabins sleep 4 guests and are a great option when staying with us here at Lake Talbot Tourist Park. A double bed and a double decker single bunk bed provide a restful sleep after spending the day taking in the sights around scenic Narrandera or enjoying the many fun filled water activities on beautiful Lake Talbot..<br>
+						<a href="/working-copy/laketalbot/accommodation/park-ensuite-cabin"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $145.00 (Double per night)</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Adults $15 per person</li>
+							<li>
+								Extra Children $10 per person</li>
+							<li>
+								Max 2 pets only @ $15 extra per pet per night</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/park-cabin-no-ensuite" title="Park Cabin No Ensuite">Park Cabin No Ensuite</a>&nbsp;(Dog Friendly)</h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/park-cabin-no-ensuite" title="Park Cabin No Ensuite"><img alt="Park Cabin No Ensuite" src="/working-copy/laketalbot/images/park-cabin-no-ensuite_2e916104ffdb02413e93c42c6828431f.jpg" title="Park Cabin No Ensuite"></a>
+					<p>
+						It is easy to enjoy the outdoor lifestyle without camping towing a caravan. Here at Lake Talbot Tourist Park, our budget one room cabin sleeps up to 4 – 1dble bed &amp; 1 dble decker single bunk bed in comfort and come complete with cooking facilities, air conditioning and a TV for a more civilized version of 'roughing it'.&nbsp; There is a short walk to the amenities block.<br>
+						<a href="/working-copy/laketalbot/accommodation/park-cabin-no-ensuite"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $125.00 (Double per night)</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Adults $15 per person</li>
+							<li>
+								Extra Children $10 per person</li>
+							<li>
+								Max 2 pets only @ $15 extra per pet per night</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/powered-sites" title="Powered Sites">Powered Sites</a>&nbsp;(Pet Friendly)</h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/powered-sites" title="Powered Sites"><img alt="Powered Sites" src="/working-copy/laketalbot/images/poweredsite.jpg" title="Powered Sites" width="300"></a>
+					<p>
+						At Lake Talbot Tourist Park, we have over 100 well-groomed powered sites suitable for caravans, camper vans and motorhomes of all sizes as well as campers. These sites are a mix of grass and bitumen and there are plenty of spacious drive-through sites suitable for larger vehicles.<br>
+						<a href="/working-copy/laketalbot/accommodation/powered-sites"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $45.00 (Double per night)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;*&nbsp; Drive-thru sites from $45.00 (Double per night)</strong></p>
+						<p>
+							<strong>Extra Adults $15 per person</strong></p>
+						<ul class="convenient-facilities">
+							<li>
+								Extra Children $10 per person&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *&nbsp; Infants (Under 1 yrs) No Charge</li>
+						</ul>
+						<div class="clear">
+							&nbsp;</div>
+						<a href="https://bookings.newbook.com.au/laketalbottp/index.php" target="_blank" title="Book Now">Book Now</a></div>
+				</li>
+			</ul>
+		</li>
+		<li>
+			<h1>
+				<a href="/working-copy/laketalbot/accommodation/unpowered-sites" title="Unpowered Sites">Unpowered Sites</a>&nbsp;(Pet Friendly)</h1>
+			<ul>
+				<li>
+					<a href="/working-copy/laketalbot/accommodation/powered-sites" title="Powered Sites"><img alt="Powered Sites" src="/working-copy/laketalbot/images/unpoweredsite.jpg" title="Powered Sites" width="300"></a>
+					<p>
+						A fun time camping awaits you on one of our great value unpowered campsites here at Lake Talbot Tourist Park. Our quiet and peaceful shaded grass and bitumen sites provide a perfect for exploring the local sights or just sitting back and relaxing. There are also plenty of spacious drive-through sites for larger vehicles.<br>
+						<a href="/working-copy/laketalbot/accommodation/unpowered-sites"><span>Read More...</span></a></p>
+				</li>
+				<li>
+					<div class="info">
+						<p>
+							<strong>From $32.00 (Double per night)<br>
+							Extra adults $15 per person</strong></p>
+						<p>
+							<strong>Extra children $10 per child&nbsp; &nbsp; &nbsp;Infants (Under 1 yrs) No Charge</strong></p>
+						<p>
+							&nbsp;</p>
+						<div class="clear">
+							&nbsp;</div>
+					</div>
+				</li>
+			</ul>
+		</li>
+	</ul>
+	<div class="clear">
+		&nbsp;</div>
+</div>
+<p>
+	&nbsp;</p>
+</div>
+	 
+</div>
+       <div class="clear"></div>
+     </div>
+    </section>
+    <!-- End Section -->
+
+ <footer>
+    	<div class="wrapper">
+        	<div class="footer-separator-r"> </div>
+                <ul class="f-menu">
+                    <li>
+                    <a href="/working-copy/laketalbot/accommodation/">Accommodation </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/privacy-policy/">Privacy Policy
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/cancellation-pet-policies/">Cancellation &amp; Pet Policies
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/terms-of-use/">Terms of Use
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/site-map/">Site Map
+                    </a>
+                    </li>
+                    <li>
+                    <a href="/working-copy/laketalbot/contact-us/">Contact Us
+                    </a>
+                    </li>
+                </ul>
+                
+                <div class="clear"></div>
+          <span class="copyright">Copyright © 2021-2022 Lake Talbot Tourist Park.</span>
+           </div>
+    </footer>
+    
+ 
+   
+   <!--<div id="facebook-plugin">
+   	<div  id="fb-btn" class="facebook-white"></div>
+   	<img src="/working-copy/laketalbot/images/fbpage.jpg" alt="Facebook Page">
+   </div>-->
+     <div class="clear"></div>    
+     
+
+
+	<a href="/working-copy/laketalbot/sitemap.xml"><img src="/working-copy/laketalbot/linked/images/sitemap.gif" alt="Google Sitemap" width="1" height="1" style="border:0px;"></a><a href="/working-copy/laketalbot/linked/index.asp"><img src="/working-copy/laketalbot/linked/images/links.gif" alt="Sites we would recommend" width="1" height="1" style="border:0px;"></a>
+
+	
+
+
+</body></html>

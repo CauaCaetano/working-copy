@@ -1,0 +1,182 @@
+body {
+	background: #6e1b94;
+	font-family: 'VAGRounded BT', arial, sans-serif;
+	font-weight: regular;
+	padding: 40px 0 0 0;
+}
+body div.footer {
+	color: #ffffff;
+	font-size: 10pt;
+	margin: auto;
+	padding: 10px 0 0 0;
+	text-align: center;
+}
+body div.main {
+	background-color: #ffffff;
+	font-family: 'VAGRounded BT', arial, sans-serif;
+	font-size: 22px;
+	margin: auto;
+	width: 968px;
+}
+body div.main div.title {
+	background: url(/working-copy/signbase/images/title.gif) top left no-repeat;
+	height: 563px;
+}
+body div.main div.navigation {
+	padding: 502px 0 0 0;
+	margin: 0 19px 0 23px;
+	float: center;
+	font-size: 12pt;
+	font-weight: normal;
+	width: 968px;
+}
+body div.main div.navigation a {
+	background: url(/working-copy/signbase/images/navigation.png) top right no-repeat;
+	color: #ffffff;
+	float: left;
+	height: 38px;
+	padding: 7px 5px 7px 85px;
+	margin: 0 9px 0 0;
+	text-align: center;
+	text-decoration: none;
+	width: 88px;
+}
+body div.main div.navigation a.last {
+	margin: 0;
+}
+body div.main404 {
+	background: #532558;
+	color: #ffffff;
+	margin: auto;
+	width: 968px;
+}
+body div.main404 div.divider {
+	background: url(/working-copy/signbase/images/404/divider.jpg) top left repeat-x;
+	height: 48px;
+}
+body div.main404 div.title404 {
+	background: #c2d5e2;
+}
+body div.main404 div.title404 div.navigation404 {
+	background: #c2d5e2;
+	height: 72px;
+	margin: 18px 0 0 53px;
+	width: 915px;
+}
+body div.main404 div.title404 div.navigation404 a {
+	background: url(/working-copy/signbase/images/404/navigation.jpg) top left no-repeat;
+	color: #ffffff;
+	float: left;
+	font-family: 'VAGRounded BT', arial, sans-serif;
+	font-size: 11pt;
+	font-weight: regular;
+	height: 36px;
+	margin: 0 53px 0 0;
+	padding: 10px 10px 10px 40px;
+	text-align: center;
+	text-decoration: none;
+	width: 79px;
+}
+body div.main404 div.content404 {
+	background: #532558 url(/working-copy/signbase/images/404/background.png) center right no-repeat;
+	font-family: 'VAGRounded BT', arial, sans-serif;
+	font-size: 15pt;
+	font-weight: regular;
+	min-height: 500px;
+	overflow: auto;
+	padding: 20px 63px 20px 63px;
+}
+body div.main404 div.content404 a {
+	color: #ffffff;
+}
+body div.main404 div.content404 h1 {
+	font-size: 21pt;
+	font-weight: normal;
+}
+body div.main404 div.content404 h2 {
+	font-size: 17pt;
+	font-weight: normal;
+}
+#marquee {
+    height: 245px;
+    position: relative;
+    overflow: hidden;
+}
+#marquee div.images {
+    height: 255px;
+    width: 6480px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    
+    -moz-transition:  opacity 0.5s ease-out; 
+       -o-transition: opacity 0.5s ease-out; 
+  -webkit-transition: opacity 0.5s ease-out; 
+      -ms-transition: opacity 0.5s ease-out; 
+
+    -webkit-animation: moveSlideshow 40s linear infinite;
+    -moz-animation:    moveSlideshow 40s linear infinite;
+    
+}
+
+@-webkit-keyframes moveSlideshow {
+    0% { left: 842px; }
+    100% { left: -6480px; }
+}
+@-moz-keyframes moveSlideshow {
+    0% { left: 842px; }
+    100% { left: -6480px; }
+}
+body div.main404 div.content404 div.clientImages img {
+	padding: 0 10px 20px 10px;
+	width: 250px;
+}
+body div.main404 div.content404 div.clients {
+	float: left;	
+}
+body div.main404 div.content404 div.clients div.client {
+	float: left;
+	padding-bottom: 20px;
+	width: 420px;
+}
+body div.main404 div.content404 div.clients div.client div.title a {
+	color: #ffffff;
+	text-decoration: none;
+}
+body div.main404 div.content404 div.clients div.client div.clientImage img {
+	float: left;
+	padding: 0 0 10px 0;
+	width: 250px;
+}
+body div.main404 div.content404 div.clients div.client div.summary {
+	float: left;
+	font-size: 13pt;
+	width: 150px;
+}
+body div.main404 div.content404 div.clients div.client div.title {
+	float: left;
+	padding: 20px 10px 0 10px;
+	width: 150px;
+}
+body div.main404 div.content404 div.projects {
+	float: left;
+	padding-bottom: 20px;
+}
+body div.main404 div.content404 div.projects div.title a {
+	color: #ffffff;
+	text-decoration: none;
+}
+body div.main404 div.content404 div.projects div.projectImage {
+	float: left;
+	width: 350px;
+}	
+body div.main404 div.content404 div.projects div.title {
+	float: right;
+	font-size: 17pt;
+	font-weight: bold;
+	padding: 60px;
+}
+body div.main div.content {
+	padding: 25px;
+}

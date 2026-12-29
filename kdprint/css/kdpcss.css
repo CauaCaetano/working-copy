@@ -1,0 +1,44 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body {
+	margin-left: 5px;
+	margin-top: 5px;
+}
+body,td,th {
+	font-family: Tahoma, Trebuchet MS, Helvetica Neue, Arial, sans-serif;
+}
+.header {
+	font-family: Tahoma, "Trebuchet MS", "Helvetica Neue", Arial, sans-serif;
+	font-size: 16pt;
+	font-style: normal;
+	font-weight: 600;
+	color: #24499A;
+	line-height: 15pt;
+}
+.Text {
+	font-family: Tahoma, "Trebuchet MS", "Helvetica Neue", Arial, sans-serif;
+	font-size: 10pt;
+	font-style: normal;
+	font-weight: normal;
+	color: #000000;
+	line-height: 15pt;
+}
+.quote {
+	font-family: Tahoma, "Trebuchet MS", "Helvetica Neue", Arial, sans-serif;
+	font-size: 10pt;
+	font-style: italic;
+	font-weight: normal;
+	color: #24499A;
+	line-height: 15pt;
+}
+a:visited {
+	text-decoration: none;
+	color: #24499A;
+}
+a:hover {
+	text-decoration: underline;
+}
+a:active {
+	text-decoration: none;
+}td img {display: block;}td img {display: block;}

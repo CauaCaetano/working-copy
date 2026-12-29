@@ -1,0 +1,217 @@
+@media screen and (max-width:1220px){
+.wrapper {
+    width: 1100px;
+}
+section .left-panel {
+    width: 800px;
+}
+.f-menu {
+    width: 918px;
+}
+#nav ul {
+    width: 1100px;
+    display: inline-block;
+}
+}
+
+
+@media screen and (max-width:1150px){
+.wrapper {
+    width: 1000px;
+}
+#nav ul {
+    width: 1000px;
+}
+.logo-panel .l-left {
+	width:500px;
+}
+.logo-panel .l-left a img{
+	width:100%;
+}
+#nav ul li a {
+	font-size:14px;
+}
+section .left-panel {
+    width: 700px;
+}
+.f-menu {
+    width: 865px;
+}
+.f-menu li a {
+    font-size: 12px;
+}
+}
+
+@media screen and (max-width:1055px){
+.wrapper {
+    width:900px;
+}
+#nav ul {
+    width: 900px;
+}
+.logo-panel .l-left {
+	width:400px;
+}
+#nav ul li a , #nav ul li ul li a{
+	font-size:12px;
+}
+section .left-panel {
+    width: 100%;
+	float:none;
+}
+section .right-panel {
+	float:none;
+	margin:0 auto;
+	margin-top:20px;
+}
+.f-menu {
+    width: 100%;
+}
+.banner .ContactSlider .ContactSlider-list .slider-features-content .content-list {
+    margin: 30px 50px 15px;
+}
+.copyright {
+    padding-top: 10px;
+}
+}
+
+@media screen and (max-width:955px){
+.wrapper {
+    width:800px;
+}
+#nav ul li a {
+    padding: 7px 10px;
+}
+.top-header h1 {
+      font-size:28px;
+	  background-size: 14% 78%;
+	  padding-left:30px;
+}
+.l-right {
+    float: right;
+    width: 300px;
+}
+.l-right img{
+	vertical-align:middle;
+}
+.l-right img:first-child {
+    width:220px;
+}
+.l-right img:last-child {
+    width:100px;
+}
+}
+
+@media screen and (max-width:865px){
+.wrapper {
+    width:700px;
+}
+.toggleMenu {
+    display: block;
+}
+.top-header {
+    margin: 0 auto;
+    text-align: center;
+}
+.top-header h1{
+	float:none;
+}
+.logo-panel .l-left , .logo-panel .l-right{
+   float:none;
+   margin:0 auto;
+}
+#nav {
+    background-image: none;
+}
+#nav ul {
+    width: 100%;
+}
+#nav ul li {
+    float: none;
+    text-align: left;
+    width: 100%;
+    display: inline-block;
+}
+#nav ul li a{
+	text-align:left;
+}
+#nav ul li ul{
+	width:100%;
+	box-shadow: none;
+	border: medium none;
+	margin: 0px auto;
+	text-align: center;
+	padding: 0px;
+	border-radius: 0px;
+	background:#E99A57 ;
+}
+#nav ul li a.parent {
+    background-position: right 30px center;
+}
+.banner .ContactSlider .ContactSlider-list .slider-features-content {
+    background-size:100%  100%;
+    width: 300px;
+}
+.banner .ContactSlider .ContactSlider-list .slider-features-content .content-list {
+    width: 88%;
+    margin: 0px auto;
+}
+.slider-features-content h2 a {
+    font-size: 20px;
+    line-height: 20px;
+}
+}
+@media screen and (max-width:765px){
+.wrapper {
+    width:600px;
+}
+}
+@media screen and (max-width:665px){
+.wrapper {
+    width: 95%;
+    margin: 0px auto;
+    padding: 0px;
+}
+section .wrapper {
+    padding-left: 5px;
+    padding-right: 5px;
+}
+h1{
+	font-size:25px;
+}
+h2{
+	font-size:22px;
+}
+}
+@media screen and (max-width:500px){
+section .left-panel p img {
+    float: none;
+    text-align: center;
+    display: block;
+    width: 30%;
+}
+.f-menu li {
+    float: none;
+	text-align:center;
+}
+.f-menu li a {
+    display: inline-block;
+    text-align: center;
+    border-bottom: 1px solid #262262;
+    border-right: 0px;
+}
+footer .wrapper > p {
+    display: block;
+    text-align: center;
+}
+.copyright {
+    text-align: center;
+    display: block;
+}
+}
+
+@media screen and (max-width:445px){
+.logo-panel .l-left, .logo-panel .l-left {
+    width: 95%;
+}
+}

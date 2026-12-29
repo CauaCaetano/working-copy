@@ -1,0 +1,23 @@
+div.fadenav { position: absolute; top: 270px; right: 10px; margin-right: 1px; }
+div.fadenav a { display: block; background: url(images/slider-active-icon.gif) no-repeat; width:18px;  margin: 0 0 0 8px; float: left; overflow: hidden; }
+div.fadenav a:hover { text-decoration: none; }
+div.fadenav a.current { background: url(images/slider-normal-icon.gif) no-repeat; }
+.slide_content {
+	overflow: hidden;
+	position: absolute;
+    right: -11px;
+    top: 30px;
+	width: 275px;
+}
+.slide_content p { color: #ffffff; font-size: 1px; line-height: 22px; width: 230px; padding-top:8px; }
+.slide_content h1 { color:#074b7b;
+					font-family:arial;
+					font-size:20px;
+					font-weight:normal;
+					letter-spacing:-1px;
+					margin:0;
+					text-transform:uppercase;
+					padding-left: 5px;
+				  }
+
+

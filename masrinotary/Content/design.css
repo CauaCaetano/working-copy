@@ -1,0 +1,144 @@
+/* ----------------------------------------------------------------------
+ Extra CSS that override the blueprint Framework 
+ Last Time Modified: 2 Feb 2012
+ ToDo: Separate the layout from the format -- Check the Lynda way
+       Uniform font size and family and ul no decoration
+----------------------------------------------------------------------- */
+/**General Classes**/
+.hideHeader{left: -2000em; position: absolute;}
+.add-right-border{border-right: 1px solid #CCCCCC;}
+.add-bottom-border {border-bottom:1px solid #CCCCCC;}
+.add-top-border {border-top:1px solid #CCCCCC;}
+.prepend-top-2{margin-top: 3em;}
+.prepend-top-1{margin-top: 1.5em;}
+.push-2-1 {margin-left:80px;}
+.span-21-1 {width: 840px}
+.gray-box {border-radius: 5px; box-shadow: 2px 2px 2px 2px #999; display: block; list-style: none outside none;}
+ul.navigation {list-style: none outside none; margin:0; padding-left: 0;}
+ul.navigation li { display: inline; list-style: none;}
+
+/**End of General Classes**/
+
+/**General HTML ELements**/
+body{font-size: 62.5%;}
+input, textarea {border-radius: 5px;}
+input {height: 35px;}
+input::-webkit-input-placeholder {color:#999a9f; font-size:12px; text-transform: uppercase;}
+input:-moz-placeholder {color:#999a9f; font-size:12px; text-transform: uppercase;}
+input[type="submit"] { width: 185px; height: 45px; float: right; padding: 10px 15px; margin: 0 20px 10px 0;
+    border: 1px solid #212121;
+    background-image: url("/working-copy/masrinotary/Content/images/button.png");
+    background-image: linear-gradient(bottom, rgb(69,69,65) 18%, rgb(25,26,26) 58%);
+    background-image: -o-linear-gradient(bottom, rgb(69,69,65) 18%, rgb(25,26,26) 58%);
+    background-image: -moz-linear-gradient(bottom, rgb(69,69,65) 18%, rgb(25,26,26) 58%);
+    background-image: -webkit-linear-gradient(bottom, rgb(69,69,65) 18%, rgb(25,26,26) 58%);
+    background-image: -ms-linear-gradient(bottom, rgb(69,69,65) 18%, rgb(25,26,26) 58%);
+    background-image: -webkit-gradient(linear, left bottom, left top, color-stop(0.18, rgb(69,69,65)), color-stop(0.58, rgb(25,26,26)));
+    cursor: pointer;
+    color: #fff;
+}
+textarea {height: 170px;}
+textarea::-webkit-input-placeholder {color:#999a9f; font-size:14px; text-transform: uppercase;}
+textarea:-moz-placeholder {color:#999a9f; font-size:14px; text-transform: uppercase;}
+label{float: left; clear: left; margin: 11px 20px 0 0; width: 80px; text-align: right; text-transform: uppercase; font-size: 14px;}
+label[for="EmailFrom"]{margin-top:8px;}
+figure img {border-radius: 5px; box-shadow: 2px 2px 2px 2px #999999; display: block; list-style: none outside none;}
+figure figcaption {font-size: 14px; padding-top: 10px; text-align: center;}
+ul, ol{margin:0px; padding:0px; list-style: none;}
+a{text-decoration:none;}
+h2{margin-bottom: 5px;}
+h2{font-size: 23px; font-weight: 500;}
+article p{font-size:18px; padding: 10px; font-weight: 500}
+article p{color: #313030; text-shadow: 1px 0px #fff; text-align: justify; margin-bottom: 5px;}
+input, textarea{margin-top: 0px; margin-bottom: 14px;}
+textarea { height: 150px;}
+section#mainContent section#companyAddress address{margin-bottom: 5px; font-style: normal;}
+section#mainContent section#companyAddress p {font-size: 18px; margin-bottom: 5px;}
+section#mainContent section#companyAddress{margin-left: 10px;}
+/**End of General HTML Elements**/
+
+/**Layout Page**/
+body{background: #A9AAAA;}
+
+div#shadowWrapper{margin: 0 auto; border-radius: 10px; box-shadow: 0px 0 5px #2c2b2b; width: 1200px;}
+header#mainHeader {width: 1200px; height: 120px;}
+@media all and (max-width: 960px) and (min-width: 400px) {div#shadowWrapper {width: 960px;}}
+@media all and (max-width: 960px) and (min-width: 400px) {div#mainHeader {width: 960px;}}
+
+header#mainHeader {background: url("/working-copy/masrinotary/Content/images/header.png") repeat-x scroll 0 0 #FFFFFF;}
+header#mainHeader {border-radius: 10px 10px 0px 0px; border-bottom: 1px solid #151515; margin: 50px auto 0px; text-align: center;}
+header#mainHeader div#logo img{padding: 0px 0 5px 10px; float: left;}
+header#mainHeader img[alt="Company Logo"]{padding-top: 10px;}
+nav#pageNavigation{background: url("/working-copy/masrinotary/Content/images/background.png") repeat scroll 0 0 #1C1C1C;}
+nav#pageNavigation{font-size:23px; font-weight: 500; text-transform: uppercase;}
+nav#pageNavigation{width: 1200px; margin: 0 auto; top: 18px; text-align:center; height: 50px;}
+nav#pageNavigation ul.navigation li a{-moz-transition-duration: 0.2s; -moz-transition-property: background-color;}
+nav#pageNavigation ul.navigation li a{margin: 1px; padding: 0.313em 0.625em; line-height: 2.8em; color: #2D2D2D;}
+nav#pageNavigation ul.navigation li a:hover{background-color: rgba(0, 0, 0, 0.043); border: 1px solid rgba(0, 0, 0, 0.15); border-radius: 4px; color: #991b1e; margin: 0;}
+nav#pageNavigation ul.navigation li .current{background-color: rgba(0, 0, 0, 0.043); border: 1px solid rgba(0, 0, 0, 0.15); border-radius: 4px; margin: 0;}
+section#mainContent{background: url("/working-copy/masrinotary/Content/images/background.png") repeat scroll 0 0 #1C1C1C;}
+section#mainContent{min-height: 600px; margin: 0px auto; width: 1200px;}
+
+/**End of Layout Page**/
+
+/**Home Page**/
+section#mainContent article#homePageIntro, section#mainContent aside#homeBanner {margin-left: 10px;}
+section#mainContent section#twitterUpdates{margin-left: 99px; margin-right:10px;}
+section#mainContent section#twitterUpdates h2{padding-left: 10px; padding-top:5px;}
+section#mainContent section#twitterUpdates ul#twitter_update_list {padding-left: 15px;}
+section#mainContent section#twitterUpdates ul#twitter_update_list li a{font-size:16px; color: #991b1e;}
+section#mainContent section#twitterUpdates ul#twitter_update_list li span{font-size:18px; color: #991b1e;}
+section#mainContent section#companyAddress > div > div.address-wrapper{height: 150px; margin-right: 30px; padding-left: 10px; padding-top: 5px;}
+section#mainContent section#companyAddress div#phoneNumber {width: 210px;}
+section#mainContent section#companyAddress div#phoneNumber > p {font-size: 22px; font-weight: 500; color:#991b1e;}
+/**End of Home Page**/
+
+/**Services page **/
+section#mainContent article.services{width: 272px; margin-right: 10px;}
+section#mainContent article.services > div {height: 375px;}
+section#mainContent article ul{ font-size: 16px; font-weight: 300; list-style: none; padding-top: 5px; margin: 0px;}
+section#mainContent article ul li { padding-bottom: 10px;}
+/**End of Services Page**/
+
+/**Contact Page**/
+section#mainContent section#contact h2 {text-align: center; margin: 10px 0 10px 0; text-transform: uppercase; text-shadow:0px 1px 0px #F2F2F2;}
+section#mainContent section#companyAddress img{margin-top: 15px;}
+section#mainContent section#contact div#largerMapLink a{font-size: 12px; color:#15C;}
+section#mainContent section#contact div#largerMapLink > a:visited {color:#991b1e;}
+section#mainContent section#contact div#largerMapLink a:hover{text-decoration: underline;}
+section#mainContent section#contact div#formErrors {margin-left: 20px;}
+section#mainContent section#companyAddress div#contactAddress{padding-top:10px;}
+div#googleMapInfoWindow {padding: 5px;}
+div#googleMapInfoWindow h3, h4{margin: 0px; padding-bottom: 5px;}
+div#googleMapInfoWindow p{margin: 0; }
+div#googleMapInfoWindow a {color:#15C; }
+div#googleMapInfoWindow a:hover{text-decoration: underline;}
+div#sendingMessage { border-radius: 5px;}
+
+
+/**End of Contact Page**/
+
+/**Resources Page**/
+section#mainContent nav#resourceLinks ul{font-size:16px; list-style: none; padding: 10px;}
+section#mainContent nav#resourceLinks ul li{padding: 10px;}
+section#mainContent nav#resourceLinks ul li a{color:Black;}
+section#mainContent nav#resourceLinks ul li a:visited{color:#991b1e;}
+section#mainContent nav#resourceLinks ul li a:hover{color:#991b1e;}
+section#mainContent div#trustedLink_image {text-align: center;}
+/**Resources Page**/
+
+/**Page Footer**/
+footer#pageFooter{background: url("/working-copy/masrinotary/Content/images/header.png") repeat-x scroll 0 0 #FFFFFF;}
+footer#pageFooter{border-radius: 0px 0px 10px 10px; height: 100px; width: 1200px; border-top: 1px solid #151515; margin: 0 auto 0px;}
+footer#pageFooter p{font-size: 13px; padding-top: 10px;color:#fff; text-align:center; margin: 0px;}
+footer#pageFooter p a:link, footer#pageFooter p a:visited {color: #fff; outline: medium none;}
+footer#pageFooter p a:hover {color:#991b1e;}
+footer#pageFooter > div{text-align:center;}
+footer#pageFooter ul#footerNavigation{font-size: 13px; padding:0;}
+footer#pageFooter ul#footerNavigation li{ border-right: 1px solid #CCCCCC; line-height: 1; margin: 0 10px 0 0; padding: 0 10px 0 0;}
+footer#pageFooter ul#footerNavigation li:last-child{border-right: medium none; margin: 0; padding: 0;}
+footer#pageFooter ul#footerNavigation li a{color: #fff; font-weight: 400;}
+footer#pageFooter ul#footerNavigation li a:link, a:visited{color: #fff; outline: medium none;}
+footer#pageFooter ul#footerNavigation li a:hover{color:#991b1e;}
+
+/**End of Page Footer**/

@@ -1,0 +1,169 @@
+/*
+Theme Name: COE Lumber
+Description: A child theme of Bridge exclusively for COE Lumber
+Author: Glacier Media | Stephanie Cross
+Author URI: http://www.qodethemes.com/
+Version: 1.0.0
+Template: bridge
+*/
+@import url("../bridge/style.css");
+
+.white-text h1, .white-text h2, .white-text h3, .white-text h4, .white-text h5, .white-text h6, .white-text p {
+	color: #fff;
+}
+h1, h2, h3 {
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+.blog_holder article .post_image, .blog_holder article .post_image img, .blog_holder article .post_image>a {
+	width: auto;
+}
+.q_icon_with_title span.fa-stack i:last-child, .q_box_holder.with_icon span.fa-stack i:last-child, .q_masonry_blog article.format-quote .q_masonry_blog_post_text i.qoute_mark, .q_masonry_blog article.format-link .q_masonry_blog_post_text i.link_mark, .q_masonry_blog article .quote_author, .blog_holder article.format-quote .post_text i.qoute_mark, .blog_holder article.format-link .post_text i.link_mark, .blog_holder article.format-quote .post_text .quote_author, .blog_holder.blog_large_image_with_dividers article.format-quote .post_text span.qoute_mark, .blog_holder.blog_large_image_with_dividers article.format-link .post_text span.link_mark, .blog_holder.blog_large_image_with_dividers article.format-quote .post_text .quote_author, .animated_icon_inner i {
+	color: #d20a2e;
+}
+
+table td { text-align: left; padding: 0 0 5px 0; }
+
+
+/*Tabs*/
+.q_tabs.vertical .tabs-nav {
+	width: 20%;
+}
+.q_tabs.vertical .tabs-nav li.active a, .q_tabs.vertical.left .tab-content {
+	border: none;
+}
+.q_tabs .tabs-nav li {
+	background: #dedede;
+	margin: 5px;
+}
+.q_tabs .tabs-nav li:hover, .q_tabs .tabs-nav li.active {
+	background: #d20a2e;
+}
+
+.q_tabs .tabs-nav li a:hover, .q_tabs .tabs-nav li.active a ,.q_tabs .tabs-nav li.active a:hover{
+	color: #fff !important;
+}
+
+.header-widget {
+	padding-right: 17px;
+}
+
+/*Contact Form*/
+
+
+#responsive-form{
+	max-width:600px 
+	margin:0 auto;
+        width:100%;
+}
+.form-row{
+	width: 100%;
+}
+.column-half, .column-full{
+	float: left;
+	position: relative;
+	padding: 0.65rem;
+	width:100%;
+	-webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box
+}
+.clearfix:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+.wpcf7 input[type="text"], .wpcf7 input[type="email"], .wpcf7 textarea {
+	width: 100%;
+	border-radius: 0;
+	-webkit-box-sizing: border-box;
+	 -moz-box-sizing: border-box;
+	      box-sizing: border-box
+}
+.wpcf7 input[type="text"]:focus{
+	background: #fff;
+	box-shadow: 
+}
+.wpcf7-submit{
+	float: right;
+	background: #CA0002;
+	color: #fff;
+	text-transform: uppercase;
+	border: none;
+	padding: 8px 20px;
+	cursor: pointer;
+}
+.wpcf7-submit:hover{
+	background: #ff0000;
+}
+span.wpcf7-not-valid-tip{
+	text-shadow: none;
+	font-size: 12px;
+	color: #fff;
+	background: #ff0000;
+	padding: 5px;
+}
+div.wpcf7-validation-errors { 
+	text-shadow: none;
+	border: transparent;
+	background: #f9cd00;
+	padding: 5px;
+	color: #9C6533;
+	text-align: center;
+	margin: 0;
+	font-size: 12px;
+}
+div.wpcf7-mail-sent-ok{
+	text-align: center;
+	text-shadow: none;
+	font-size: 12px;
+	background: #59a80f;
+	border-color: #59a80f;
+	color: #fff;
+}
+input, textarea {
+	-webkit-transition: all 0.30s ease-in-out;
+	-moz-transition: all 0.30s ease-in-out;
+	-ms-transition: all 0.30s ease-in-out;
+	-o-transition: all 0.30s ease-in-out;
+	outline: none;
+	border: 1px solid #DDDDDD;
+}
+ 
+input:focus, textarea:focus {
+	box-shadow: 0 0 5px rgba(81, 203, 238, 1);
+	border: 1px solid rgba(81, 203, 238, 1);
+}
+div.wpcf7-response-output.wpcf7-mail-sent-ok {
+	background: #51a958;
+}
+/**---------------- Media query ----------------**/
+@media only screen and (min-width: 48em) { 
+	.column-half{
+		width: 50%;
+	}
+}
+
+
+
+.footer_top .widget.widget_nav_menu li {
+	line-height: 12px;
+}
+
+
+
+
+
+
+@media only screen and (max-width: 600px) {
+	.q_tabs.vertical .tabs-nav {
+	    width: 100%;
+	}
+	.q_tabs.vertical .tabs-container {
+		width: 100%;	
+	}
+	.q_tabs.vertical .tabs-nav li a {
+		padding: 11px 14px;
+	}
+}

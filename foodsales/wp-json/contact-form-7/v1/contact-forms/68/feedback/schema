@@ -1,0 +1,1 @@
+{"version":"Contact Form 7 SWV Schema 2022-10","locale":"en_GB","rules":[{"rule":"required","field":"your-name","error":"Required"},{"rule":"required","field":"your-email","error":"Required"},{"rule":"email","field":"your-email","error":"Invalid Email"},{"rule":"required","field":"tel-597","error":"Required"},{"rule":"tel","field":"tel-597","error":"Invalid Phone number"}]}

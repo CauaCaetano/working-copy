@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html><head><meta name="robots" content="noindex,nofollow">
+	<title>TurboService</title>
+	<link href="css/style.css" rel="stylesheet" type="text/css" media="all">
+	<link href="//fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css">
+	<link href="css/slider.css" rel="stylesheet" type="text/css" media="all">
+	<script src="js/jquery.min.js"></script>
+	<script type="text/javascript" src="js/jquery.easing.1.3.js"></script>
+	<script type="text/javascript" src="js/camera.min.js"></script>
+	<script type="text/javascript">
+		jQuery(function () {
+			jQuery('#camera_wrap_1').camera({
+				height: '500px',
+				pagination: false,
+			});
+		});
+	</script>
+	<script type="text/javascript">
+		jQuery(document).ready(function ($) {
+			$(".scroll").click(function (event) {
+				event.preventDefault();
+				$('html,body').animate({
+					scrollTop: $(this.hash).offset().top
+				}, 1200);
+			});
+		});
+	</script>
+</head>
+
+<body><div id="aviso-copia" style="position:relative;z-index:99999;background:#111;color:#fff;font:15px/1.45 Arial,sans-serif;padding:10px 16px;text-align:center">Working copy prepared for Turbo Service. This is not the official website. Forms are switched off.</div>
+	<!---strat-wrap----->
+
+	<!---strat-header----->
+	<div class="header" id="top">
+        <div class="wrap">
+                <!---start-logo---->
+                <div class="logo">
+                        <a href="index.php"><img src="images/logo.png" title="logo"></a>
+                </div>
+                <!---End-logo---->
+                <!---start-top-nav---->
+                <div class="top-nav">
+                        <ul>
+                                <li><a href="index.php">Home</a></li>
+                                <li><a href="about.php">About us</a></li>
+                                <li><a href="gallery.php">Gallery</a></li>
+                                <li><a href="services.php">Services</a></li>
+                                <li><a href="warranty.php">Warranty</a></li>
+                                <li><a href="contact.php">Contact</a></li>
+                                <div class="clear"> </div>
+                        </ul>
+                </div>
+                <div class="clear"> </div>
+                <!---End-top-nav---->
+        </div>
+</div>	<!---End-header----->
+	<!--start-image-slider---->
+	<div class="slider">
+		<div class="camera_wrap camera_azure_skin" id="camera_wrap_1">
+			<div data-src="images/slider1.jpg"> </div>
+			<div data-src="images/slider2.jpg"> </div>
+			<div data-src="images/slider3.jpg"> </div>
+			<div data-src="images/slider4.jpg"> </div>
+                        <div data-src="images/slider5.jpg"> </div>
+		</div>
+		<div class="clear"> </div>
+	</div>
+	<!--End-image-slider---->
+	<!---start-contnet---->
+	<div class="content">
+		<div class="top-grids">
+			<div class="wrap">
+				<h2>TURBO SERVICE</h2>
+                                <br>
+				<h3>OFFER NEW AND RECONDITIONED<br>TURBOCHARGERS FOR ALL AUTOMOTIVE<br>AND COMMERCIAL VEHICLES</h3>
+				<br><br>
+                                <ul>
+                                    <li><a class="what" href="about.php">About us</a></li>
+                                    <li><a class="join" href="services.php">Services</a></li>
+                                    <li><a class="what" href="gallery.php">Gallery</a></li>
+                                    <div class="clear"> </div>
+				</ul>
+			</div>
+		</div>
+		<div class="mid-grids">
+			<div class="wrap">
+				<div class="mid-grid">
+					<h3>WARRANTY</h3>
+                                        <a href="warranty.php"><img src="images/spares.png" title="warranty"></a>
+					<p>We offer a warranty, to the original purchaser, for the repair or replacement of their turbocharger for a period of 12 months from the date of purchase.</p>
+                                        <a class="button" href="warranty.php">More</a>
+				</div>
+				<div class="mid-grid">
+					<h3>SERVICES</h3>
+                                        <a href="services.php"><img src="images/repair.png" title="services"></a>
+					<p>New and Reconditioned Turbochargers for all Automotive and Commercial Vehicles. Nationwide Next day Delivery.</p>
+                                        <a class="button" href="services.php">More</a>
+				</div>
+				<div class="mid-grid">
+					<h3>CONTACT</h3>
+                                        <a target="_blank" href="#"><img src="images/complete.png" title="products"></a>
+					<p>Turbo Service<br>Gaol Road R95R265 Kilkenny<br>Phone:085-8757-787</p>
+                                        <a class="button" target="_blank" href="contact.php">More</a>
+				</div>
+				<div class="clear"> </div>
+			</div>
+		</div>
+		<div class="bottom-grids">
+        <div class="wrap">
+                <div class="social-links">
+                        <ul>
+                            <li><a href="index.php"><img src="images/logo.png" title="logo"></a></li>
+                            <li><a target="_blank" href="https://www.facebook.com/people/Łukasz-Rutkiewicz/100000335253407"><img src="images/on-line-fb.png" title="facebook"></a></li>
+                        </ul>
+                </div>
+<!--                <div class="mobile-no">
+                        <span>085-8757-787</span>
+                </div>-->
+<!--                <div class="footer-logo">
+                        
+                </div>-->
+                <div class="copy-right">
+                        <p>Copyright © 2018 Turbo Service. All Rights Reserved | Developed by <a href="http://lucamus.pl/">lucamus.pl</a></p>
+                </div>
+                <div class="top-to-page">
+                        <a href="#top" class="scroll"> </a>
+                        <div class="clear"> </div>
+                </div>
+        </div>
+</div>	</div>
+	<!---End-contnet---->
+	
+	<!---End-wrap----->
+
+
+</body></html>

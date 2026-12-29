@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html><head id="Head1"><meta name="robots" content="noindex,nofollow"><title>
+	
+        McNeil Auto Supply -- 
+        Home
+</title><meta name="KEYWORDS" content="">
+
+    <script src="/working-copy/mcneil/script/common.js" type="text/javascript"></script>
+
+    <script type="text/javascript" language="javascript">
+
+        function KeyDownHandler(btnName, event1) {      //only the Enter key
+
+            var isIE = document.all ? true : false;       //see if its Internet Explorer
+            {
+                var code = 0;
+                if (isIE)          //if IE
+                    code = event.keyCode;
+                else              //if Mozilla
+                {
+                    code = event1.which;
+                    event = event1;
+                }
+                if (code == 13) {
+                    var btn = document.getElementById(btnName);
+                    var hiddenField = document.getElementById("hdnSubmitClickedOrNot");
+                    if (hiddenField != null) {
+                        if (hiddenField.value != "1") {
+                            // cancel the default submit
+                            event.returnValue = false;
+                            event.cancel = true;
+                            // submit the form by programmatically clicking the specified button
+                            if (hiddenField.value == "2") {
+                                var buttonToSearch = document.getElementById("Header1_btnSearch");
+                                if (buttonToSearch != null)
+                                    buttonToSearch.click();
+                            }
+                            else {
+                                btn.click();
+
+                            }
+                            //__doPostBack("'" + btnName + "'", '');
+                        }
+                    }
+                }
+            }
+        }
+
+        function SetHiddenValue() {
+            return;
+            var hiddenField = document.getElementById("hdnSubmitClickedOrNot");
+            if (hiddenField != null) {
+                hiddenField.value = "1";
+            }
+        }
+        function SetHiddenValue1() {
+            var hiddenField = document.getElementById("hdnSubmitClickedOrNot");
+            if (hiddenField != null) {
+                hiddenField.value = "0";
+            }
+        }
+
+    </script>
+
+<link href="App_Themes/30/Styles.css" type="text/css" rel="stylesheet"><meta name="Keywords">
+<script type="text/javascript">_uacct ='UA-4663827-1';urchinTracker();</script></head>
+<body style=""><div id="aviso-copia" style="position:relative;z-index:99999;background:#111;color:#fff;font:15px/1.45 Arial,sans-serif;padding:10px 16px;text-align:center">Working copy prepared for McNeil Auto Supply. This is not the official website. Forms are switched off.</div>
+    <form name="form1" method="post" onsubmit="return false" id="form1" onkeydown="KeyDownHandler('ULogin_btnLogin',event)" data-off="1">
+<div>
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTEyMTA0MTc4Nw8WAh4TVmFsaWRhdGVSZXF1ZXN0TW9kZQIBFgQCAQ9kFgICAQ9kFgJmDxYCHgRUZXh0BSE8TUVUQSBOQU1FPSdLRVlXT1JEUycgQ09OVEVOVD0nJz5kAgMPFgIeCW9ua2V5ZG93bgUnS2V5RG93bkhhbmRsZXIoJ1VMb2dpbl9idG5Mb2dpbicsZXZlbnQpFgpmD2QWBmYPZBYCAgEPZBYCAgEPDxYCHghJbWFnZVVybAUdL0ltYWdlcy9DbGllbnRzLzgyL0hvbWUvOC5KUEdkZAIBD2QWAgIBDw8WAh8DBR0vSW1hZ2VzL0NsaWVudHMvODIvSG9tZS85LkpQR2RkAgIPZBYCAgEPDxYCHwMFHi9JbWFnZXMvQ2xpZW50cy84Mi9Ib21lLzEwLkpQR2RkAgUPZBYCZg8WAh4Fd2lkdGgFAzIzMBYEZg9kFgJmDxYCHgVjbGFzcwUIcGFuZWhlYWQWBAIBDxYCHgNzcmMFIS9JbWFnZXMvVGhlbWVzLzMwLzJpY29uLWxvZ2luLmdpZmQCAw8WAh4JaW5uZXJodG1sBQpVc2VyIExvZ2luZAIBD2QWAmYPZBYEAgEPZBYCAgEPFgIeBXN0eWxlBQ5kaXNwbGF5OmJsb2NrOxYOAgIPZBYCZg9kFgICAQ8PZBYEHgdvbmZvY3VzBRFTZXRIaWRkZW5WYWx1ZSgpOx4Gb25ibHVyBRJTZXRIaWRkZW5WYWx1ZTEoKTtkAgQPZBYCZg9kFgICAQ8PZBYEHwkFEVNldEhpZGRlblZhbHVlKCk7HwoFElNldEhpZGRlblZhbHVlMSgpO2QCBg9kFgJmDxYCHwgFDWRpc3BsYXk6bm9uZTtkAgcPZBYCZg9kFgICAQ8QDxYIHg1EYXRhVGV4dEZpZWxkBQdDYXB0aW9uHg5EYXRhVmFsdWVGaWVsZAUDVVJMHgtfIURhdGFCb3VuZGceB1Zpc2libGVoZBAVCg1Vc2VyIEhvbWVwYWdlDVNpdGUgSG9tZXBhZ2UJSG9tZSBQYWdlDVBhcnQgIyBTZWFyY2gJUmVwb3J0aW5nFE9yZGVycyBSZWFkeSB0byBTaGlwD1VzZXIgTWFuYWdlbWVudA5DYXRhbG9nIFNlYXJjaA1TaGlwbWVudCBNYWluDE9yZGVyIFN0YXR1cxUKAWQAAS8dL09yZGVyL09yZGVyRm9ybUFkZFBhcnRzLmFzcHgPL1JlcG9ydHMvU2FsZXMvJS9SZXBvcnRzL09yZGVyL0NoYW5nZU9yZGVyU3RhdHVzLmFzcHgQL1VzZXJNYW5hZ2VtZW50LxovQ2F0YWxvZy9DYXRhbG9nTW9kZWwuYXNweAsvU2hpcG1lbnRzLx8vUmVwb3J0cy9PcmRlci9PcmRlclN0YXR1cy5hc3B4FCsDCmdnZ2dnZ2dnZ2cWAWZkAggPZBYCZg9kFgQCAQ8PFgQfA2QfDmhkZAIDDw8WBB4IQ3NzQ2xhc3MFC2Nvb2xidXR0b24xHgRfIVNCAgJkZAIKD2QWAmYPZBYCAgEPFgIfBwUITmV3IFVzZXJkAgsPZBYCZg9kFgQCAQ8WAh8HBQhCdXNpbmVzc2QCAg8WBB8HZR4EaHJlZmRkAgMPFgIfCAUNZGlzcGxheTpub25lO2QCBg9kFgJmDxYCHwQFAzI5NBYCZg9kFgJmD2QWBAIBDw8WAh8DBR0vSW1hZ2VzL0NsaWVudHMvODIvSG9tZS84LkpQR2RkAgMPFgIfBwXRCzxwPg0KCTxmb250IGNvbG9yPSIjMDAwMDAwIiBzaXplPSIyIj48c3Ryb25nPldlbGNvbWUgdG8gTWNOZWlsIEF1dG8gU3VwcGx5Ljwvc3Ryb25nPjwvZm9udD48L3A+DQo8cD4NCgkmbmJzcDs8L3A+DQo8cD4NCgk8c3BhbiBzdHlsZT0iY29sb3I6I2ZmMDAwMDsiPjxmb250IHNpemU9IjIiPjxzdHJvbmc+VGhpcyB3ZWJzaXRlIGlzIGN1cnJlbnRseSBvbmx5IGF2YWlsYWJsZSBmb3IgcGxhY2luZyBvcmRlcnMgZm9yIG91ciB3aG9sZXNhbGUgY3VzdG9tZXJzIChlLmcuIG1lY2hhbmljcywgZ2FyYWdlcykuIElmIHlvdSBhcmUgbm90IGEgd2hvbGVzYWxlIGN1c3RvbWVyLCBwbGVhc2UgdmlzaXQgb3VyIHJldGFpbCB3ZWJzaXRlIDxzcGFuIHN0eWxlPSJmb250LXNpemU6MTJweDsiPjxhIGhyZWY9Imh0dHBzOi8vbWNuZWlsYXV0b3N1cHBseS5jb20vc3RvcmUvcG9ydGFsIj5oZXJlPC9hPjwvc3Bhbj4sIG9yIGNhbGwgNTE5LTYyMy0wMjYwIGZvciBwcmljaW5nIGFuZCBhdmFpbGFiaWxpdHksIGFuZCB0byBwbGFjZSBhbiBvcmRlci48L3N0cm9uZz48L2ZvbnQ+PC9zcGFuPjwvcD4NCjxwPg0KCTxzcGFuIHN0eWxlPSJjb2xvcjojZmYwMDAwOyI+PGZvbnQgc2l6ZT0iMiI+PHN0cm9uZz5PdXIgaG91cnMgb2Ygb3BlcmF0aW9uIGFyZTombmJzcDs8L3N0cm9uZz48L2ZvbnQ+PC9zcGFuPjwvcD4NCjxwPg0KCTxzcGFuIHN0eWxlPSJjb2xvcjojZmYwMDAwOyI+PGZvbnQgc2l6ZT0iMiI+PHN0cm9uZz5Nb25kYXkgLSBGcmlkYXk6IDg6MDBhbSAtIDU6MDBwbTwvc3Ryb25nPjwvZm9udD48L3NwYW4+PC9wPg0KPHA+DQoJPHNwYW4gc3R5bGU9ImNvbG9yOiNmZjAwMDA7Ij48Zm9udCBzaXplPSIyIj48c3Ryb25nPlNhdHVyZGF5OiA4OjAwYW0gLSAxMjowMHBtPC9zdHJvbmc+PC9mb250Pjwvc3Bhbj48L3A+DQo8cD4NCgk8c3BhbiBzdHlsZT0iY29sb3I6I2ZmMDAwMDsiPjxmb250IHNpemU9IjIiPjxzdHJvbmc+U3VuZGF5OiBDbG9zZWQ8L3N0cm9uZz48L2ZvbnQ+PC9zcGFuPjwvcD4NCjxwPg0KCSZuYnNwOzwvcD4NCjxwPg0KCTxzdHJvbmcgc3R5bGU9ImNvbG9yOiByZ2IoMCwgMCwgMCk7IGZvbnQtc2l6ZTogc21hbGw7Ij5Zb3VyIEZhbWlseSBPd25lZCBBdXRvIFBhcnRzIFByb2Zlc3Npb25hbHMgc2luY2UgMTk1NiE8L3N0cm9uZz48L3A+DQo8cD4NCgk8Zm9udCBjb2xvcj0iIzAwMDAwMCIgc2l6ZT0iMiI+PHN0cm9uZz5XZSBhcmUgaGVyZSB0byBzZXJ2ZSB5b3Ugd2l0aCB0aGUgcmlnaHQgcGFydHMsIHRoZSByaWdodCBwcmljZSwgYW5kIHRoZSByaWdodCBhZHZpY2UhIDwvc3Ryb25nPiA8L2ZvbnQ+PC9wPg0KPHA+DQoJPGZvbnQgY29sb3I9IiNmZjAwMDAiIHNpemU9IjIiPjxmb250IGNvbG9yPSIjMDAwMGZmIj48Zm9udCBjb2xvcj0iIzAwMDAwMCI+PHN0cm9uZz5XZSBoYXZlIHRoZSAmcXVvdDtCZXN0YnV5cyZxdW90OyBpbiBhdXRvIHN1cHBsaWVzITwvc3Ryb25nPiA8L2ZvbnQ+IDwvZm9udD4gPC9mb250PjwvcD5kAgcPZBYKAhQPEA8WBh8LBQRUZXh0HwwFBENvZGUfDWcWAh4Ib25jaGFuZ2UFF01ha2VSZXF1ZXN0KCdEZWZhdWx0Jyk7EBVCDC0tLVNlbGVjdC0tLQQyMDI2BDIwMjUEMjAyNAQyMDIzBDIwMjIEMjAyMQQyMDIwBDIwMTkEMjAxOAQyMDE3BDIwMTYEMjAxNQQyMDE0BDIwMTMEMjAxMgQyMDExBDIwMTAEMjAwOQQyMDA4BDIwMDcEMjAwNgQyMDA1BDIwMDQEMjAwMwQyMDAyBDIwMDEEMjAwMAQxOTk5BDE5OTgEMTk5NwQxOTk2BDE5OTUEMTk5NAQxOTkzBDE5OTIEMTk5MQQxOTkwBDE5ODkEMTk4OAQxOTg3BDE5ODYEMTk4NQQxOTg0BDE5ODMEMTk4MgQxOTgxBDE5ODAEMTk3OQQxOTc4BDE5NzcEMTk3NgQxOTc1BDE5NzQEMTk3MwQxOTcyBDE5NzEEMTk3MAQxOTY5BDE5NjgEMTk2NwQxOTY2BDE5NjUEMTk2NAQxOTYzBDE5NjIVQgItMQQyMDI2BDIwMjUEMjAyNAQyMDIzBDIwMjIEMjAyMQQyMDIwBDIwMTkEMjAxOAQyMDE3BDIwMTYEMjAxNQQyMDE0BDIwMTMEMjAxMgQyMDExBDIwMTAEMjAwOQQyMDA4BDIwMDcEMjAwNgQyMDA1BDIwMDQEMjAwMwQyMDAyBDIwMDEEMjAwMAQxOTk5BDE5OTgEMTk5NwQxOTk2BDE5OTUEMTk5NAQxOTkzBDE5OTIEMTk5MQQxOTkwBDE5ODkEMTk4OAQxOTg3BDE5ODYEMTk4NQQxOTg0BDE5ODMEMTk4MgQxOTgxBDE5ODAEMTk3OQQxOTc4BDE5NzcEMTk3NgQxOTc1BDE5NzQEMTk3MwQxOTcyBDE5NzEEMTk3MAQxOTY5BDE5NjgEMTk2NwQxOTY2BDE5NjUEMTk2NAQxOTYzBDE5NjIUKwNCZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnFgFmZAIYDxAPZBYCHxIFGE1vZGVsUmVxdWVzdCgnRGVmYXVsdCcpO2QWAWZkAhwPEA9kFgIfEgUZRW5naW5lUmVxdWVzdCgnRGVmYXVsdCcpO2QWAWZkAh4PZBYCAgEPZBYCAgEPEA9kFgIfEgUYRW5naW5lRmlsbGVkKCdEZWZhdWx0Jyk7ZBYBZmQCIA8WAh4FYWxpZ24FBVJpZ2h0ZAIID2QWAmYPFgQfBQUEcGFuZR8EBQMyMzAWBGYPZBYCZg8WAh8FBQhwYW5laGVhZGQCAQ9kFgJmD2QWAgIBDxYCHwgFC0hlaWdodDoxNzU7FgICAQ8WAh4LXyFJdGVtQ291bnQCARYCAgEPZBYCZg8VBAROZXdzF1dlbGNvbWUgdG8gb3VyIHdlYnNpdGUhCDx0cj48dGQ+CjwvdGQ+PC90cj5kGAEFHl9fQ29udHJvbHNSZXF1aXJlUG9zdEJhY2tLZXlfXxYBBRRVTG9naW4kY2hrUmVtZW1iZXJNZbKNP5ftsny8fpVIJK+cSc/Zn2KQInFFQdT+yO+zjTXK">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/working-copy/mcneil/WebResource.axd?d=_G8jrBW-PyP7JG1Fsuc7vxUJfZwvluf5F32186QIXleMJDZl8_0lOoc4fKdsM_0LORmoqeVub3aB_lUqsFS6VvhjaYblUPovVaXMmJgjU3A1&amp;t=639319878987442921" type="text/javascript"></script>
+
+<script>var moveImage='/working-copy/mcneil/images/themes/30/pane-header-bg.gif'; var countryCode = 'CAN';</script>
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js" type="text/javascript"></script>
+<script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.8.23/jquery-ui.min.js" type="text/javascript"></script>
+<script src="/working-copy/mcneil/WebResource.axd?d=MPwsx2mo7Cw1Lu0IkkqZyfUZhKS7hTGsEoyZqq3CeWGXBtEf_IZQDMsCH3r32ml7h-oxFGwiuhYJSqFCs_sTgcW6CzRgnmkzleMH6A_AZJA1&amp;t=639319878987442921" type="text/javascript"></script>
+<script src="/working-copy/mcneil/WebResource.axd?d=VYmuH-nFRQqtA73GHrxea76YEk7K1uzIN3BSd8YbydISQoiQeMBETlo3JbUyxHMLZqG8J1d-Y_3AmsUaE5gq9rOZpVx6EycGcE9vrCogCM81&amp;t=639319878987442921" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+</script>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="797152BD">
+</div>
+        
+        <div>
+            <table id="outermain" width="100%">
+                <tbody><tr>
+                    <td>
+                    </td>
+                    <td>
+                        <table id="tblMain" cellspacing="0" cellpadding="0" align="center" border="0" width="99%">
+                            <tbody><tr>
+                                <td valign="top">
+                                    <table width="100%" border="0" cellspacing="0" cellpadding="0" align="center" style="background-image: url(/working-copy/mcneil/images/Clients/82/Home/headerlogo.jpg);
+                                        height: 190px; vertical-align: top;">
+                                        <tbody><tr id="trheader">
+</tr>
+
+                                        
+                                        <tr>
+                                            <td class="headnav" height="20" align="center" style="text-align: center;">
+                                                <a href="/working-copy/mcneil/">Home</a>&nbsp;|&nbsp; <a href="/working-copy/mcneil/Reports/Order/OrderStatusByProcess.aspx">
+                                                    Track Your Order</a>&nbsp;|&nbsp;<a href="/working-copy/mcneil/ContactUs.aspx">Contact Us</a>&nbsp;<!--|&nbsp;<a href="/working-copy/mcneil/UserManagement/FindLocation.aspx" id="lnkStoreHead">Store
+                                            Locator</a>&nbsp;-->
+                                                <!--|<a href="/working-copy/mcneil/UserManagement/addnewlogin.aspx" id="lnkRegister">Register</a>-->
+                                                <!--Commented for Case# 12962 by Sameer -->
+                                                <span id="dvHead">| &nbsp;<span id="dvLogin" style="display: none;"><a href="/working-copy/mcneil/UserManagement/Registration.aspx" id="lnkRegister1">Register</a></span></span>
+                                                <br>
+                                            </td>
+                                        </tr>
+                                    </tbody></table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td valign="top">
+                                    <table width="760" border="0" cellspacing="0" cellpadding="0" align="center" style="background-color: #fff;
+                                        padding-left: 12px; height: 300px;">
+                                        
+                                        
+                                        <tbody><tr>
+                                            <td colspan="3">
+                                                <table>
+                                                    <tbody><tr align="left">
+                                                        <td valign="top" style="padding-right: 50px;">
+                                                            <table id="ULogin_tblUserLoginDiv" class="pane" cellspacing="0" cellpadding="0" border="0" width="230">
+	<tbody><tr>
+		<td id="ULogin_tdUserLogin" class="panehead" style="width: 100%; cursor: move;">
+            <img src="/working-copy/mcneil/Images/Themes/30/2icon-login.gif" id="ULogin_imgControlHeader" align="absMiddle">&nbsp;<span id="ULogin_lblControlHeader">User Login</span>
+        </td>
+	</tr>
+	<tr>
+		<td align="left" class="prod-block">
+            <div id="ULogin_pnlLogin" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'ULogin_btnLogin')">
+			
+                <table id="ULogin_tblUserLogin" cellpadding="0" border="0" style="display:block;">
+				<tbody><tr>
+					<td class="login123" align="left" colspan="2">
+                            <span id="ULogin_lblErrorMessage" class="errormessage"></span></td>
+				</tr>
+				<tr>
+					<td id="ULogin_tdUsername" align="left">
+                            <span class="headerlogin">User Name&nbsp;&nbsp;</span>
+                        </td>
+				</tr>
+				<tr>
+					<td class="login123" valign="top" align="left">
+                            <input name="ULogin$txtUserName" type="text" maxlength="60" id="ULogin_txtUserName" class="textbox100" onfocus="SetHiddenValue();" onblur="SetHiddenValue1();">&nbsp;<span id="ULogin_reqName" class="ErrorMessage" autocomplete="off" style="color:Red;display:none;">Required</span></td>
+				</tr>
+				<tr>
+					<td id="ULogin_tdPassword" align="left">
+                            <span class="headerlogin">Password&nbsp;&nbsp;</span>
+                        </td>
+				</tr>
+				<tr>
+					<td class="login123" valign="top" align="left">
+                            <input name="ULogin$txtPassword" type="password" maxlength="30" id="ULogin_txtPassword" class="textbox100" autocomplete="off" onfocus="SetHiddenValue();" onblur="SetHiddenValue1();">&nbsp;<span id="ULogin_reqPass" class="ErrorMessage" style="color:Red;display:none;">Required</span></td>
+				</tr>
+				<tr id="ULogin_trRememberMe" style="display:inline;">
+					<td class="login123">
+                            <input id="ULogin_chkRememberMe" type="checkbox" name="ULogin$chkRememberMe"><label for="ULogin_chkRememberMe">Remember Me</label>
+                        </td>
+				</tr>
+				<tr>
+					<td id="ULogin_tdStartin" valign="top" align="left" style="display:none;">
+                            <span class="headerlogin">Start in</span>
+                        </td>
+				</tr>
+				<tr>
+					<td class="login123">
+                            </td>
+				</tr>
+				<tr>
+					<td id="ULogin_tdBtnLogin" class="login123" align="left">
+                            
+                            <input type="submit" name="ULogin$btnLogin" value="Login" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ULogin$btnLogin&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, false))" id="ULogin_btnLogin" class="coolbutton1"></td>
+				</tr>
+				<tr>
+					<td class="login123" height="5">
+                        </td>
+				</tr>
+				<tr>
+					<td id="ULogin_tdNewUser" class="login123">
+                            <span id="ULogin_spnNewUser" class="headerlogin">New User</span><a href="/working-copy/mcneil/UserManagement/Registration.aspx">
+                                Register Here</a></td>
+				</tr>
+				<tr>
+					<td id="ULogin_tdForgetUser" class="login123">
+                            <a onclick="window.open('/UserManagement/ForgetPassword.aspx','muwin','height=200,width=350')" href="javascript:void(0)">Forgot Password?</a></td>
+				</tr>
+			</tbody></table>
+			
+            
+		</div>
+            <table id="ULogin_tblAfterLogin" style="display:none;" width="100%" cellspacing="0" cellpadding="0" border="0">
+			<tbody><tr>
+				<td height="15" class="logi1211n" align="center">
+                        <span id="ULogin_lblLoginMsg" class="infomessage"></span></td>
+			</tr>
+			<tr>
+				<td class="login123">
+                        <span class="heading">Welcome</span>&nbsp;
+                        <span id="ULogin_lblUserName" class="labelbold"></span>
+                    </td>
+			</tr>
+			<tr>
+				<td class="login123">
+                        <a href="/working-copy/mcneil/UserManagement/Registration.aspx?myprofile=1">My Profile</a></td>
+			</tr>
+			<tr>
+				<td class="login123">
+                        <a href="/working-copy/mcneil/Catalog/DisplayCatalog.aspx">Browse Catalog</a></td>
+			</tr>
+			<tr>
+				<td class="login123">
+                        <a href="/working-copy/mcneil/Logout.aspx">Logout</a></td>
+			</tr>
+		</tbody></table>
+		
+        </td>
+	</tr>
+</tbody></table>
+
+
+                                                        </td>
+                                                        <td valign="top">
+                                                            <table id="UWelcome_tblWelcome" class="bodytext" width="294" border="0" cellspacing="0" cellpadding="0">
+	<tbody><tr>
+		<td valign="top" align="left">
+            
+            <span class="pageheader" style="height:0px; font-size:0px; line-height:0px; margin:0px; border:0px; "></span>
+                
+                <div id="UWelcome_divContent" class="descriptiontext"><p>
+	<font color="#000000" size="2"><strong>Welcome to McNeil Auto Supply.</strong></font></p>
+<p>
+	&nbsp;</p>
+<p>
+	<span style="color:#ff0000;"><font size="2"><strong>This website is currently only available for placing orders for our wholesale customers (e.g. mechanics, garages). If you are not a wholesale customer, please visit our retail website <span style="font-size:12px;"><a href="https://mcneilautosupply.com/store/portal">here</a></span>, or call 519-623-0260 for pricing and availability, and to place an order.</strong></font></span></p>
+<p>
+	<span style="color:#ff0000;"><font size="2"><strong>Our hours of operation are:&nbsp;</strong></font></span></p>
+<p>
+	<span style="color:#ff0000;"><font size="2"><strong>Monday - Friday: 8:00am - 5:00pm</strong></font></span></p>
+<p>
+	<span style="color:#ff0000;"><font size="2"><strong>Saturday: 8:00am - 12:00pm</strong></font></span></p>
+<p>
+	<span style="color:#ff0000;"><font size="2"><strong>Sunday: Closed</strong></font></span></p>
+<p>
+	&nbsp;</p>
+<p>
+	<strong style="color: rgb(0, 0, 0); font-size: small;">Your Family Owned Auto Parts Professionals since 1956!</strong></p>
+<p>
+	<font color="#000000" size="2"><strong>We are here to serve you with the right parts, the right price, and the right advice! </strong> </font></p>
+<p>
+	<font color="#ff0000" size="2"><font color="#0000ff"><font color="#000000"><strong>We have the "Bestbuys" in auto supplies!</strong> </font> </font> </font></p></div>
+
+            
+        </td>
+	</tr>
+</tbody></table>
+
+
+
+                                                        </td>
+                                                        <td valign="top">
+                                                            &nbsp;
+                                                            
+                                                        </td>
+                                                        <td style="vertical-align: top; padding-left: 50px;">
+                                                            <table id="UNews_news" border="0" cellpadding="0" cellspacing="0" class="pane" width="230">
+	<tbody><tr>
+		<td id="UNews_tdNews" class="panehead" style="width: 100%; cursor: move;">
+            <img src="/working-copy/mcneil/Images/Themes/30/icon-news.gif" align="absMiddle"><span id="UNews_lblControlHeader">News &amp; Events</span>
+        </td>
+	</tr>
+	<tr>
+		<td height="5" class="prod-block">
+            <!--start-->
+            <marquee id="UNews_MARQUEE1" onmouseout="this.start()" class="DotLine" onmouseover="window.status='2';this.stop()" scrolldelay="200" style="Height:175;" onmousemove="window.status='1';this.stop()" direction="up" height="210" scrollamount="7">
+                <table cellpadding="5" cellspacing="0" border="0" class="news" style="width: 100%">
+                    <tbody><tr>
+                        <td>
+                            <!--end-->
+                            
+                                    <table class="loginlink" border="0" cellspacing="0" cellpadding="1">
+                                    </table>
+                                
+                                    <table border="0" cellpadding="0" cellspacing="0" style="border-bottom: 1px solid grey;width:100%">
+                                        <tbody><tr>
+                                            <td>  
+                                               <section class="newslinks"><b>News</b></section>
+                                                <p align="left">Welcome to our website!</p>
+                                                <section></section></td></tr><tr><td></td></tr>
+                                            
+                                        
+                                    </tbody></table>
+                                
+                                
+                            <!--start-->
+                        </td>
+                    </tr>
+                </tbody></table>
+            </marquee>
+            <!--end-->
+        </td>
+	</tr>
+</tbody></table>
+
+
+
+<style> 
+    section:empty{
+        display:none;
+    }
+        td:empty{
+        display:none;
+    }
+        tr:empty{
+        display:none;
+    }
+</style>
+                                                        </td>
+                                                    </tr>
+                                                </tbody></table>
+                                            </td>
+                                        </tr>
+                                    </tbody></table>
+                                </td>
+                            </tr>
+                        </tbody></table>
+                    </td>
+                    <td>
+                    </td>
+                </tr>
+            </tbody></table>
+            <table width="100%">
+                <tbody><tr>
+                    
+                    <td class="footermain1">
+                        <table width="100%" align="center">
+                            <tbody><tr>
+                                <td valign="bottom" colspan="3" height="30">
+                                    <table id="tblImage" width="760" border="0" cellspacing="0" cellpadding="0" align="center">
+	<tbody><tr>
+		<td align="center" class="nav-main" style="text-align: center">
+                                                <a href="/working-copy/mcneil/aboutus.aspx">About Us</a> | <a href="/working-copy/mcneil/Catalog/CatalogModel.aspx">Online Catalog</a>
+                                                | <a href="/working-copy/mcneil/Brands.aspx">Manufacturers</a>
+                                                <!-- | <a href="/working-copy/mcneil/usermanagement/findlocation.aspx" id="lnkStoreFoot">Store Locator</a>-->
+                                                <span id="dvFoot" style="display: none;">| <a href="/working-copy/mcneil/UserManagement/Registration.aspx" id="lnkRegister2">Register</a></span></td>
+	</tr>
+	<tr>
+		<td>
+                                                <b>© </b>Copyright
+                                                2026 McNeil Auto Supply
+                                                . Site best viewed in 1024x768 resolution.</td>
+	</tr>
+	<tr>
+		<td align="center">
+                                                <span class="label" style="color: White;">Powered By <a href="javascript:void(0)" style="color: White" onclick="window.open('http://www.weblinkcorp.com/','mywindow');">
+                                                    Web Link Solutions Corp</a></span>
+                                            </td>
+	</tr>
+</tbody></table>
+
+                                </td>
+                            </tr>
+                        </tbody></table>
+                    </td>
+                    
+                </tr>
+            </tbody></table>
+        </div>
+    
+<script type="text/javascript">
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("ULogin_reqName"), document.getElementById("ULogin_reqPass"));
+//]]>
+</script>
+
+<script type="text/javascript">
+//<![CDATA[
+var ULogin_reqName = document.all ? document.all["ULogin_reqName"] : document.getElementById("ULogin_reqName");
+ULogin_reqName.controltovalidate = "ULogin_txtUserName";
+ULogin_reqName.errormessage = "Required";
+ULogin_reqName.display = "Dynamic";
+ULogin_reqName.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+ULogin_reqName.initialvalue = "";
+var ULogin_reqPass = document.all ? document.all["ULogin_reqPass"] : document.getElementById("ULogin_reqPass");
+ULogin_reqPass.controltovalidate = "ULogin_txtPassword";
+ULogin_reqPass.errormessage = "Required";
+ULogin_reqPass.display = "Dynamic";
+ULogin_reqPass.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+ULogin_reqPass.initialvalue = "";
+//]]>
+</script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        WebForm_AutoFocus('ULogin_txtUserName');//]]>
+</script>
+</form>
+
+
+</body></html>
